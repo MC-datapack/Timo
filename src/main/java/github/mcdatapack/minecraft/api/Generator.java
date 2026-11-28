@@ -5,13 +5,10 @@ import com.google.gson.*;
 import github.mcdatapack.minecraft.Items;
 
 import java.io.*;
-import java.nio.file.AccessDeniedException;
 import java.nio.file.Files;
 import java.util.*;
 import java.util.function.Consumer;
 import java.util.function.IntFunction;
-import java.util.zip.ZipEntry;
-import java.util.zip.ZipOutputStream;
 
 /** @noinspection unused*/
 public class Generator implements OverlayAccess {
@@ -336,6 +333,20 @@ public class Generator implements OverlayAccess {
         return !b;
     }
 
+    private boolean shouldGenerateFileForOverlay(TypedGenerator generator, int version, int minGeneratorVersion) {
+        if (version <= minGeneratorVersion)
+            return true;
+        File file = generator.getFile(version);
+        String data = generator.getFileContent(version);
+        Pair<File, String> previous = overlayVersions.stream()
+                .filter(i -> i >= minGeneratorVersion && i < version)
+                .map(i -> Pair.of(generator.getFile(i), generator.getFileContent(i)))
+                .toList()
+                .getLast();
+        return !previous.first().getAbsolutePath().split("data")[1].equals(file.getAbsolutePath().split("data")[1]) ||
+                !data.equals(previous.second());
+    }
+
     public void generate() {
         if (!resourceDict.isDirectory())
             throw new RuntimeException("Resources is not a dictionary");
@@ -346,19 +357,15 @@ public class Generator implements OverlayAccess {
             for (Pair<Range, TypedGenerator> pair : generators) {
                 if (pair.first().contains(version)) {
                     File file = pair.second().getFile(version);
-                    File minVersionFile = pair.second().getFile(pair.first().from);
                     String data = pair.second().getFileContent(version);
-                    String minVersionData = pair.second().getFileContent(pair.first().from);
-                    if ((version == pair.first().from) || !(pair.first().from == 15 &&
-                            Arrays.stream(minVersionFile.getAbsolutePath().split("data")).toList().getLast().equals(
-                            Arrays.stream(file.getAbsolutePath().split("data")).toList().getLast()
-                    ) && minVersionData.equals(data)))
+                    if (shouldGenerateFileForOverlay(pair.second(), version, pair.first().from()))
                         write(file, data);
                 }
             }
 
             for (NbtFileCopier copier : nbtFileCopiers) {
-                copier.copy(version);
+                if (version == 15 || version == 45)
+                    copier.copy(version);
             }
         }
 
@@ -377,17 +384,17 @@ public class Generator implements OverlayAccess {
         meta.add("pack", pack);
         JsonObject overlays = new JsonObject();
         JsonArray entries = new JsonArray();
-        for (int i = 0; i < overlayVersions.size(); i++) {
-            if (overlayVersions.get(i) == minVersion)
+        for (int overlayVersion : overlayVersions) {
+            if (overlayVersion == minVersion)
                 continue;
             JsonObject entry = new JsonObject();
             JsonArray versions = new JsonArray();
-            versions.add(overlayVersions.get(i));
-            versions.add(i + 1 == overlayVersions.size() ? maxVersion : overlayVersions.get(i + 1) - 1);
+            versions.add(overlayVersion);
+            versions.add(maxVersion);
             entry.add("formats", versions);
-            entry.addProperty("min_format", overlayVersions.get(i));
-            entry.addProperty("max_format", i + 1 == overlayVersions.size() ? maxVersion : overlayVersions.get(i + 1) - 1);
-            entry.addProperty("directory", "overlay_" + overlayVersions.get(i));
+            entry.addProperty("min_format", overlayVersion);
+            entry.addProperty("max_format", maxVersion);
+            entry.addProperty("directory", "overlay_" + overlayVersion);
             entries.add(entry);
         }
         overlays.add("entries", entries);

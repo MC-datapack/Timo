@@ -1,10 +1,25 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_gray_dye": {
+    "has_light_blue_dye": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
+          {
+            "items": [
+              "minecraft:light_blue_dye"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:purple_dye"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:blue_dye"
+            ]
+          },
           {
             "items": [
               "minecraft:gray_dye"
@@ -48,21 +63,6 @@
           {
             "items": [
               "minecraft:yellow_dye"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:light_blue_dye"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:purple_dye"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:blue_dye"
             ]
           }
         ]

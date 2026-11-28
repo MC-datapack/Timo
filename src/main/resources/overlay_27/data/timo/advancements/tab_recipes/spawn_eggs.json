@@ -199,12 +199,6 @@
         "recipe_id": "timo:spawn_eggs/goat"
       }
     },
-    "breeze": {
-      "trigger": "minecraft:recipe_crafted",
-      "conditions": {
-        "recipe_id": "timo:spawn_eggs/breeze"
-      }
-    },
     "ocelot": {
       "trigger": "minecraft:recipe_crafted",
       "conditions": {
@@ -317,12 +311,6 @@
       "trigger": "minecraft:recipe_crafted",
       "conditions": {
         "recipe_id": "timo:spawn_eggs/donkey"
-      }
-    },
-    "bogged": {
-      "trigger": "minecraft:recipe_crafted",
-      "conditions": {
-        "recipe_id": "timo:spawn_eggs/bogged"
       }
     },
     "fox": {

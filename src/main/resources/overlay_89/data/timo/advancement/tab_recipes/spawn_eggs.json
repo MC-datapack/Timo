@@ -301,12 +301,6 @@
         "recipe_id": "timo:spawn_eggs/tadpole"
       }
     },
-    "copper_golem": {
-      "trigger": "minecraft:recipe_crafted",
-      "conditions": {
-        "recipe_id": "timo:spawn_eggs/copper_golem"
-      }
-    },
     "chicken": {
       "trigger": "minecraft:recipe_crafted",
       "conditions": {
@@ -361,22 +355,10 @@
         "recipe_id": "timo:spawn_eggs/slime"
       }
     },
-    "camel_husk": {
-      "trigger": "minecraft:recipe_crafted",
-      "conditions": {
-        "recipe_id": "timo:spawn_eggs/camel_husk"
-      }
-    },
     "pillager": {
       "trigger": "minecraft:recipe_crafted",
       "conditions": {
         "recipe_id": "timo:spawn_eggs/pillager"
-      }
-    },
-    "parched": {
-      "trigger": "minecraft:recipe_crafted",
-      "conditions": {
-        "recipe_id": "timo:spawn_eggs/parched"
       }
     },
     "iron_golem": {

@@ -3146,7 +3146,7 @@ public class Main implements Items {
                 .startHeight(new Generator.JigsawStructureGenerator.AbsoluteHeight(-3))
                 .maxDistanceFromCenter(48)
                 .useExpansionHack()
-                .projectStartToHeightmap(Generator.Heightmap.MOTION_BLOCKING);
+                .projectStartToHeightmap(Generator.Heightmap.WORLD_SURFACE);
         generator.jigsawStructure("patrick", "portal")
                 .generatesIn(_ -> "#minecraft:all_biomes_without_ocean")
                 .step(Generator.DecorationStep.SURFACE_STRUCTURES)
@@ -3196,7 +3196,7 @@ public class Main implements Items {
                 .startHeight(new Generator.JigsawStructureGenerator.AbsoluteHeight(-3))
                 .maxDistanceFromCenter(48)
                 .useExpansionHack()
-                .projectStartToHeightmap(Generator.Heightmap.MOTION_BLOCKING);
+                .projectStartToHeightmap(Generator.Heightmap.WORLD_SURFACE);
         generator.jigsawStructure("patrick", "dungeons/shulker")
                 .generatesIn(_ -> "#minecraft:end")
                 .step(Generator.DecorationStep.SURFACE_STRUCTURES)
@@ -15665,6 +15665,25 @@ public class Main implements Items {
     }
 
     private static void generateAdvancements(Generator generator) {
+        generator.advancement("patrick", "overpowered")
+                .display(new Generator.AdvancementGenerator.Display()
+                        .icon(new Generator.AdvancementGenerator.Display.Icon(
+                                ENCHANTED_GOLDEN_APPLE, false
+                        ))
+                        .title("OVERPOWERED!")
+                        .description("Obtain an Enchated Golden Apple")
+                        .frame(Generator.AdvancementGenerator.Display.Frame.GOAL)
+                )
+                .parent(_ -> "minecraft:husbandry/plant_seed")
+                .criterion("enchanted_golden_apple", new Generator.AdvancementGenerator.InventoryChanged(
+                        Optional.of(
+                                List.of(
+                                        new Generator.ItemPredicate()
+                                                .item(ENCHANTED_GOLDEN_APPLE)
+                                )
+                        ), Optional.empty()
+                ));
+
         VersionId recipesRoot = _ -> "timo:tab_recipes/root";
         generator.advancement("timo", "tab_recipes/root")
                 .display(new Generator.AdvancementGenerator.Display()

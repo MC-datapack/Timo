@@ -6,7 +6,7 @@
   "spawn_overrides": {},
   "start_pool": "patrick:village_ship",
   "size": 7,
-  "project_start_to_heightmap": "MOTION_BLOCKING",
+  "project_start_to_heightmap": "WORLD_SURFACE",
   "start_height": {
     "absolute": -3
   },

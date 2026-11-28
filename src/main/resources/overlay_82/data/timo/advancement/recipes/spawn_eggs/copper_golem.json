@@ -13,10 +13,20 @@
         ]
       }
     },
-    "has_copper_block": {
+    "has_waxed_oxidized_copper": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
+          {
+            "items": [
+              "minecraft:waxed_oxidized_copper"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:waxed_copper_block"
+            ]
+          },
           {
             "items": [
               "minecraft:copper_block"
@@ -45,16 +55,6 @@
           {
             "items": [
               "minecraft:weathered_copper"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:waxed_oxidized_copper"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:waxed_copper_block"
             ]
           }
         ]
