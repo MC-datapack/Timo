@@ -124,8 +124,8 @@
         "items": [
           {
             "items": [
-              "minecraft:polished_blackstone_pressure_plate",
-              "minecraft:stone_pressure_plate"
+              "minecraft:stone_pressure_plate",
+              "minecraft:polished_blackstone_pressure_plate"
             ]
           }
         ]

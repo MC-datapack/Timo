@@ -1559,10 +1559,10 @@ public class Generator implements OverlayAccess {
     public static class TagGenerator extends TypedGenerator {
         private final TagType type;
         private boolean replace = false;
-        private final Set<Items.VersionId> tags = new HashSet<>();
-        private final Set<Items.VersionId> items = new HashSet<>();
-        private final Set<Items.VersionId> optionalTags = new HashSet<>();
-        private final Set<Items.VersionId> optionalItems = new HashSet<>();
+        private final List<Items.VersionId> tags = new ArrayList<>();
+        private final List<Items.VersionId> items = new ArrayList<>();
+        private final List<Items.VersionId> optionalTags = new ArrayList<>();
+        private final List<Items.VersionId> optionalItems = new ArrayList<>();
 
         protected TagGenerator(TagType type, OverlayAccess generator, String fileName, String namespace) {
             super(generator, fileName, namespace);
@@ -2488,7 +2488,7 @@ public class Generator implements OverlayAccess {
 
     public static class PlacedFeatureGenerator extends TypedGenerator {
         private Items.VersionId configuredFeature;
-        private final Set<PlacementModifier> placementModifiers = new HashSet<>();
+        private final List<PlacementModifier> placementModifiers = new ArrayList<>();
 
         protected PlacedFeatureGenerator(OverlayAccess generator, String fileName, String namespace) {
             super(generator, fileName, namespace);
@@ -3092,7 +3092,7 @@ public class Generator implements OverlayAccess {
             }
 
             public record CherryTrunkPlacer(int baseHeight, int heightRandA, int heightRandB,
-                                            Set<WeightedListEntry> branchCount, Uniform branchHorizontalLength,
+                                            List<WeightedListEntry> branchCount, Uniform branchHorizontalLength,
                                             Uniform branchStartOffsetFromTop,
                                             Uniform branchEndOffsetFromTop) implements TrunkPlacer {
                 @Override
@@ -7040,7 +7040,7 @@ public class Generator implements OverlayAccess {
         private OptionalBoolean smokey = OptionalBoolean.empty();
         private Optional<Items.VersionId> structure = Optional.empty();
         private Optional<Items.VersionId> blockTag = Optional.empty();
-        private Set<Items.VersionId> block = new HashSet<>();
+        private List<Items.VersionId> block = new ArrayList<>();
 
         public LocationPredicate biome(Items.VersionId biome) {
             this.biome = Optional.of(biome);
@@ -7151,7 +7151,7 @@ public class Generator implements OverlayAccess {
     }
 
     public static final class ItemPredicate {
-        private Optional<Either<Set<Items.VersionId>, Items.VersionId>> items = Optional.empty();
+        private Optional<Either<List<Items.VersionId>, Items.VersionId>> items = Optional.empty();
         private Optional<Items.VersionId> tag = Optional.empty();
         private Optional<NumberProvider<Integer>> count = Optional.empty();
         private Optional<Map<Items.VersionId, Items.VersionId>> components = Optional.empty();
@@ -7163,7 +7163,7 @@ public class Generator implements OverlayAccess {
         }
 
         public ItemPredicate items(Items.VersionId... items) {
-            this.items = Optional.of(Either.left(Set.of(items)));
+            this.items = Optional.of(Either.left(List.of(items)));
             return this;
         }
 
@@ -7265,7 +7265,7 @@ public class Generator implements OverlayAccess {
             return object;
         }
 
-        public Optional<Either<Set<Items.VersionId>, Items.VersionId>> items() {
+        public Optional<Either<List<Items.VersionId>, Items.VersionId>> items() {
             return items;
         }
 

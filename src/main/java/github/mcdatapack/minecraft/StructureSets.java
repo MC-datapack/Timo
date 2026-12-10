@@ -1,0 +1,47 @@
+package github.mcdatapack.minecraft;
+
+import github.mcdatapack.minecraft.api.Generator;
+
+public class StructureSets {
+    public static void generateStructureSets(Generator generator) {
+        generator.structureSet("patrick", "airplane")
+                .addStructure(1, _ -> "patrick:airplane")
+                .salt(456246522)
+                .frequency(.5f)
+                .spacing(64)
+                .separation(48);
+        generator.structureSet("patrick", "ship")
+                .addStructure(3, _ -> "patrick:village_ship")
+                .addStructure(1, _ -> "patrick:pillage_ship")
+                .salt(13203245)
+                .spacing(20)
+                .separation(16);
+        generator.structureSet("patrick", "portal")
+                .addStructure(1, _ -> "patrick:portal")
+                .salt(896278634)
+                .spacing(50)
+                .separation(20);
+        generator.structureSet("patrick", "redstone_chamber")
+                .addStructure(1, _ -> "patrick:redstone_chamber")
+                .addStructure(1, _ -> "patrick:redstone_chamber2")
+                .salt(654246274)
+                .spacing(55)
+                .separation(25);
+        generator.structureSet("patrick", "village_cherry")
+                .addStructure(1, _ -> "patrick:village_cherry")
+                .salt(678296455)
+                .spacing(25)
+                .separation(15);
+        generator.structureSet("patrick", "dungeons/shulker")
+                .addStructure(1, _ -> "patrick:dungeons/shulker")
+                .salt(45364532)
+                .frequency(.125f)
+                .spacing(40)
+                .separation(32);
+        generator.structureSet("patrick", "dungeons/wither_skeleton")
+                .addStructure(1, _ -> "patrick:dungeons/wither_skeleton")
+                .salt(687978964)
+                .spacing(40)
+                .separation(32);
+    }
+}

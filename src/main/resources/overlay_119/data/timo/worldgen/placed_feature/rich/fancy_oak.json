@@ -25,6 +25,10 @@
       "max_water_depth": 0
     },
     {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    },
+    {
       "type": "minecraft:biome"
     },
     {
@@ -33,10 +37,6 @@
         "type": "minecraft:would_survive",
         "state": "minecraft:oak_sapling"
       }
-    },
-    {
-      "type": "minecraft:heightmap",
-      "heightmap": "OCEAN_FLOOR"
     }
   ]
 }

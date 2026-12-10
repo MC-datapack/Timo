@@ -24,22 +24,12 @@
           },
           {
             "items": [
-              "minecraft:waxed_copper_block"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:copper_block"
+              "minecraft:weathered_copper"
             ]
           },
           {
             "items": [
               "minecraft:exposed_copper"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:waxed_exposed_copper"
             ]
           },
           {
@@ -54,7 +44,17 @@
           },
           {
             "items": [
-              "minecraft:weathered_copper"
+              "minecraft:copper_block"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:waxed_copper_block"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:waxed_exposed_copper"
             ]
           }
         ]

@@ -1,13 +1,48 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_light_blue_dye": {
+    "has_light_gray_dye": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
             "items": [
+              "minecraft:light_gray_dye"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:orange_dye"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:yellow_dye"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:white_dye"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:gray_dye"
+            ]
+          },
+          {
+            "items": [
               "minecraft:light_blue_dye"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:magenta_dye"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:cyan_dye"
             ]
           },
           {
@@ -22,47 +57,12 @@
           },
           {
             "items": [
-              "minecraft:gray_dye"
-            ]
-          },
-          {
-            "items": [
               "minecraft:pink_dye"
             ]
           },
           {
             "items": [
-              "minecraft:cyan_dye"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:magenta_dye"
-            ]
-          },
-          {
-            "items": [
               "minecraft:lime_dye"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:orange_dye"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:white_dye"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:light_gray_dye"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:yellow_dye"
             ]
           }
         ]
