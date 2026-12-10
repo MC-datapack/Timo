@@ -1,6 +1,6 @@
 package github.mcdatapack.minecraft;
 
-import java.util.Set;
+import java.util.List;
 import java.util.function.BiFunction;
 
 public interface Items {
@@ -1342,8 +1342,8 @@ public interface Items {
             return zipMap(NAMES, ids, (color, id) -> color.suffix("_").suffix(id));
         }
 
-        public Set<VersionId> list() {
-            return Set.of(white, orange, magenta, lightBlue, yellow, lime, pink, gray, lightGray, cyan, purple, blue);
+        public List<VersionId> list() {
+            return List.of(white, orange, magenta, lightBlue, yellow, lime, pink, gray, lightGray, cyan, purple, blue);
         }
 
         public static ColorCollection zipMap(ColorCollection first, ColorCollection second, BiFunction<VersionId, VersionId, VersionId> operation) {
@@ -1403,8 +1403,8 @@ public interface Items {
             );
         }
 
-        public Set<VersionId> list() {
-            return Set.of(weathering.unaffected, weathering.exposed, weathering.weathered, weathering.oxidized, waxed.unaffected, waxed.exposed, waxed.weathered, waxed.oxidized);
+        public List<VersionId> list() {
+            return List.of(weathering.unaffected, weathering.exposed, weathering.weathered, weathering.oxidized, waxed.unaffected, waxed.exposed, waxed.weathered, waxed.oxidized);
         }
 
         public record ByState(VersionId unaffected, VersionId exposed, VersionId weathered, VersionId oxidized) {

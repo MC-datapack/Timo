@@ -3,14 +3,14 @@
   "key": {
     "a": "minecraft:carved_pumpkin",
     "b": [
-      "minecraft:waxed_oxidized_copper",
-      "minecraft:weathered_copper",
-      "minecraft:exposed_copper",
-      "minecraft:waxed_weathered_copper",
-      "minecraft:oxidized_copper",
       "minecraft:copper_block",
+      "minecraft:exposed_copper",
+      "minecraft:weathered_copper",
+      "minecraft:oxidized_copper",
       "minecraft:waxed_copper_block",
-      "minecraft:waxed_exposed_copper"
+      "minecraft:waxed_exposed_copper",
+      "minecraft:waxed_weathered_copper",
+      "minecraft:waxed_oxidized_copper"
     ]
   },
   "pattern": [
