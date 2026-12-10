@@ -1,0 +1,333 @@
+package github.mcdatapack.minecraft.api;
+
+import com.google.gson.JsonArray;
+import com.google.gson.JsonObject;
+import github.mcdatapack.minecraft.Items;
+
+import java.util.Arrays;
+import java.util.Map;
+import java.util.Optional;
+
+public class EntityPredicate {
+    private Optional<Items.VersionId> entityType = Optional.empty();
+    private Optional<String> team = Optional.empty();
+    private Optional<Items.VersionId> nbt = Optional.empty();
+    private Optional<LocationPredicate> location = Optional.empty();
+    private Optional<DistancePredicate> distance = Optional.empty();
+    private Optional<Flags> flags = Optional.empty();
+    private Optional<Map<Slot, ItemPredicate>> equipment = Optional.empty();
+    private Optional<EntityPredicate> vehicle = Optional.empty();
+    private Optional<EntityPredicate> passenger = Optional.empty();
+    private Optional<LocationPredicate> steppingOn = Optional.empty();
+    private Optional<EntityPredicate> targetEntity = Optional.empty();
+    private Optional<Map<Items.VersionId, EffectPredicate>> effects = Optional.empty();
+    private Optional<TypeSpecific> typeSpecific = Optional.empty();
+
+    public EntityPredicate() {}
+
+    public void registerOverlays(OverlayAccess generator) {
+        generator.registerOverlay(102);
+        location.ifPresent(location -> location.registerOverlays(generator));
+        if (equipment.isPresent())
+            for (ItemPredicate predicate : equipment.get().values())
+                predicate.registerOverlays(generator);
+        vehicle.ifPresent(vehicle -> vehicle.registerOverlays(generator));
+        passenger.ifPresent(passenger -> passenger.registerOverlays(generator));
+        steppingOn.ifPresent(location -> location.registerOverlays(generator));
+        targetEntity.ifPresent(target -> target.registerOverlays(generator));
+        typeSpecific.ifPresent(specific -> specific.registerOverlays(generator));
+    }
+
+    public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        JsonObject object = new JsonObject();
+        if (entityType.isPresent())
+            object.addProperty(version < 102 ? "type" : generator.identifier("entity_type"), generator.identifier(entityType.get(), version));
+        if (team.isPresent())
+            object.addProperty(version < 102 ? "team" : generator.identifier("team"), team.get());
+        if (nbt.isPresent())
+            object.addProperty("nbt", nbt.get().id(version));
+        if (location.isPresent())
+            object.add(version < 102 ? "location" : generator.identifier("location"), location.get().getJson(generator, version));
+        if (distance.isPresent())
+            object.add(version < 102 ? "distance" : generator.identifier("distance"), distance.get().getJson(generator, version));
+        if (flags.isPresent())
+            object.add(version < 102 ? "flags" : generator.identifier("flags"), flags.get().getJson(generator, version));
+        if (equipment.isPresent()) {
+            JsonObject map = new JsonObject();
+            for (Map.Entry<Slot, ItemPredicate> entry : equipment.get().entrySet())
+                map.add(entry.getKey().id(version), entry.getValue().getJson(generator, version));
+            object.add(version < 102 ? "equipment" : generator.identifier("equipment"), map);
+        }
+        if (vehicle.isPresent())
+            object.add(version < 102 ? "vehicle" : generator.identifier("vehicle"), vehicle.get().getJson(generator, version));
+        if (passenger.isPresent())
+            object.add(version < 102 ? "passenger" : generator.identifier("passenger"), passenger.get().getJson(generator, version));
+        if (steppingOn.isPresent())
+            object.add(version < 102 ? "stepping_on" : generator.identifier("stepping_on"), steppingOn.get().getJson(generator, version));
+        if (targetEntity.isPresent())
+            object.add(version < 102 ? "target_entity" : generator.identifier("target_entity"), targetEntity.get().getJson(generator, version));
+        if (effects.isPresent()) {
+            JsonObject map = new JsonObject();
+            for (Map.Entry<Items.VersionId, EffectPredicate> entry : effects.get().entrySet())
+                map.add(generator.identifier(entry.getKey(), version), entry.getValue().getJson(generator, version));
+            object.add(version < 102 ? "effects" : generator.identifier("effects"), map);
+        }
+        if (typeSpecific.isPresent()) {
+            if (version < 102)
+                object.add("type_specific", typeSpecific.get().getJson(generator, version));
+            else {
+                String name = Arrays.stream(typeSpecific.get().getJson(generator, version).get("type").getAsString().split(":")).toList().getLast();
+                object.add(generator.identifier("type_specific/" + name), typeSpecific.get().getJson(generator, version));
+            }
+        }
+        return object;
+    }
+
+    public EntityPredicate entityType(Items.VersionId entityType) {
+        this.entityType = Optional.of(entityType);
+        return this;
+    }
+
+    public EntityPredicate team(String team) {
+        this.team = Optional.of(team);
+        return this;
+    }
+
+    public EntityPredicate nbt(Items.VersionId nbt) {
+        this.nbt = Optional.of(nbt);
+        return this;
+    }
+
+    public EntityPredicate location(LocationPredicate location) {
+        this.location = Optional.of(location);
+        return this;
+    }
+
+    public EntityPredicate distance(DistancePredicate distance) {
+        this.distance = Optional.of(distance);
+        return this;
+    }
+
+    public EntityPredicate flags(Flags flags) {
+        this.flags = Optional.of(flags);
+        return this;
+    }
+
+    public EntityPredicate equipment(Map<Slot, ItemPredicate> equipment) {
+        this.equipment = Optional.of(equipment);
+        return this;
+    }
+
+    public EntityPredicate vehicle(EntityPredicate vehicle) {
+        this.vehicle = Optional.of(vehicle);
+        return this;
+    }
+
+    public EntityPredicate passenger(EntityPredicate passenger) {
+        this.passenger = Optional.of(passenger);
+        return this;
+    }
+
+    public EntityPredicate steppingOn(LocationPredicate steppingOn) {
+        this.steppingOn = Optional.of(steppingOn);
+        return this;
+    }
+
+    public EntityPredicate targetEntity(EntityPredicate targetEntity) {
+        this.targetEntity = Optional.of(targetEntity);
+        return this;
+    }
+
+    public EntityPredicate effects(Map<Items.VersionId, EffectPredicate> effects) {
+        this.effects = Optional.of(effects);
+        return this;
+    }
+
+    public EntityPredicate typeSpecific(TypeSpecific typeSpecific) {
+        this.typeSpecific = Optional.of(typeSpecific);
+        return this;
+    }
+
+    public record Flags(OptionalBoolean onFire, OptionalBoolean sneaking, OptionalBoolean sprinting, OptionalBoolean swimming, OptionalBoolean baby) {
+        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+            JsonObject object = new JsonObject();
+            if (onFire.isPresent())
+                object.addProperty("is_on_fire", onFire.getAsBoolean());
+            if (sneaking.isPresent())
+                object.addProperty("sneaking", sneaking.getAsBoolean());
+            if (sprinting.isPresent())
+                object.addProperty("sprinting", sprinting.getAsBoolean());
+            if (swimming.isPresent())
+                object.addProperty("swimming", swimming.getAsBoolean());
+            if (baby.isPresent())
+                object.addProperty("baby", baby.getAsBoolean());
+            return object;
+        }
+    }
+
+    public interface TypeSpecific {
+        void registerOverlays(OverlayAccess access);
+
+        JsonObject getJson(Generator.TypedGenerator generator, int version);
+    }
+
+    public record FishingHook(OptionalBoolean inOpenWater) implements TypeSpecific {
+        @Override
+        public void registerOverlays(OverlayAccess access) {
+        }
+
+        @Override
+        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+            JsonObject object = new JsonObject();
+            object.addProperty("type", "fishing_hook");
+            if (inOpenWater.isPresent())
+                object.addProperty("in_open_water", inOpenWater.getAsBoolean());
+            return object;
+        }
+    }
+
+    public record Lightning(Optional<NumberProvider<Integer>> blocksSetOnFire, Optional<EntityPredicate> entityStruck) implements TypeSpecific {
+        @Override
+        public void registerOverlays(OverlayAccess access) {
+            entityStruck.ifPresent(predicate -> predicate.registerOverlays(access));
+        }
+
+        @Override
+        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+            JsonObject object = new JsonObject();
+            object.addProperty("type", "lightning");
+            if (blocksSetOnFire.isPresent())
+                object.add("blocks_set_on_fire", blocksSetOnFire.get().getJson(generator, version, false));
+            if (entityStruck.isPresent())
+                object.add("entity_struck", entityStruck.get().getJson(generator, version));
+            return object;
+        }
+    }
+
+    public record Player(Optional<Map<Items.VersionId, Boolean>> advancements, Optional<Gamemode> gamemode,
+                         Optional<NumberProvider<Integer>> level, Optional<Map<Items.VersionId, Boolean>> recipes,
+                         Optional<EntityPredicate> lookingAt, Stat... stats) implements TypeSpecific {
+        @Override
+        public void registerOverlays(OverlayAccess access) {}
+
+        @Override
+        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+            JsonObject object = new JsonObject();
+            object.addProperty("type", "player");
+            if (advancements.isPresent()) {
+                JsonObject advancements = new JsonObject();
+                for (Map.Entry<Items.VersionId, Boolean> entry : this.advancements.get().entrySet())
+                    advancements.addProperty(generator.identifier(entry.getKey(), version), entry.getValue());
+                object.add("advancements", advancements);
+            }
+            if (gamemode().isPresent())
+                object.addProperty("gamemode", gamemode.get().getName());
+            if (level.isPresent())
+                object.add("level", level.get().getJson(generator, version, false));
+            if (recipes().isPresent()) {
+                JsonObject recipes = new JsonObject();
+                for (Map.Entry<Items.VersionId, Boolean> entry : this.recipes.get().entrySet())
+                    recipes.addProperty(generator.identifier(entry.getKey(), version), entry.getValue());
+                object.add("recipes", recipes);
+            }
+            if (stats.length > 0) {
+                JsonArray stats = new JsonArray();
+                for (Stat stat : this.stats)
+                    stats.add(stat.getJson(generator, version));
+                object.add("stats", stats);
+            }
+            if (lookingAt().isPresent())
+                object.add("looking_at", lookingAt.get().getJson(generator, version));
+            return object;
+        }
+
+        public enum Gamemode {
+            SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR;
+
+            public String getName() {
+                return name().toLowerCase();
+            }
+        }
+
+        public record Stat(Type type, Items.VersionId stat, NumberProvider<Integer> value) {
+            public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+                JsonObject object = new JsonObject();
+                object.addProperty("type", generator.identifier(type.name().toLowerCase()));
+                object.addProperty("stat", generator.identifier(stat, version));
+                object.add("value", value.getJson(generator, version, false));
+                return object;
+            }
+
+            public enum Type {
+                CUSTOM, CRAFTED, USED, BROKEN, MINED, KILLED, PICKED_UP, DROPPED, KILLED_BY;
+            }
+        }
+    }
+
+    public record Raider(OptionalBoolean isCaptain, OptionalBoolean hasRaid) implements TypeSpecific {
+        @Override
+        public void registerOverlays(OverlayAccess access) {
+            access.registerOverlay(37);
+        }
+
+        @Override
+        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+            if (version < 37)
+                throw new RuntimeException("Raider specific type is only available from 37");
+            JsonObject object = new JsonObject();
+            object.addProperty("type", "raider");
+            if (isCaptain.isPresent())
+                object.addProperty("is_captain", isCaptain.getAsBoolean());
+            if (hasRaid.isPresent())
+                object.addProperty("has_raid", hasRaid.getAsBoolean());
+            return object;
+        }
+    }
+
+    public record Sheep(OptionalBoolean sheared, Optional<Color> color) implements TypeSpecific {
+        @Override
+        public void registerOverlays(OverlayAccess access) {
+            access.registerOverlay(51);
+            access.registerOverlay(63);
+        }
+
+        @Override
+        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+            if (version < 51)
+                throw new RuntimeException("Sheep specific type is only available from 51");
+            if (color.isPresent() && version >= 63)
+                throw new RuntimeException("Sheep specific type does not support color after 62");
+            JsonObject object = new JsonObject();
+            object.addProperty("type", "sheep");
+            if (sheared().isPresent())
+                object.addProperty("sheared", sheared.getAsBoolean());
+            if (color.isPresent())
+                object.addProperty("color", color.get().getName());
+            return object;
+        }
+
+        public enum Color {
+            WHITE, LIGHT_GRAY, GRAY, BLACK, BROWN, RED, PURPLE, MAGENTA, PINK, BLUE, LIGHT_BLUE, CYAN, LIME, GREEN, ORANGE, YELLOW;
+
+            public String getName() {
+                return name().toLowerCase();
+            }
+        }
+    }
+
+    public record Slime(Optional<NumberProvider<Integer>> size) implements TypeSpecific {
+        @Override
+        public void registerOverlays(OverlayAccess access) {
+            access.registerOverlay(103);
+        }
+
+        @Override
+        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+            JsonObject object = new JsonObject();
+            object.addProperty("type", version < 103 ? "slime" : "cube_mob");
+            if (size.isPresent())
+                object.add("size", size.get().getJson(generator, version, false));
+            return object;
+        }
+    }
+}

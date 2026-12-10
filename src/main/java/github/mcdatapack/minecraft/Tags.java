@@ -1,6 +1,7 @@
 package github.mcdatapack.minecraft;
 
 import github.mcdatapack.minecraft.api.Generator;
+import github.mcdatapack.minecraft.api.TagGenerator;
 
 import static github.mcdatapack.minecraft.Items.*;
 import static github.mcdatapack.minecraft.Main.*;
@@ -1182,7 +1183,7 @@ public class Tags {
                 .add(CAMEL_HUSK_SPAWN_EGG)
                 .add(SULFUR_CUBE_SPAWN_EGG)
                 .add(FROSTBITE_SPAWN_EGG);
-        generator.tag(Generator.TagGenerator.TagType.ENCHANTMENT, "minecraft", "all", Generator.Range.from(42))
+        generator.tag(TagGenerator.TagType.ENCHANTMENT, "minecraft", "all", Generator.Range.from(42))
                 .addTag(_ -> "non_treasure")
                 .addTag(_ -> "treasure");
     }

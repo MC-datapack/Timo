@@ -1,6 +1,7 @@
 package github.mcdatapack.minecraft;
 
 import github.mcdatapack.minecraft.api.Generator;
+import github.mcdatapack.minecraft.api.RecipeGenerator;
 
 import javax.annotation.Nullable;
 
@@ -103,7 +104,7 @@ public class Recipes {
                 .result(COBBLESTONE);
         generator.smithing_transform("timo", "creeper_head")
                 .template(SKULL_POTTERY_SHERD)
-                .base(Generator.RecipeGenerator.IngredientType.TAG, _ -> "skulls")
+                .base(RecipeGenerator.IngredientType.TAG, _ -> "skulls")
                 .addition(GUNPOWDER)
                 .result(CREEPER_HEAD);
         generator.smelting("timo", "crying_obsidian")
@@ -119,7 +120,7 @@ public class Recipes {
                 .result(DANGER_POTTERY_SHERD, 4);
         generator.smithing_transform("timo", "dragon_head")
                 .template(SKULL_POTTERY_SHERD)
-                .base(Generator.RecipeGenerator.IngredientType.TAG, _ -> "skulls")
+                .base(RecipeGenerator.IngredientType.TAG, _ -> "skulls")
                 .addition(END_STONE)
                 .result(DRAGON_HEAD);
         generator.smelting("timo", "dye")
@@ -208,7 +209,7 @@ public class Recipes {
                 .result(PAPER, 3);
         generator.smithing_transform("timo", "piglin_head")
                 .template(SKULL_POTTERY_SHERD)
-                .base(Generator.RecipeGenerator.IngredientType.TAG, _ -> "skulls")
+                .base(RecipeGenerator.IngredientType.TAG, _ -> "skulls")
                 .addition(GOLD_INGOT)
                 .result(PIGLIN_HEAD);
         generator.shapeless("timo", "pink_concrete_powder")
@@ -240,7 +241,7 @@ public class Recipes {
                 .result(PISTON, 8);
         generator.smithing_transform("timo", "player_head")
                 .template(SKULL_POTTERY_SHERD)
-                .base(Generator.RecipeGenerator.IngredientType.TAG, _ -> "skulls")
+                .base(RecipeGenerator.IngredientType.TAG, _ -> "skulls")
                 .addition(COCOA_CROP)
                 .result(PLAYER_HEAD);
         generator.stonecutting("timo", "plenty_pottery_sherd")
@@ -277,7 +278,7 @@ public class Recipes {
                 .result(SHULKER_BOX);
         generator.smithing_transform("timo", "skeleton_skull")
                 .template(SKULL_POTTERY_SHERD)
-                .base(Generator.RecipeGenerator.IngredientType.TAG, _ -> "skulls")
+                .base(RecipeGenerator.IngredientType.TAG, _ -> "skulls")
                 .addition(BONE)
                 .result(SKELETON_SKULL);
         generator.stonecutting("timo", "skull_pottery_sherd")
@@ -299,8 +300,8 @@ public class Recipes {
                 .expereience(6.3f)
                 .cookingTime(400);
         generator.shaped("timo", "terracotta")
-                .key('a', Generator.RecipeGenerator.IngredientType.TAG, _ -> "saplings")
-                .key('b', Generator.RecipeGenerator.IngredientType.TAG, _ -> "terracotta")
+                .key('a', RecipeGenerator.IngredientType.TAG, _ -> "saplings")
+                .key('b', RecipeGenerator.IngredientType.TAG, _ -> "terracotta")
                 .pattern("bbb")
                 .pattern("bab")
                 .pattern("bbb")
@@ -314,7 +315,7 @@ public class Recipes {
                 .result(CONCRETE.white());
         generator.smithing_transform("timo", "whiter_skeleton_skull")
                 .template(SKULL_POTTERY_SHERD)
-                .base(Generator.RecipeGenerator.IngredientType.TAG, _ -> "skulls")
+                .base(RecipeGenerator.IngredientType.TAG, _ -> "skulls")
                 .addition(COAL)
                 .result(WITHER_SKELETON_SKULL);
         generator.shapeless("timo", "yellow_concrete_powder")
@@ -322,45 +323,45 @@ public class Recipes {
                 .result(CONCRETE.yellow());
         generator.smithing_transform("timo", "zombie_head")
                 .template(SKULL_POTTERY_SHERD)
-                .base(Generator.RecipeGenerator.IngredientType.TAG, _ -> "skulls")
+                .base(RecipeGenerator.IngredientType.TAG, _ -> "skulls")
                 .addition(EMERALD)
                 .result(ZOMBIE_HEAD);
 
         generator.stonecutting("timo", "woodcutter/barrel")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(BARREL);
         generator.stonecutting("timo", "woodcutter/bees")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(BEEHIVE);
         generator.stonecutting("timo", "woodcutter/bookshelf")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(BOOKSHELF);
         generator.stonecutting("timo", "woodcutter/bowl")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(BOWL);
         generator.stonecutting("timo", "woodcutter/campfire")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(CAMPFIRE);
         generator.stonecutting("timo", "woodcutter/chest")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(CHEST);
         generator.stonecutting("timo", "woodcutter/crafting_table")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(CRAFTING_TABLE);
         generator.stonecutting("timo", "woodcutter/chiseled_bookshelf")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(CHISELED_BOOKSHELF);
         generator.stonecutting("timo", "woodcutter/jukebox")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(JUKEBOX);
         generator.stonecutting("timo", "woodcutter/note_block")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(NOTE_BLOCK);
         generator.stonecutting("timo", "woodcutter/soul_campfire")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(SOUL_CAMPFIRE);
         generator.stonecutting("timo", "woodcutter/stick")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(STICK);
         generateWoodcutterWoodType(generator, Generator.Range.create(), ACACIA_PLANKS, ACACIA_SAPLING, ACACIA_LOG, ACACIA_HANGING_SIGN, ACACIA_SIGN,
                 ACACIA_DOOR, ACACIA_FENCE, ACACIA_FENCE_GATE, ACACIA_SLAB, ACACIA_STAIRS, ACACIA_TRAPDOOR, ACACIA_SHELF);
@@ -408,7 +409,7 @@ public class Recipes {
                 .ingredient(QUARTZ_BLOCK)
                 .result(QUARTZ, 4);
         generator.shapeless("timo","unpack/wool")
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "wool")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "wool")
                 .result(TRIPWIRE, 4);
         generateMaterialUnpack(generator, DIAMOND, DIAMOND_HELMET, DIAMOND_CHESTPLATE, DIAMOND_LEGGINGS, DIAMOND_BOOTS, DIAMOND_SWORD, DIAMOND_AXE,
                 DIAMOND_PICKAXE, DIAMOND_SHOVEL, DIAMOND_HOE, DIAMOND_SPEAR, DIAMOND_HORSE_ARMOR);
@@ -466,7 +467,7 @@ public class Recipes {
                 .result(CAMEL_SPAWN_EGG);
         generator.shaped("timo", "spawn_eggs/cat")
                 .key('a', TRIPWIRE)
-                .key('b', Generator.RecipeGenerator.IngredientType.TAG, _ -> "fishes")
+                .key('b', RecipeGenerator.IngredientType.TAG, _ -> "fishes")
                 .pattern("aaa")
                 .pattern("aba")
                 .pattern("aaa")
@@ -531,7 +532,7 @@ public class Recipes {
                 .result(DROWNED_SPAWN_EGG);
         generator.shaped("timo", "spawn_eggs/elder_guardian")
                 .key('a', SPONGE)
-                .key('b', Generator.RecipeGenerator.IngredientType.TAG, _ ->  "fishes")
+                .key('b', RecipeGenerator.IngredientType.TAG, _ ->  "fishes")
                 .key('c', PRISMARINE_SHARD, PRISMARINE_CRYSTALS)
                 .pattern("aba")
                 .pattern("aca")
@@ -644,7 +645,7 @@ public class Recipes {
         generator.shaped("timo", "spawn_eggs/llama")
                 .key('a', CHEST)
                 .key('b', LEATHER)
-                .key('c', Generator.RecipeGenerator.IngredientType.TAG, _ -> "wool_carpets")
+                .key('c', RecipeGenerator.IngredientType.TAG, _ -> "wool_carpets")
                 .pattern("bbb")
                 .pattern("cac")
                 .pattern("bbb")
@@ -753,7 +754,7 @@ public class Recipes {
                 .pattern("aaa")
                 .result(SALMON_SPAWN_EGG);
         generator.shaped("timo", "spawn_eggs/sheep")
-                .key('a', Generator.RecipeGenerator.IngredientType.TAG, _ -> "wool")
+                .key('a', RecipeGenerator.IngredientType.TAG, _ -> "wool")
                 .key('b', MUTTON)
                 .pattern("aaa")
                 .pattern("aba")
@@ -761,7 +762,7 @@ public class Recipes {
                 .result(SHEEP_SPAWN_EGG);
         generator.shapeless("timo", "spawn_eggs/shulker")
                 .ingredient(SHULKER_SHELL)
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "skulls")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "skulls")
                 .result(SHULKER_SPAWN_EGG);
         generator.shaped("timo", "spawn_eggs/silverfish")
                 .key('a', CRACKED_STONE_BRICKS)
@@ -835,7 +836,7 @@ public class Recipes {
                 .result(TADPOLE_SPAWN_EGG);
         generator.shapeless("timo", "spawn_eggs/trader_llama")
                 .ingredient(LLAMA_SPAWN_EGG)
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "wool_carpets")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "wool_carpets")
                 .result(TRADER_LLAMA_SPAWN_EGG);
         generator.shaped("timo", "spawn_eggs/tropcial_fish")
                 .key('a', TROPICAL_FISH)
@@ -870,7 +871,7 @@ public class Recipes {
                 .result(VINDICATOR_SPAWN_EGG);
         generator.shapeless("timo", "spawn_eggs/wandering_trader")
                 .ingredient(VILLAGER_SPAWN_EGG)
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "wool_carpets")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "wool_carpets")
                 .result(WANDERING_TRADER_SPAWN_EGG, 2);
         generator.shaped("timo", "spawn_eggs/warden")
                 .key('a', SCULK)
@@ -902,7 +903,7 @@ public class Recipes {
                 .pattern(" b ")
                 .result(WITHER_SPAWN_EGG);
         generator.shaped("timo", "spawn_eggs/wolf")
-                .key('a', Generator.RecipeGenerator.IngredientType.TAG, _ -> "wolf_food")
+                .key('a', RecipeGenerator.IngredientType.TAG, _ -> "wolf_food")
                 .key('b', BONE)
                 .pattern("aaa")
                 .pattern("aba")
@@ -1018,14 +1019,14 @@ public class Recipes {
                                                    VersionId hangingSign, VersionId sign, VersionId door, VersionId fence, VersionId fenceGate, VersionId slab, VersionId stairs, VersionId trapdoor,
                                                    VersionId shelf) {
         generator.stonecutting("timo", "woodcutter/" + plank.id(15), versions)
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "planks")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(plank);
         if (sapling != null)
             generator.stonecutting("timo", "woodcutter/" + sapling.id(15), versions)
-                    .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "saplings")
+                    .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "saplings")
                     .result(sapling);
         generator.stonecutting("timo", "woodcutter/" + log.id(15), versions)
-                .ingredient(Generator.RecipeGenerator.IngredientType.TAG, _ -> "logs")
+                .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "logs")
                 .result(log);
         generator.stonecutting("timo", "woodcutter/" + hangingSign.id(15), versions)
                 .ingredient(plank)
