@@ -328,7 +328,7 @@ public class Generator implements OverlayAccess {
     }
 
     private boolean shouldGenerateFileForOverlay(TypedGenerator generator, Overlay overlay, Overlay minGeneratorVersion) {
-        if (overlay.index() <= minGeneratorVersion.index())
+        if (overlay.index() <= 15 || overlay.index() <= minGeneratorVersion.index())
             return true;
         File file = generator.getFile(overlay);
         String data = generator.getFileContent(overlay);
@@ -363,37 +363,51 @@ public class Generator implements OverlayAccess {
             }
         }
 
-        int maxVersion = (int) Math.pow(10, (int) Math.log10(this.maxVersion.getDataPackVersion()) + 1);
-        File mcmeta = new File(resourceDict, "pack.mcmeta");
-        JsonObject meta = new JsonObject();
-        JsonObject pack = new JsonObject();
-        pack.addProperty("pack_format", 15);
-        JsonObject versionRange = new JsonObject();
-        versionRange.addProperty("min_inclusive", minVersion.getDataPackVersion());
-        versionRange.addProperty("max_inclusive", maxVersion);
-        pack.add("supported_formats", versionRange);
-        pack.addProperty("min_format", minVersion.getDataPackVersion());
-        pack.addProperty("max_format", maxVersion);
-        pack.addProperty("description", "This Data Pack adds many new recipes, advancements and structures. This Data Pack improves many Loot Tables.");
-        meta.add("pack", pack);
-        JsonObject overlays = new JsonObject();
-        JsonArray entries = new JsonArray();
-        for (Overlay overlay : overlayVersions) {
-            if (overlay == minVersion)
-                continue;
-            JsonObject entry = new JsonObject();
-            JsonArray versions = new JsonArray();
-            versions.add(overlay.getDataPackVersion());
-            versions.add(maxVersion);
-            entry.add("formats", versions);
-            entry.addProperty("min_format", overlay.getDataPackVersion());
-            entry.addProperty("max_format", maxVersion);
-            entry.addProperty("directory", "overlay_" + overlay.getDataPackVersion());
-            entries.add(entry);
+        {
+            int maxVersion = (int) Math.pow(10, (int) Math.log10(this.maxVersion.getDataPackVersion()) + 1);
+            File mcmeta = new File(resourceDict, "1.20/pack.mcmeta");
+            JsonObject meta = new JsonObject();
+            JsonObject pack = new JsonObject();
+            pack.addProperty("pack_format", 15);
+            JsonObject versionRange = new JsonObject();
+            versionRange.addProperty("min_inclusive", 15);
+            versionRange.addProperty("max_inclusive", maxVersion);
+            pack.add("supported_formats", versionRange);
+            pack.addProperty("min_format", 15);
+            pack.addProperty("max_format", maxVersion);
+            pack.addProperty("description", "This Data Pack adds many new recipes, advancements and structures. This Data Pack improves many Loot Tables.");
+            meta.add("pack", pack);
+            JsonObject overlays = new JsonObject();
+            JsonArray entries = new JsonArray();
+            for (Overlay overlay : overlayVersions) {
+                if (overlay.index() <= 15)
+                    continue;
+                JsonObject entry = new JsonObject();
+                JsonArray versions = new JsonArray();
+                versions.add(overlay.getDataPackVersion());
+                versions.add(maxVersion);
+                entry.add("formats", versions);
+                entry.addProperty("min_format", overlay.getDataPackVersion());
+                entry.addProperty("max_format", maxVersion);
+                entry.addProperty("directory", "overlay_" + overlay.getDataPackVersion());
+                entries.add(entry);
+            }
+            overlays.add("entries", entries);
+            meta.add("overlays", overlays);
+            write(mcmeta, gson.toJson(meta));
         }
-        overlays.add("entries", entries);
-        meta.add("overlays", overlays);
-        write(mcmeta, gson.toJson(meta));
+
+        for (MinecraftVersionOverlay overlay : overlayVersions.stream().filter(overlay -> overlay.index() < 15)
+                .map(overlay -> (MinecraftVersionOverlay) overlay)
+                .toList()) {
+            File mcmeta = new File(resourceDict, overlay.minecraftVersion() + "/pack.mcmeta");
+            JsonObject meta = new JsonObject();
+            JsonObject pack = new JsonObject();
+            pack.addProperty("pack_format", overlay.getDataPackVersion());
+            pack.addProperty("description", "This Data Pack adds many new recipes, advancements and structures. This Data Pack improves many Loot Tables.");
+            meta.add("pack", pack);
+            write(mcmeta, gson.toJson(meta));
+        }
     }
 
     private void write(File file, String object) {
