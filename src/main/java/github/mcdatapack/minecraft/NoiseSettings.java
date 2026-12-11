@@ -3,12 +3,13 @@ package github.mcdatapack.minecraft;
 import github.mcdatapack.minecraft.api.Either;
 import github.mcdatapack.minecraft.api.Generator;
 import github.mcdatapack.minecraft.api.NoiseSettingsGenerator;
+import github.mcdatapack.minecraft.api.OverlayAccess;
 
 import static github.mcdatapack.minecraft.Items.*;
 
 public class NoiseSettings {
     public static void generateNoiseSettings(Generator generator) {
-        generator.noiseSettings("timo", "rich", Generator.Range.to(121))
+        generator.noiseSettings("timo", "rich", Generator.Range.to(OverlayAccess.Overlay.byIndex(121)))
                 .seaLevel(-550)
                 .aquifersEnabled()
                 .oreVeinsEnabled()
@@ -122,7 +123,7 @@ public class NoiseSettings {
                 .veinToggle(new NoiseSettingsGenerator.NoiseRouter.ConstantValueDensityFunction(0))
                 .veinRidged(new NoiseSettingsGenerator.NoiseRouter.ConstantValueDensityFunction(0))
                 .veinGap(new NoiseSettingsGenerator.NoiseRouter.ConstantValueDensityFunction(0));
-        generator.noiseSettings("timo", "rich", Generator.Range.from(122))
+        generator.noiseSettings("timo", "rich", Generator.Range.from(OverlayAccess.Overlay.byIndex(122)))
                 .seaLevel(-550)
                 .aquifersEnabled()
                 .oreVeinsEnabled()

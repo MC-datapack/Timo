@@ -43,12 +43,12 @@ public class StructureSetGenerator extends Generator.TypedGenerator {
     }
 
     @Override
-    protected String getTypeInfix(int version) {
+    protected String getTypeInfix(OverlayAccess.Overlay version) {
         return "worldgen/structure_set";
     }
 
     @Override
-    protected JsonObject createJson(int version) {
+    protected JsonObject createJson(OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
         JsonArray structures = new JsonArray();
         for (Pair<Integer, Items.VersionId> pair : this.structures) {

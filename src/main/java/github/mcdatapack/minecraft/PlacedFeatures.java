@@ -9,7 +9,7 @@ import static github.mcdatapack.minecraft.Main.*;
 
 public class PlacedFeatures {
     public static void generatePlacedFeatures(Generator generator) {
-        generator.placedFeature("timo", "pitcher_plant_patch", Generator.Range.to(FLOWER_FEATURE_REMOVED - 1))
+        generator.placedFeature("timo", "pitcher_plant_patch", Generator.Range.to(FLOWER_FEATURE_REMOVED.sub(1)))
                 .configuredFeature(_ -> "timo:pitcher_plant_patch")
                 .addPlacementModifier(new PlacedFeatureGenerator.RaritiyFilterPlacementModifier(12))
                 .addPlacementModifier(new PlacedFeatureGenerator.InSquarePlacementModifier())
@@ -30,7 +30,7 @@ public class PlacedFeatures {
         generator.placedFeature("timo", "pitcher_plant")
                 .configuredFeature(_ -> "timo:pitcher_plant")
                 .addPlacementModifier(new PlacedFeatureGenerator.ReplaceablePlacementModifier());
-        generator.placedFeature("timo", "torchflower_patch", Generator.Range.to(FLOWER_FEATURE_REMOVED - 1))
+        generator.placedFeature("timo", "torchflower_patch", Generator.Range.to(FLOWER_FEATURE_REMOVED.sub(1)))
                 .configuredFeature(_ -> "timo:torchflower_patch")
                 .addPlacementModifier(new PlacedFeatureGenerator.RaritiyFilterPlacementModifier(12))
                 .addPlacementModifier(new PlacedFeatureGenerator.InSquarePlacementModifier())

@@ -86,19 +86,19 @@ public final class LocationPredicate {
         generator.registerOverlay(33);
     }
 
-    public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+    public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
         if (biome.isPresent())
-            object.addProperty(version < 33 ? "biome" : "biomes", generator.identifier(biome.get(), version));
+            object.addProperty(version.getDataPackVersion() < 33 ? "biome" : "biomes", generator.identifier(biome.get(), version));
         if (dimension.isPresent())
             object.addProperty("dimension", generator.identifier(dimension.get(), version));
         if (fluid.isPresent()) {
             JsonObject fluid = new JsonObject();
-            fluid.addProperty(version < 33 ? "fluid" : "fluids", generator.identifier(this.fluid.get(), version));
+            fluid.addProperty(version.getDataPackVersion() < 33 ? "fluid" : "fluids", generator.identifier(this.fluid.get(), version));
             object.add("fluid", fluid);
         } else if (fluidTag.isPresent()) {
             JsonObject fluid = new JsonObject();
-            fluid.addProperty(version < 33 ? "tag" : "fluids", generator.identifier(this.fluidTag.get(), version));
+            fluid.addProperty(version.getDataPackVersion() < 33 ? "tag" : "fluids", generator.identifier(this.fluidTag.get(), version));
             object.add("fluid", fluid);
         }
         if (light.isPresent())
@@ -113,7 +113,7 @@ public final class LocationPredicate {
         if (smokey.isPresent())
             object.addProperty("smokey", smokey.getAsBoolean());
         if (structure.isPresent())
-            object.addProperty(version < 33 ? "structure" : "structures", generator.identifier(structure.get(), version));
+            object.addProperty(version.getDataPackVersion() < 33 ? "structure" : "structures", generator.identifier(structure.get(), version));
         if (block.size() > 0) {
             JsonObject block = new JsonObject();
             JsonArray blocks = new JsonArray();
@@ -123,7 +123,7 @@ public final class LocationPredicate {
             object.add("block", block);
         } else if (blockTag.isPresent()) {
             JsonObject block = new JsonObject();
-            block.addProperty(version < 33 ? "tag" : "blocks", generator.identifier(blockTag.get(), version));
+            block.addProperty(version.getDataPackVersion() < 33 ? "tag" : "blocks", generator.identifier(blockTag.get(), version));
             object.add("block", block);
         }
         return object;

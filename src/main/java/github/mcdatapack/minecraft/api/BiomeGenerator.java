@@ -56,14 +56,14 @@ public class BiomeGenerator extends Generator.TypedGenerator {
     }
 
     @Override
-    protected String getTypeInfix(int version) {
+    protected String getTypeInfix(OverlayAccess.Overlay version) {
         return "worldgen/biome";
     }
 
     @Override
-    protected JsonObject createJson(int version) {
+    protected JsonObject createJson(OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
-        if (version < 49) {
+        if (version.getDataPackVersion() < 49) {
             object.addProperty("temperature", temperature);
             object.addProperty("downfall", downfall);
             object.addProperty("has_precipitation", hasPrecipitation);
@@ -169,7 +169,7 @@ public class BiomeGenerator extends Generator.TypedGenerator {
                 features.add(setArray);
             }
             object.add("features", features);
-        } else if (version < 90) {
+        } else if (version.getDataPackVersion() < 90) {
             object.addProperty("temperature", temperature);
             object.addProperty("downfall", downfall);
             object.addProperty("has_precipitation", hasPrecipitation);
@@ -275,7 +275,7 @@ public class BiomeGenerator extends Generator.TypedGenerator {
                 features.add(setArray);
             }
             object.add("features", features);
-        } else if (version < 111) {
+        } else if (version.getDataPackVersion() < 111) {
             object.addProperty("temperature", temperature);
             object.addProperty("downfall", downfall);
             object.addProperty("has_precipitation", hasPrecipitation);

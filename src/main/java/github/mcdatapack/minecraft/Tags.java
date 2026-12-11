@@ -1,6 +1,7 @@
 package github.mcdatapack.minecraft;
 
 import github.mcdatapack.minecraft.api.Generator;
+import github.mcdatapack.minecraft.api.OverlayAccess;
 import github.mcdatapack.minecraft.api.TagGenerator;
 
 import static github.mcdatapack.minecraft.Items.*;
@@ -16,7 +17,7 @@ public class Tags {
                 .add(COAL)
                 .add(LAPIS_LAZULI)
                 .add(COPPER_INGOT);
-        generator.biomeTag("minecraft", "all_biomes_without_ocean", Generator.Range.to(PALE_OAK - 1))
+        generator.biomeTag("minecraft", "all_biomes_without_ocean", Generator.Range.to(PALE_OAK.sub(1)))
                 .add(_ -> "minecraft:badlands")
                 .add(_ -> "minecraft:bamboo_jungle")
                 .add(_ -> "minecraft:beach")
@@ -59,7 +60,7 @@ public class Tags {
                 .add(_ -> "minecraft:windswept_hills")
                 .add(_ -> "minecraft:windswept_savanna")
                 .add(_ -> "minecraft:wooded_badlands");
-        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(PALE_OAK, SULFUR - 1))
+        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(PALE_OAK, SULFUR.sub(1)))
                 .add(_ -> "minecraft:badlands")
                 .add(_ -> "minecraft:bamboo_jungle")
                 .add(_ -> "minecraft:beach")
@@ -103,7 +104,7 @@ public class Tags {
                 .add(_ -> "minecraft:windswept_savanna")
                 .add(_ -> "minecraft:wooded_badlands")
                 .add(_ -> "minecraft:pale_garden");
-        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(SULFUR, POPLAR - 1))
+        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(SULFUR, POPLAR.sub(1)))
                 .add(_ -> "minecraft:badlands")
                 .add(_ -> "minecraft:bamboo_jungle")
                 .add(_ -> "minecraft:beach")
@@ -148,7 +149,7 @@ public class Tags {
                 .add(_ -> "minecraft:wooded_badlands")
                 .add(_ -> "minecraft:pale_garden")
                 .add(_ -> "minecraft:sulfur_caves");
-        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(POPLAR, FROSTBITE - 1))
+        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(POPLAR, FROSTBITE.sub(1)))
                 .add(_ -> "minecraft:badlands")
                 .add(_ -> "minecraft:bamboo_jungle")
                 .add(_ -> "minecraft:beach")
@@ -274,7 +275,7 @@ public class Tags {
                 .add(BUDDING_AMETHYST)
                 .add(REINFORCED_DEEPSLATE)
                 .add(SPAWNER);
-        generator.itemTag("timo", "spawn_eggs", Generator.Range.to(BREEZE - 1))
+        generator.itemTag("timo", "spawn_eggs", Generator.Range.to(BREEZE.sub(1)))
                 .add(ALLAY_SPAWN_EGG)
                 .add(AXOLOTL_SPAWN_EGG)
                 .add(BAT_SPAWN_EGG)
@@ -351,7 +352,7 @@ public class Tags {
                 .add(ZOMBIE_SPAWN_EGG)
                 .add(ZOMBIE_VILLAGER_SPAWN_EGG)
                 .add(ZOMBIFIED_PIGLIN_SPAWN_EGG);
-        generator.itemTag("timo", "spawn_eggs", new Generator.Range(BREEZE, ARMADILLO - 1))
+        generator.itemTag("timo", "spawn_eggs", new Generator.Range(BREEZE, ARMADILLO.sub(1)))
                 .add(ALLAY_SPAWN_EGG)
                 .add(AXOLOTL_SPAWN_EGG)
                 .add(BAT_SPAWN_EGG)
@@ -429,7 +430,7 @@ public class Tags {
                 .add(ZOMBIE_VILLAGER_SPAWN_EGG)
                 .add(ZOMBIFIED_PIGLIN_SPAWN_EGG)
                 .add(BREEZE_SPAWN_EGG);
-        generator.itemTag("timo", "spawn_eggs", new Generator.Range(ARMADILLO, BOGGED - 1))
+        generator.itemTag("timo", "spawn_eggs", new Generator.Range(ARMADILLO, BOGGED.sub(1)))
                 .add(ALLAY_SPAWN_EGG)
                 .add(AXOLOTL_SPAWN_EGG)
                 .add(BAT_SPAWN_EGG)
@@ -508,7 +509,7 @@ public class Tags {
                 .add(ZOMBIFIED_PIGLIN_SPAWN_EGG)
                 .add(BREEZE_SPAWN_EGG)
                 .add(ARMADILLO_SPAWN_EGG);
-        generator.itemTag("timo", "spawn_eggs", new Generator.Range(BOGGED, PALE_OAK - 1))
+        generator.itemTag("timo", "spawn_eggs", new Generator.Range(BOGGED, PALE_OAK.sub(1)))
                 .add(ALLAY_SPAWN_EGG)
                 .add(AXOLOTL_SPAWN_EGG)
                 .add(BAT_SPAWN_EGG)
@@ -588,7 +589,7 @@ public class Tags {
                 .add(BREEZE_SPAWN_EGG)
                 .add(ARMADILLO_SPAWN_EGG)
                 .add(BOGGED_SPAWN_EGG);
-        generator.itemTag("timo", "spawn_eggs", new Generator.Range(PALE_OAK, HAPPY_GHAST - 1))
+        generator.itemTag("timo", "spawn_eggs", new Generator.Range(PALE_OAK, HAPPY_GHAST.sub(1)))
                 .add(ALLAY_SPAWN_EGG)
                 .add(AXOLOTL_SPAWN_EGG)
                 .add(BAT_SPAWN_EGG)
@@ -669,7 +670,7 @@ public class Tags {
                 .add(ARMADILLO_SPAWN_EGG)
                 .add(BOGGED_SPAWN_EGG)
                 .add(CREAKING_SPAWN_EGG);
-        generator.itemTag("timo", "spawn_eggs", new Generator.Range(HAPPY_GHAST, SHELF - 1))
+        generator.itemTag("timo", "spawn_eggs", new Generator.Range(HAPPY_GHAST, SHELF.sub(1)))
                 .add(ALLAY_SPAWN_EGG)
                 .add(AXOLOTL_SPAWN_EGG)
                 .add(BAT_SPAWN_EGG)
@@ -751,7 +752,7 @@ public class Tags {
                 .add(BOGGED_SPAWN_EGG)
                 .add(CREAKING_SPAWN_EGG)
                 .add(HAPPY_GHAST_SPAWN_EGG);
-        generator.itemTag("timo", "spawn_eggs", new Generator.Range(SHELF, SPEAR - 1))
+        generator.itemTag("timo", "spawn_eggs", new Generator.Range(SHELF, SPEAR.sub(1)))
                 .add(ALLAY_SPAWN_EGG)
                 .add(AXOLOTL_SPAWN_EGG)
                 .add(BAT_SPAWN_EGG)
@@ -834,7 +835,7 @@ public class Tags {
                 .add(CREAKING_SPAWN_EGG)
                 .add(HAPPY_GHAST_SPAWN_EGG)
                 .add(COPPER_GOLEM_SPAWN_EGG);
-        generator.itemTag("timo", "spawn_eggs", new Generator.Range(SPEAR, PARCHED - 1))
+        generator.itemTag("timo", "spawn_eggs", new Generator.Range(SPEAR, PARCHED.sub(1)))
                 .add(ALLAY_SPAWN_EGG)
                 .add(AXOLOTL_SPAWN_EGG)
                 .add(BAT_SPAWN_EGG)
@@ -919,7 +920,7 @@ public class Tags {
                 .add(COPPER_GOLEM_SPAWN_EGG)
                 .add(NAUTILUS_SPAWN_EGG)
                 .add(ZOMBIE_NAUTILUS_SPAWN_EGG);
-        generator.itemTag("timo", "spawn_eggs", new Generator.Range(PARCHED, SULFUR - 1))
+        generator.itemTag("timo", "spawn_eggs", new Generator.Range(PARCHED, SULFUR.sub(1)))
                 .add(ALLAY_SPAWN_EGG)
                 .add(AXOLOTL_SPAWN_EGG)
                 .add(BAT_SPAWN_EGG)
@@ -1006,7 +1007,7 @@ public class Tags {
                 .add(ZOMBIE_NAUTILUS_SPAWN_EGG)
                 .add(PARCHED_SPAWN_EGG)
                 .add(CAMEL_HUSK_SPAWN_EGG);
-        generator.itemTag("timo", "spawn_eggs", new Generator.Range(SULFUR, FROSTBITE - 1))
+        generator.itemTag("timo", "spawn_eggs", new Generator.Range(SULFUR, FROSTBITE.sub(1)))
                 .add(ALLAY_SPAWN_EGG)
                 .add(AXOLOTL_SPAWN_EGG)
                 .add(BAT_SPAWN_EGG)
@@ -1183,7 +1184,7 @@ public class Tags {
                 .add(CAMEL_HUSK_SPAWN_EGG)
                 .add(SULFUR_CUBE_SPAWN_EGG)
                 .add(FROSTBITE_SPAWN_EGG);
-        generator.tag(TagGenerator.TagType.ENCHANTMENT, "minecraft", "all", Generator.Range.from(42))
+        generator.tag(TagGenerator.TagType.ENCHANTMENT, "minecraft", "all", Generator.Range.from(OverlayAccess.Overlay.byIndex(42)))
                 .addTag(_ -> "non_treasure")
                 .addTag(_ -> "treasure");
     }

@@ -11,7 +11,7 @@ public record UniformNumber<T extends Number>(Optional<T> min, Optional<T> max) 
     }
 
     @Override
-    public JsonElement getJson(Generator.TypedGenerator generator, int version, boolean addType) {
+    public JsonElement getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version, boolean addType) {
         JsonObject object = new JsonObject();
         if (addType)
             object.addProperty("type", generator.identifier("uniform"));

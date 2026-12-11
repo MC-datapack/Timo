@@ -215,7 +215,7 @@ public class Recipes {
         generator.shapeless("timo", "pink_concrete_powder")
                 .ingredient(CONCRETE_POWDER.pink())
                 .result(CONCRETE.pink());
-        generator.shaped("timo", "piston", Generator.Range.to(PALE_OAK - 1))
+        generator.shaped("timo", "piston", Generator.Range.to(PALE_OAK.sub(1)))
                 .key('a', STICKY_PISTON)
                 .key('b', WATER_BUCKET, ICE, OAK_SAPLING, BIRCH_SAPLING, SPRUCE_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, DARK_OAK_SAPLING,
                         MANGROVE_PROPAGULE, CHERRY_SAPLING)
@@ -223,7 +223,7 @@ public class Recipes {
                 .pattern("aba")
                 .pattern("aaa")
                 .result(PISTON, 8);
-        generator.shaped("timo", "piston", new Generator.Range(PALE_OAK, POPLAR - 1))
+        generator.shaped("timo", "piston", new Generator.Range(PALE_OAK, POPLAR.sub(1)))
                 .key('a', STICKY_PISTON)
                 .key('b', WATER_BUCKET, ICE, OAK_SAPLING, BIRCH_SAPLING, SPRUCE_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, DARK_OAK_SAPLING,
                         MANGROVE_PROPAGULE, CHERRY_SAPLING, PALE_OAK_SAPLING)
@@ -946,7 +946,7 @@ public class Recipes {
                 .pattern("bcb")
                 .pattern("dad")
                 .result(BOGGED_SPAWN_EGG);
-        generator.shaped("timo", "spawn_eggs/breeze", new Generator.Range(BREEZE, BREEZE_ROD - 1))
+        generator.shaped("timo", "spawn_eggs/breeze", new Generator.Range(BREEZE, BREEZE_ROD.sub(1)))
                 .key('a', WIND_CHARGE)
                 .key('b', COPPER_BLOCK.weathering().unaffected(), COPPER_BLOCK.waxed().unaffected())
                 .key('c', WIND_CHARGE)
@@ -1018,38 +1018,38 @@ public class Recipes {
     private static void generateWoodcutterWoodType(Generator generator, Generator.Range versions, VersionId plank, @Nullable Items.VersionId sapling, VersionId log,
                                                    VersionId hangingSign, VersionId sign, VersionId door, VersionId fence, VersionId fenceGate, VersionId slab, VersionId stairs, VersionId trapdoor,
                                                    VersionId shelf) {
-        generator.stonecutting("timo", "woodcutter/" + plank.id(15), versions)
+        generator.stonecutting("timo", "woodcutter/" + plank.id(generator.minVersion()), versions)
                 .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "planks")
                 .result(plank);
         if (sapling != null)
-            generator.stonecutting("timo", "woodcutter/" + sapling.id(15), versions)
+            generator.stonecutting("timo", "woodcutter/" + sapling.id(generator.minVersion()), versions)
                     .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "saplings")
                     .result(sapling);
-        generator.stonecutting("timo", "woodcutter/" + log.id(15), versions)
+        generator.stonecutting("timo", "woodcutter/" + log.id(generator.minVersion()), versions)
                 .ingredient(RecipeGenerator.IngredientType.TAG, _ -> "logs")
                 .result(log);
-        generator.stonecutting("timo", "woodcutter/" + hangingSign.id(15), versions)
+        generator.stonecutting("timo", "woodcutter/" + hangingSign.id(generator.minVersion()), versions)
                 .ingredient(plank)
                 .result(hangingSign);
-        generator.stonecutting("timo", "woodcutter/" + sign.id(15), versions)
+        generator.stonecutting("timo", "woodcutter/" + sign.id(generator.minVersion()), versions)
                 .ingredient(plank)
                 .result(sign, 3);
-        generator.stonecutting("timo", "woodcutter/" + door.id(15), versions)
+        generator.stonecutting("timo", "woodcutter/" + door.id(generator.minVersion()), versions)
                 .ingredient(plank)
                 .result(door);
-        generator.stonecutting("timo", "woodcutter/" + fence.id(15), versions)
+        generator.stonecutting("timo", "woodcutter/" + fence.id(generator.minVersion()), versions)
                 .ingredient(plank)
                 .result(fence, 6);
-        generator.stonecutting("timo", "woodcutter/" + fenceGate.id(15), versions)
+        generator.stonecutting("timo", "woodcutter/" + fenceGate.id(generator.minVersion()), versions)
                 .ingredient(plank)
                 .result(fenceGate);
-        generator.stonecutting("timo", "woodcutter/" + slab.id(15), versions)
+        generator.stonecutting("timo", "woodcutter/" + slab.id(generator.minVersion()), versions)
                 .ingredient(plank)
                 .result(slab, 2);
-        generator.stonecutting("timo", "woodcutter/" + stairs.id(15), versions)
+        generator.stonecutting("timo", "woodcutter/" + stairs.id(generator.minVersion()), versions)
                 .ingredient(plank)
                 .result(stairs);
-        generator.stonecutting("timo", "woodcutter/" + trapdoor.id(15), versions)
+        generator.stonecutting("timo", "woodcutter/" + trapdoor.id(generator.minVersion()), versions)
                 .ingredient(plank)
                 .result(trapdoor);
         generator.stonecutting("timo", "woodcutter/" + shelf.id(SHELF), Generator.Range.intersection(versions, Generator.Range.from(SHELF)))
@@ -1060,28 +1060,28 @@ public class Recipes {
     private static void generateMaterialUnpack(Generator generator, VersionId base,
                                                VersionId helmet, VersionId chestplate, VersionId leggings, VersionId boots, @Nullable Items.VersionId sword, @Nullable Items.VersionId axe,
                                                @Nullable Items.VersionId pickaxe, @Nullable Items.VersionId shovel, @Nullable Items.VersionId hoe, @Nullable Items.VersionId spear, @Nullable Items.VersionId horseArmor) {
-        generator.shapeless("timo", "unpack/" + boots.id(15))
+        generator.shapeless("timo", "unpack/" + boots.id(generator.minVersion()))
                 .ingredient(boots)
                 .result(base, 4);
-        generator.shapeless("timo", "unpack/" + leggings.id(15))
+        generator.shapeless("timo", "unpack/" + leggings.id(generator.minVersion()))
                 .ingredient(leggings)
                 .result(base, 7);
-        generator.shapeless("timo", "unpack/" + chestplate.id(15))
+        generator.shapeless("timo", "unpack/" + chestplate.id(generator.minVersion()))
                 .ingredient(chestplate)
                 .result(base, 8);
-        generator.shapeless("timo", "unpack/" + helmet.id(15))
+        generator.shapeless("timo", "unpack/" + helmet.id(generator.minVersion()))
                 .ingredient(helmet)
                 .result(base, 5);
         if (sword != null)
-            generator.shapeless("timo", "unpack/" + sword.id(15))
+            generator.shapeless("timo", "unpack/" + sword.id(generator.minVersion()))
                     .ingredient(sword, hoe)
                     .result(base, 2);
         if (axe != null)
-            generator.shapeless("timo", "unpack/" + axe.id(15))
+            generator.shapeless("timo", "unpack/" + axe.id(generator.minVersion()))
                     .ingredient(pickaxe, axe)
                     .result(base, 3);
         if (shovel != null)
-            generator.shapeless("timo", "unpack/" + shovel.id(15))
+            generator.shapeless("timo", "unpack/" + shovel.id(generator.minVersion()))
                     .ingredient(shovel)
                     .result(base);
         if (spear != null)
@@ -1089,7 +1089,7 @@ public class Recipes {
                     .ingredient(spear)
                     .result(base);
         if (horseArmor != null)
-            generator.shapeless("timo", "unpack/" + horseArmor.id(15))
+            generator.shapeless("timo", "unpack/" + horseArmor.id(generator.minVersion()))
                     .ingredient(horseArmor)
                     .result(base, 6);
     }

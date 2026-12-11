@@ -85,7 +85,7 @@ public class Advancements {
                 .criterion("skeleton", new AdvancementGenerator.RecipeCrafted(_ -> "timo:skeleton_skull", Optional.empty()))
                 .criterion("wither_skeleton", new AdvancementGenerator.RecipeCrafted(_ -> "timo:whiter_skeleton_skull", Optional.empty()))
                 .criterion("zombie", new AdvancementGenerator.RecipeCrafted(_ -> "timo:zombie_head", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/pottery_sherds", Generator.Range.to(BREEZE_ROD - 1))
+        generator.advancement("timo", "tab_recipes/pottery_sherds", Generator.Range.to(BREEZE_ROD.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 ANGLER_POTTERY_SHERD, false
@@ -170,7 +170,7 @@ public class Advancements {
                 .criterion("chain", new AdvancementGenerator.RecipeCrafted(_ -> "timo:chain", Optional.empty()))
                 .criterion("paper", new AdvancementGenerator.RecipeCrafted(_ -> "timo:paper", Optional.empty()))
                 .criterion("shulker", new AdvancementGenerator.RecipeCrafted(_ -> "timo:shulker", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/spawn_eggs", Generator.Range.to(ARMADILLO - 1))
+        generator.advancement("timo", "tab_recipes/spawn_eggs", Generator.Range.to(ARMADILLO.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 PIG_SPAWN_EGG, false
@@ -256,7 +256,7 @@ public class Advancements {
                 .criterion("zombie_horse", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/zombie_horse", Optional.empty()))
                 .criterion("zombie_villager", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/zombie_villager", Optional.empty()))
                 .criterion("zombified_piglin", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/zombified_piglin", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(ARMADILLO, BOGGED - 1))
+        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(ARMADILLO, BOGGED.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 PIG_SPAWN_EGG, false
@@ -343,7 +343,7 @@ public class Advancements {
                 .criterion("zombie_villager", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/zombie_villager", Optional.empty()))
                 .criterion("zombified_piglin", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/zombified_piglin", Optional.empty()))
                 .criterion("armadillo", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/armadillo", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(BOGGED, BREEZE - 1))
+        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(BOGGED, BREEZE.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 PIG_SPAWN_EGG, false
@@ -431,7 +431,7 @@ public class Advancements {
                 .criterion("zombified_piglin", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/zombified_piglin", Optional.empty()))
                 .criterion("armadillo", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/armadillo", Optional.empty()))
                 .criterion("bogged", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/bogged", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(BREEZE, PALE_OAK - 1))
+        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(BREEZE, PALE_OAK.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 PIG_SPAWN_EGG, false
@@ -520,7 +520,7 @@ public class Advancements {
                 .criterion("armadillo", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/armadillo", Optional.empty()))
                 .criterion("bogged", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/bogged", Optional.empty()))
                 .criterion("breeze", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/breeze", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(PALE_OAK, HAPPY_GHAST - 1))
+        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(PALE_OAK, HAPPY_GHAST.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 PIG_SPAWN_EGG, false
@@ -610,7 +610,7 @@ public class Advancements {
                 .criterion("bogged", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/bogged", Optional.empty()))
                 .criterion("breeze", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/breeze", Optional.empty()))
                 .criterion("creaking", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/creaking", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(HAPPY_GHAST, SPEAR - 1))
+        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(HAPPY_GHAST, SPEAR.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 PIG_SPAWN_EGG, false
@@ -701,7 +701,7 @@ public class Advancements {
                 .criterion("breeze", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/breeze", Optional.empty()))
                 .criterion("creaking", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/creaking", Optional.empty()))
                 .criterion("happy_ghast", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/happy_ghast", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(SPEAR, PARCHED - 1))
+        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(SPEAR, PARCHED.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 PIG_SPAWN_EGG, false
@@ -793,7 +793,7 @@ public class Advancements {
                 .criterion("creaking", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/creaking", Optional.empty()))
                 .criterion("nautilus", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/nautilus", Optional.empty()))
                 .criterion("zombie_nautilus", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/zombie_nautilus", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(PARCHED, SHELF - 1))
+        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(PARCHED, SHELF.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 PIG_SPAWN_EGG, false
@@ -887,7 +887,7 @@ public class Advancements {
                 .criterion("zombie_nautilus", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/zombie_nautilus", Optional.empty()))
                 .criterion("parched", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/parched", Optional.empty()))
                 .criterion("camel_husk", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/camel_husk", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(SHELF, SULFUR - 1))
+        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(SHELF, SULFUR.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 PIG_SPAWN_EGG, false
@@ -982,7 +982,7 @@ public class Advancements {
                 .criterion("parched", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/parched", Optional.empty()))
                 .criterion("camel_husk", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/camel_husk", Optional.empty()))
                 .criterion("copper_golem", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/copper_golem", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(SULFUR, FROSTBITE - 1))
+        generator.advancement("timo", "tab_recipes/spawn_eggs", new Generator.Range(SULFUR, FROSTBITE.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 PIG_SPAWN_EGG, false
@@ -1175,7 +1175,7 @@ public class Advancements {
                 .criterion("copper_golem", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/copper_golem", Optional.empty()))
                 .criterion("sulfur_cube", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/sulfur_cube", Optional.empty()))
                 .criterion("frostbite", new AdvancementGenerator.RecipeCrafted(_ -> "timo:spawn_eggs/frostbite", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/woodcutter", Generator.Range.to(PALE_OAK - 1))
+        generator.advancement("timo", "tab_recipes/woodcutter", Generator.Range.to(PALE_OAK.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 OAK_PLANKS, false
@@ -1313,7 +1313,7 @@ public class Advancements {
                 .criterion("warped_slab", new AdvancementGenerator.RecipeCrafted(_ -> "timo:woodcutter/warped_slab", Optional.empty()))
                 .criterion("warped_stairs", new AdvancementGenerator.RecipeCrafted(_ -> "timo:woodcutter/warped_stairs", Optional.empty()))
                 .criterion("warped_trapdoor", new AdvancementGenerator.RecipeCrafted(_ -> "timo:woodcutter/warped_trapdoor", Optional.empty()));
-        generator.advancement("timo", "tab_recipes/woodcutter", new Generator.Range(PALE_OAK, POPLAR - 1))
+        generator.advancement("timo", "tab_recipes/woodcutter", new Generator.Range(PALE_OAK, POPLAR.sub(1)))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 OAK_PLANKS, false

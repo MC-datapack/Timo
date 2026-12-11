@@ -19,7 +19,7 @@ public class TagGenerator extends Generator.TypedGenerator {
     protected TagGenerator(TagType type, OverlayAccess generator, String fileName, String namespace) {
         super(generator, fileName, namespace);
         this.type = type;
-        if (type.minVersion > generator.minVersion())
+        if (type.minVersion > generator.minVersion().getDataPackVersion())
             generator.registerOverlay(type.minVersion);
         if (type.changesWithVersion != -1)
             generator.registerOverlay(type.changesWithVersion);
@@ -51,12 +51,12 @@ public class TagGenerator extends Generator.TypedGenerator {
     }
 
     @Override
-    protected String getTypeInfix(int version) {
-        return "tags/" + type.infix.apply(version);
+    protected String getTypeInfix(OverlayAccess.Overlay version) {
+        return "tags/" + type.infix.id(version);
     }
 
     @Override
-    protected JsonObject createJson(int version) {
+    protected JsonObject createJson(OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
         object.addProperty("replace", replace);
         JsonArray values = new JsonArray();
@@ -104,17 +104,17 @@ public class TagGenerator extends Generator.TypedGenerator {
         WORLDGEN_STRUCTURE(_ -> "worldgen/structure", 8),
         WORLDGEN_WORLD_PRESET(_ -> "worldgen/world_preset", 10);
 
-        private final IntFunction<String> infix;
+        private final Items.VersionId infix;
         private final int minVersion;
         private final int changesWithVersion;
 
-        TagType(IntFunction<String> infix, int minVersion, int changesWithVersion) {
+        TagType(Items.VersionId infix, int minVersion, int changesWithVersion) {
             this.infix = infix;
             this.minVersion = minVersion;
             this.changesWithVersion = changesWithVersion;
         }
 
-        TagType(IntFunction<String> infix, int minVersion) {
+        TagType(Items.VersionId infix, int minVersion) {
             this.infix = infix;
             this.minVersion = minVersion;
             this.changesWithVersion = -1;

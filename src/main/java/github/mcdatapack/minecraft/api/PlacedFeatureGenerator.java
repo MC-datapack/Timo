@@ -33,12 +33,12 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
     }
 
     @Override
-    protected String getTypeInfix(int version) {
+    protected String getTypeInfix(OverlayAccess.Overlay version) {
         return "worldgen/placed_feature";
     }
 
     @Override
-    protected JsonObject createJson(int version) {
+    protected JsonObject createJson(OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
         object.addProperty("feature", identifier(configuredFeature, version));
         JsonArray placement = new JsonArray();
@@ -49,12 +49,12 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
     }
 
     public interface PlacementModifier {
-        JsonObject getJson(Generator.TypedGenerator generator, int version);
+        JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version);
     }
 
     public record BiomePlacementModifier() implements PlacementModifier {
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("biome"));
             return object;
@@ -63,7 +63,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
 
     public record InSquarePlacementModifier() implements PlacementModifier {
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("in_square"));
             return object;
@@ -72,7 +72,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
 
     public record RaritiyFilterPlacementModifier(int chance) implements PlacementModifier {
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("rarity_filter"));
             object.addProperty("chance", chance);
@@ -82,7 +82,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
 
     public record HeightmapPlacementModifier(Heightmap map) implements PlacementModifier {
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("heightmap"));
             object.addProperty("heightmap", map.name());
@@ -92,7 +92,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
 
     public record WeightedCountPlacementModifier(WeightedListEntry... distribution) implements PlacementModifier {
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("count"));
             JsonObject count = new JsonObject();
@@ -115,7 +115,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
 
     public record CountPlacementModifier(int count) implements PlacementModifier {
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("count"));
             object.addProperty("count", count);
@@ -125,19 +125,19 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
 
     public record SaplingWouldSurvivePlacementModifier(Items.VersionId sapling) implements PlacementModifier {
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("block_predicate_filter"));
             JsonObject predicate = new JsonObject();
             predicate.addProperty("type", generator.identifier("would_survive"));
-            if (version < 115) {
+            if (version.getDataPackVersion() < 115) {
                 JsonObject state = new JsonObject();
                 state.addProperty("Name", generator.identifier(sapling, version));
                 JsonObject properties = new JsonObject();
                 properties.addProperty("stage", "0");
                 state.add("Properties", properties);
                 predicate.add("state", state);
-            } else if (version < 119) {
+            } else if (version.getDataPackVersion() < 119) {
                 JsonObject state = new JsonObject();
                 state.addProperty("id", generator.identifier(sapling, version));
                 JsonObject properties = new JsonObject();
@@ -154,7 +154,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
 
     public record ReplaceablePlacementModifier() implements PlacementModifier {
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("block_predicate_filter"));
             JsonObject predicate = new JsonObject();
@@ -166,7 +166,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
 
     public record SurfaceWaterDepthFilterPlacementModifier(int maxDepth) implements PlacementModifier {
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("surface_water_depth_filter"));
             object.addProperty("max_water_depth", maxDepth);
@@ -180,9 +180,9 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         }
 
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            if (version < 109) {
+            if (version.getDataPackVersion() < 109) {
                 object.addProperty("type", generator.identifier("random_offset"));
                 JsonObject xz = new JsonObject();
                 xz.addProperty("type", generator.identifier("trapezoid"));
@@ -218,7 +218,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
 
     public record AirPlacementModifier() implements PlacementModifier {
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("block_predicate_filter"));
             JsonObject predicate = new JsonObject();

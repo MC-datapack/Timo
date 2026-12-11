@@ -14,7 +14,7 @@ public record DamageTypePredicate(Optional<EntityPredicate> directEntity, Option
             tag.registerOverlays(generator);
     }
 
-    public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+    public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
         if (directEntity.isPresent())
             object.add("direct_entity", directEntity.get().getJson(generator, version));
@@ -32,7 +32,7 @@ public record DamageTypePredicate(Optional<EntityPredicate> directEntity, Option
     public interface DamageTypeTag {
         void registerOverlays(OverlayAccess generator);
 
-        JsonObject getJson(Generator.TypedGenerator generator, int version);
+        JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version);
     }
 
     public record IdDamageTypeTag(Items.VersionId id, boolean expected) implements DamageTypeTag {
@@ -41,7 +41,7 @@ public record DamageTypePredicate(Optional<EntityPredicate> directEntity, Option
         }
 
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("id", generator.identifier(id, version));
             object.addProperty("expected", expected);
@@ -55,7 +55,7 @@ public record DamageTypePredicate(Optional<EntityPredicate> directEntity, Option
         }
 
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("id", "#" + generator.identifier(tag, version));
             object.addProperty("expected", expected);

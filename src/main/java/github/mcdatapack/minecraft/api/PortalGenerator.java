@@ -58,12 +58,12 @@ public class PortalGenerator extends Generator.TypedGenerator {
     }
 
     @Override
-    protected String getTypeInfix(int version) {
+    protected String getTypeInfix(OverlayAccess.Overlay version) {
         return "portals";
     }
 
     @Override
-    protected JsonObject createJson(int version) {
+    protected JsonObject createJson(OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
         object.addProperty("block", identifier(block, version));
         object.addProperty("dim", identifier(dim, version));

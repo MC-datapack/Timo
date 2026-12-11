@@ -23,12 +23,12 @@ public class DimensionGenerator extends Generator.TypedGenerator {
     }
 
     @Override
-    protected String getTypeInfix(int version) {
+    protected String getTypeInfix(OverlayAccess.Overlay version) {
         return "dimension";
     }
 
     @Override
-    protected JsonObject createJson(int version) {
+    protected JsonObject createJson(OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
         object.addProperty("type", identifier(dimensionType, version));
         object.add("generator", generator.getJson(this, version));
@@ -36,7 +36,7 @@ public class DimensionGenerator extends Generator.TypedGenerator {
     }
 
     public record DimensionGen(Items.VersionId type, Items.VersionId settings, BiomeSource biomeSource) {
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier(type, version));
             object.addProperty("settings", generator.identifier(settings, version));
@@ -46,12 +46,12 @@ public class DimensionGenerator extends Generator.TypedGenerator {
     }
 
     public interface BiomeSource {
-        JsonObject getJson(Generator.TypedGenerator generator, int version);
+        JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version);
     }
 
     public record FixedBiomeSource(Items.VersionId biome) implements BiomeSource {
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("fixed"));
             object.addProperty("biome", generator.identifier(biome, version));
@@ -62,7 +62,7 @@ public class DimensionGenerator extends Generator.TypedGenerator {
     public record NoiseBiomeSource(Pair<Items.VersionId, NoiseConfig>... biomes) implements BiomeSource {
         public record NoiseConfig(double temperature, double humidity, double continentalness, double erosion,
                                   double weirdness, double depth, double offset) {
-            public JsonObject getJson(int version) {
+            public JsonObject getJson(OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("temperature", temperature);
                 object.addProperty("humidity", humidity);
@@ -76,7 +76,7 @@ public class DimensionGenerator extends Generator.TypedGenerator {
         }
 
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("multi_noise"));
             JsonArray biomes = new JsonArray();

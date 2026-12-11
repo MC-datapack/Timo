@@ -92,20 +92,20 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
     }
 
     @Override
-    protected String getTypeInfix(int version) {
+    protected String getTypeInfix(OverlayAccess.Overlay version) {
         return "worldgen/noise_settings";
     }
 
     @Override
-    protected JsonObject createJson(int version) {
+    protected JsonObject createJson(OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
         object.addProperty("sea_level", seaLevel);
         object.addProperty("disable_mob_generation", disableMobGeneration);
         object.addProperty("aquifers_enabled", aquifersEnabled);
-        if (version < 118)
+        if (version.getDataPackVersion() < 118)
             object.addProperty("ore_veins_enabled", oreVeinsEnabled);
         object.addProperty("legacy_random_source", legacyRandomSource);
-        if (version < 115) {
+        if (version.getDataPackVersion() < 115) {
             JsonObject state = new JsonObject();
             state.addProperty("Name", identifier(defaultBlock, version));
             state.add("Properties", new JsonObject());
@@ -115,23 +115,23 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             fluidState.add("Properties", new JsonObject());
             object.add("default_fluid", fluidState);
         } else {
-            if (version < 122)
+            if (version.getDataPackVersion() < 122)
                 object.addProperty("default_block", identifier(defaultBlock, version));
             object.addProperty("default_fluid", identifier(defaultFluid, version));
         }
         object.add("spawn_target", new JsonArray());
-        if (version >= 118)
+        if (version.getDataPackVersion() >= 118)
             object.add("debug_functions", new JsonArray());
         JsonObject noise = new JsonObject();
         noise.addProperty("min_y", minY);
         noise.addProperty("height", height);
-        if (version < 118) {
+        if (version.getDataPackVersion() < 118) {
             noise.addProperty("size_horizontal", sizeHorizontal);
             noise.addProperty("size_vertical", sizeVertical);
         }
         object.add("noise", noise);
         object.add("noise_router", noiseRouter.getJson(version));
-        if (version < 108)
+        if (version.getDataPackVersion() < 108)
             object.add("surface_rule", surfaceRule.getJson(this, version));
         else
             object.add("material_rule", surfaceRule.getJson(this, version));
@@ -242,7 +242,7 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             generator.registerOverlay(118);
         }
 
-        public JsonObject getJson(int version) {
+        public JsonObject getJson(OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.add("barrier", barrier.getJson(generator, version));
             object.add("fluid_level_floodedness", fluidLevelFloodedness.getJson(generator, version));
@@ -254,9 +254,9 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             object.add("erosion", erosion.getJson(generator, version));
             object.add("depth", depth.getJson(generator, version));
             object.add("ridges", ridges.getJson(generator, version));
-            if (version < 82)
+            if (version.getDataPackVersion() < 82)
                 object.add("initial_density_without_jaggedness", initialDensityWithoutJaggedness.getJson(generator, version));
-            else if (version < 118)
+            else if (version.getDataPackVersion() < 118)
                 object.add("preliminary_surface_level", initialDensityWithoutJaggedness.getJson(generator, version));
             else
                 object.add("chunk_surface_level", initialDensityWithoutJaggedness.getJson(generator, version));
@@ -270,7 +270,7 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
         public interface DensityFunction {
             void registerOverlays(OverlayAccess generator);
 
-            JsonElement getJson(NoiseSettingsGenerator generator, int version);
+            JsonElement getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version);
         }
 
         public record ConstantValueDensityFunction(double value) implements DensityFunction {
@@ -279,7 +279,7 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonElement getJson(NoiseSettingsGenerator generator, int version) {
+            public JsonElement getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
                 return new JsonPrimitive(value);
             }
         }
@@ -293,9 +293,9 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonElement getJson(NoiseSettingsGenerator generator, int version) {
+            public JsonElement getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
-                if (version < 118)
+                if (version.getDataPackVersion() < 118)
                     object.addProperty("type", generator.identifier("shifted_noise"));
                 else
                     object.addProperty("type", generator.identifier("noise"));
@@ -324,7 +324,7 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonElement getJson(NoiseSettingsGenerator generator, int version) {
+            public JsonElement getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("noise"));
                 object.addProperty("noise", generator.identifier(noise, version));
@@ -342,10 +342,10 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonElement getJson(NoiseSettingsGenerator generator, int version) {
+            public JsonElement getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("squeeze"));
-                if (version < 111)
+                if (version.getDataPackVersion() < 111)
                     object.add("argument", input.getJson(generator, version));
                 else
                     object.add("input", input.getJson(generator, version));
@@ -362,10 +362,10 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonElement getJson(NoiseSettingsGenerator generator, int version) {
+            public JsonElement getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("add"));
-                if (version < 111) {
+                if (version.getDataPackVersion() < 111) {
                     object.add("argument1", left.getJson(generator, version));
                     object.add("argument2", right.getJson(generator, version));
                 } else {
@@ -385,10 +385,10 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonElement getJson(NoiseSettingsGenerator generator, int version) {
+            public JsonElement getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("mul"));
-                if (version < 111) {
+                if (version.getDataPackVersion() < 111) {
                     object.add("argument1", left.getJson(generator, version));
                     object.add("argument2", right.getJson(generator, version));
                 } else {
@@ -408,12 +408,12 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonElement getJson(NoiseSettingsGenerator generator, int version) {
+            public JsonElement getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
-                object.addProperty("type", generator.identifier(version < 125 ? "interpolated" : "upscale"));
-                if (version < 111)
+                object.addProperty("type", generator.identifier(version.getDataPackVersion() < 125 ? "interpolated" : "upscale"));
+                if (version.getDataPackVersion() < 111)
                     object.add("argument", input.getJson(generator, version));
-                else if (version < 125) {
+                else if (version.getDataPackVersion() < 125) {
                     object.add("input", input.getJson(generator, version));
                     object.addProperty("cell_size_xz", 4 * generator.sizeHorizontal);
                     object.addProperty("cell_size_y", 4 * generator.sizeVertical);
@@ -441,10 +441,10 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonElement getJson(NoiseSettingsGenerator generator, int version) {
+            public JsonElement getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("blend_density"));
-                if (version < 111)
+                if (version.getDataPackVersion() < 111)
                     object.add("argument", input.getJson(generator, version));
                 else
                     object.add("input", input.getJson(generator, version));
@@ -460,9 +460,9 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonElement getJson(NoiseSettingsGenerator generator, int version) {
+            public JsonElement getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
-                if (version < 113) {
+                if (version.getDataPackVersion() < 113) {
                     object.addProperty("type", generator.identifier("y_clamped_gradient"));
                     object.addProperty("from_y", fromY);
                     object.addProperty("to_y", toY);
@@ -488,7 +488,7 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonElement getJson(NoiseSettingsGenerator generator, int version) {
+            public JsonElement getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("old_blended_noise"));
                 object.addProperty("xz_scale", xzScale);
@@ -504,7 +504,7 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
     public interface SurfaceRule {
         void registerOverlays(OverlayAccess generator);
 
-        JsonObject getJson(NoiseSettingsGenerator generator, int version);
+        JsonObject getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version);
     }
 
     public record BlockSurfaceRule(Items.VersionId block) implements SurfaceRule {
@@ -514,10 +514,10 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
         }
 
         @Override
-        public JsonObject getJson(NoiseSettingsGenerator generator, int version) {
+        public JsonObject getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("block"));
-            if (version < 115) {
+            if (version.getDataPackVersion() < 115) {
                 JsonObject state = new JsonObject();
                 state.addProperty("Name", generator.identifier(block, version));
                 state.add("Properties", new JsonObject());
@@ -535,7 +535,7 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
         }
 
         @Override
-        public JsonObject getJson(NoiseSettingsGenerator generator, int version) {
+        public JsonObject getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("condition"));
             object.add("if_true", ifTrue.getJson(generator, version));
@@ -550,7 +550,7 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
         }
 
         @Override
-        public JsonObject getJson(NoiseSettingsGenerator generator, int version) {
+        public JsonObject getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("sequence"));
             JsonArray sequence = new JsonArray();
@@ -565,7 +565,7 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
     public interface SurfaceCondition {
         void registerOverlays(OverlayAccess generator);
 
-        JsonObject getJson(NoiseSettingsGenerator generator, int version);
+        JsonObject getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version);
     }
 
     public record StoneDepthSurfaceCondition(boolean floor, int offset, boolean addSurfaceDepth,
@@ -575,7 +575,7 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
         }
 
         @Override
-        public JsonObject getJson(NoiseSettingsGenerator generator, int version) {
+        public JsonObject getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("stone_depth"));
             object.addProperty("surface_type", floor ? "floor" : "ceiling");
@@ -593,7 +593,7 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
         }
 
         @Override
-        public JsonObject getJson(NoiseSettingsGenerator generator, int version) {
+        public JsonObject getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("water"));
             object.addProperty("offset", offset);
@@ -610,7 +610,7 @@ public class NoiseSettingsGenerator extends Generator.TypedGenerator {
         }
 
         @Override
-        public JsonObject getJson(NoiseSettingsGenerator generator, int version) {
+        public JsonObject getJson(NoiseSettingsGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("vertical_gradient"));
             object.addProperty("random_name", randomName);

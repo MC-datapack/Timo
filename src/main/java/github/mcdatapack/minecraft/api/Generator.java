@@ -12,34 +12,33 @@ public class Generator implements OverlayAccess {
             .disableHtmlEscaping()
             .create();
 
-    private final String version;
-    private final int minVersion = 15, maxVersion;
+    private final Overlay minVersion, maxVersion;
     private final File resourceDict;
     private final Set<NbtFileCopier> nbtFileCopiers = new HashSet<>();
     final Set<Pair<Range, TypedGenerator>> generators = new LinkedHashSet<>();
-    private final List<Integer> overlayVersions = new ArrayList<>();
+    private final List<Overlay> overlayVersions = new ArrayList<>();
 
-    public Generator(String version, int maxVersion) {
-        this.version = version;
+    public Generator(Overlay minVersion, Overlay maxVersion) {
+        this.minVersion = minVersion;
         this.maxVersion = maxVersion;
         overlayVersions.add(minVersion);
         resourceDict = new File("src/main/resources");
     }
 
     @Override
-    public void registerOverlay(int overlay) {
-        if (overlay <= maxVersion && !overlayVersions.contains(overlay))
+    public void registerOverlay(Overlay overlay) {
+        if (overlay.index() <= maxVersion.index() && !overlayVersions.contains(overlay))
             overlayVersions.add(overlay);
-        overlayVersions.sort(Comparator.comparingInt(i -> i));
+        overlayVersions.sort(Comparator.comparingInt(Overlay::index));
     }
 
     @Override
-    public int minVersion() {
+    public Overlay minVersion() {
         return minVersion;
     }
 
     @Override
-    public int maxVersion() {
+    public Overlay maxVersion() {
         return maxVersion;
     }
 
@@ -328,13 +327,13 @@ public class Generator implements OverlayAccess {
         return !b;
     }
 
-    private boolean shouldGenerateFileForOverlay(TypedGenerator generator, int version, int minGeneratorVersion) {
-        if (version <= minGeneratorVersion)
+    private boolean shouldGenerateFileForOverlay(TypedGenerator generator, Overlay overlay, Overlay minGeneratorVersion) {
+        if (overlay.index() <= minGeneratorVersion.index())
             return true;
-        File file = generator.getFile(version);
-        String data = generator.getFileContent(version);
+        File file = generator.getFile(overlay);
+        String data = generator.getFileContent(overlay);
         Pair<File, String> previous = overlayVersions.stream()
-                .filter(i -> i >= minGeneratorVersion && i < version)
+                .filter(i -> i.index() >= minGeneratorVersion.index() && i.index() < overlay.index())
                 .map(i -> Pair.of(generator.getFile(i), generator.getFileContent(i)))
                 .toList()
                 .getLast();
@@ -348,48 +347,48 @@ public class Generator implements OverlayAccess {
         if (!delete(resourceDict))
             throw new RuntimeException("Failed to delete Resources dictionary");
 
-        for (int version : overlayVersions) {
+        for (Overlay overlay : overlayVersions) {
             for (Pair<Range, TypedGenerator> pair : generators) {
-                if (pair.first().contains(version)) {
-                    File file = pair.second().getFile(version);
-                    String data = pair.second().getFileContent(version);
-                    if (shouldGenerateFileForOverlay(pair.second(), version, pair.first().from()))
+                if (pair.first().contains(overlay)) {
+                    File file = pair.second().getFile(overlay);
+                    String data = pair.second().getFileContent(overlay);
+                    if (shouldGenerateFileForOverlay(pair.second(), overlay, pair.first().from().orElse(minVersion)))
                         write(file, data);
                 }
             }
 
             for (NbtFileCopier copier : nbtFileCopiers) {
-                if (version == 15 || version == 45)
-                    copier.copy(version);
+                if (overlay.getDataPackVersion() == 15 || overlay.getDataPackVersion() == 45)
+                    copier.copy(overlay);
             }
         }
 
-        int maxVersion = (int) Math.pow(10, (int) Math.log10(this.maxVersion) + 1);
+        int maxVersion = (int) Math.pow(10, (int) Math.log10(this.maxVersion.getDataPackVersion()) + 1);
         File mcmeta = new File(resourceDict, "pack.mcmeta");
         JsonObject meta = new JsonObject();
         JsonObject pack = new JsonObject();
         pack.addProperty("pack_format", 15);
         JsonObject versionRange = new JsonObject();
-        versionRange.addProperty("min_inclusive", minVersion);
+        versionRange.addProperty("min_inclusive", minVersion.getDataPackVersion());
         versionRange.addProperty("max_inclusive", maxVersion);
         pack.add("supported_formats", versionRange);
-        pack.addProperty("min_format", minVersion);
+        pack.addProperty("min_format", minVersion.getDataPackVersion());
         pack.addProperty("max_format", maxVersion);
         pack.addProperty("description", "This Data Pack adds many new recipes, advancements and structures. This Data Pack improves many Loot Tables.");
         meta.add("pack", pack);
         JsonObject overlays = new JsonObject();
         JsonArray entries = new JsonArray();
-        for (int overlayVersion : overlayVersions) {
-            if (overlayVersion == minVersion)
+        for (Overlay overlay : overlayVersions) {
+            if (overlay == minVersion)
                 continue;
             JsonObject entry = new JsonObject();
             JsonArray versions = new JsonArray();
-            versions.add(overlayVersion);
+            versions.add(overlay.getDataPackVersion());
             versions.add(maxVersion);
             entry.add("formats", versions);
-            entry.addProperty("min_format", overlayVersion);
+            entry.addProperty("min_format", overlay.getDataPackVersion());
             entry.addProperty("max_format", maxVersion);
-            entry.addProperty("directory", "overlay_" + overlayVersion);
+            entry.addProperty("directory", "overlay_" + overlay.getDataPackVersion());
             entries.add(entry);
         }
         overlays.add("entries", entries);
@@ -407,27 +406,32 @@ public class Generator implements OverlayAccess {
         }
     }
 
-    public record Range(int from, int to) {
-        public static Range from(int from) {
-            return new Range(from, 1000);
+    public record Range(Optional<Overlay> from, Optional<Overlay> to) {
+        public Range(Overlay from, Overlay to) {
+            this(Optional.of(from), Optional.of(to));
         }
 
-        public static Range to(int to) {
-            return new Range(15, to);
+        public static Range from(Overlay from) {
+            return new Range(Optional.of(from), Optional.empty());
+        }
+
+        public static Range to(Overlay to) {
+            return new Range(Optional.empty(), Optional.of(to));
         }
 
         public static Range create() {
-            return new Range(15, 1000);
+            return new Range(Optional.empty(), Optional.empty());
         }
 
         public static Range intersection(Range a, Range b) {
-            if (a.to < b.from)
+            if (a.to.isPresent() && b.from.isPresent() && a.to.get().index() < b.from.get().index())
                 return null;
-            return new Range(Math.max(a.from, b.from), Math.min(a.to, b.to));
+            return new Range(a.from.isEmpty() ? b.from : (b.from.isEmpty() ? a.from : Optional.of(Overlay.byIndex(Math.max(a.from.get().index(), b.from.get().index())))),
+                    a.to.isEmpty() ? b.to : (b.to.isEmpty() ? a.to : Optional.of(Overlay.byIndex(Math.min(a.to.get().index(), b.to.get().index())))));
         }
 
-        public boolean contains(int version) {
-            return version >= from && version <= to;
+        public boolean contains(Overlay version) {
+            return (from().isEmpty() || version.index() >= from.get().index()) && (to.isEmpty() || version.index() <= to.get().index());
         }
     }
 
@@ -441,20 +445,16 @@ public class Generator implements OverlayAccess {
             this.fileName = fileName;
         }
 
-        protected File getFile(int version) {
-            File dict;
-            if (version == generator.minVersion())
-                dict = new File(generator.resourceDict(), "data/" + namespace + "/" + getTypeInfix(version));
-            else
-                dict = new File(generator.resourceDict(), "overlay_" + version + "/data/" + namespace + "/" + getTypeInfix(version));
+        protected File getFile(Overlay overlay) {
+            File dict = new File(generator.resourceDict(), overlay.getPrefix() + getTypeInfix(overlay));
             return new File(dict, fileName + ".json");
         }
 
-        protected abstract String getTypeInfix(int version);
+        protected abstract String getTypeInfix(Overlay version);
 
-        protected abstract JsonObject createJson(int version);
+        protected abstract JsonObject createJson(Overlay version);
 
-        protected String getFileContent(int version) {
+        protected String getFileContent(Overlay version) {
             return gson.toJson(createJson(version));
         }
 
@@ -465,11 +465,11 @@ public class Generator implements OverlayAccess {
                 return "minecraft:" + string;
         }
 
-        protected final String identifier(Items.VersionId id, int version) {
-            if (id.id(version).contains(":"))
-                return id.id(version);
+        protected final String identifier(Items.VersionId id, Overlay version) {
+            if (id.id(version.getDataPackVersion()).contains(":"))
+                return id.id(version.getDataPackVersion());
             else
-                return "minecraft:" + id.id(version);
+                return "minecraft:" + id.id(version.getDataPackVersion());
         }
     }
 }

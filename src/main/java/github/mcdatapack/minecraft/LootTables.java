@@ -114,7 +114,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("patrick", "chests/pillage_ship", Generator.Range.to(36))
+        generator.lootTable("patrick", "chests/pillage_ship", Generator.Range.to(OverlayAccess.Overlay.byIndex(36)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -182,7 +182,7 @@ public class LootTables {
                                 IRON_AXE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("patrick", "chests/pillage_ship", Generator.Range.from(37))
+        generator.lootTable("patrick", "chests/pillage_ship", Generator.Range.from(OverlayAccess.Overlay.byIndex(37)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -5725,7 +5725,7 @@ public class LootTables {
     }
 
     public static void generateBlockLootTables(Generator generator) {
-        generator.lootTable("minecraft", "blocks/player_head", Generator.Range.from(33))
+        generator.lootTable("minecraft", "blocks/player_head", Generator.Range.from(OverlayAccess.Overlay.byIndex(33)))
                 .type(LootTableGenerator.LootContext.BLOCK)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -5993,7 +5993,7 @@ public class LootTables {
         generator.lootTable("vanilla", "entities/allay")
                 .copyFrom(getCopyLoot("allay", 15));
         generator.lootTable("vanilla", "entities/armadillo", Generator.Range.from(ARMADILLO))
-                .copyFrom(getCopyLoot("allay", ARMADILLO));
+                .copyFrom(getCopyLoot("allay", ARMADILLO.index()));
         generator.lootTable("vanilla", "entities/axolotl")
                 .copyFrom(getCopyLoot("axolotl", 15));
         generator.lootTable("vanilla", "entities/bat")
@@ -6003,13 +6003,13 @@ public class LootTables {
         generator.lootTable("vanilla", "entities/blaze")
                 .copyFrom(getCopyLoot("blaze", 15));
         generator.lootTable("vanilla", "entities/bogged", Generator.Range.from(BOGGED))
-                .copyFrom(getCopyLoot("allay", BOGGED));
+                .copyFrom(getCopyLoot("allay", BOGGED.index()));
         generator.lootTable("vanilla", "entities/breeze", Generator.Range.from(BREEZE))
-                .copyFrom(getCopyLoot("breeze", BREEZE));
+                .copyFrom(getCopyLoot("breeze", BREEZE.index()));
         generator.lootTable("vanilla", "entities/camel")
                 .copyFrom(getCopyLoot("camel", 15));
         generator.lootTable("vanilla", "entities/camel_husk", Generator.Range.from(PARCHED))
-                .copyFrom(getCopyLoot("allay", PARCHED));
+                .copyFrom(getCopyLoot("allay", PARCHED.index()));
         generator.lootTable("vanilla", "entities/cat")
                 .copyFrom(getCopyLoot("cat", 15));
         generator.lootTable("vanilla", "entities/cave_spider")
@@ -6019,7 +6019,7 @@ public class LootTables {
         generator.lootTable("vanilla", "entities/cod")
                 .copyFrom(getCopyLoot("cod", 15));
         generator.lootTable("vanilla", "entities/copper_golem", Generator.Range.from(SHELF))
-                .copyFrom(getCopyLoot("copper_golem", SHELF));
+                .copyFrom(getCopyLoot("copper_golem", SHELF.index()));
         generator.lootTable("vanilla", "entities/cow")
                 .copyFrom(getCopyLoot("cow", 15));
         generator.lootTable("vanilla", "entities/creeper")
@@ -6043,7 +6043,7 @@ public class LootTables {
         generator.lootTable("vanilla", "entities/frog")
                 .copyFrom(getCopyLoot("frog", 15));
         generator.lootTable("vanilla", "entities/frostbite", Generator.Range.from(FROSTBITE))
-                .copyFrom(getCopyLoot("frostbite", FROSTBITE));
+                .copyFrom(getCopyLoot("frostbite", FROSTBITE.index()));
         generator.lootTable("vanilla", "entities/ghast")
                 .copyFrom(getCopyLoot("ghast", 15));
         generator.lootTable("vanilla", "entities/glow_squid")
@@ -6053,7 +6053,7 @@ public class LootTables {
         generator.lootTable("vanilla", "entities/guardian")
                 .copyFrom(getCopyLoot("guardian", 15));
         generator.lootTable("vanilla", "entities/happy_ghast", Generator.Range.from(HAPPY_GHAST))
-                .copyFrom(getCopyLoot("happy_ghast", HAPPY_GHAST));
+                .copyFrom(getCopyLoot("happy_ghast", HAPPY_GHAST.index()));
         generator.lootTable("vanilla", "entities/hoglin")
                 .copyFrom(getCopyLoot("hoglin", 15));
         generator.lootTable("vanilla", "entities/horse")
@@ -6073,13 +6073,13 @@ public class LootTables {
         generator.lootTable("vanilla", "entities/mule")
                 .copyFrom(getCopyLoot("mule", 15));
         generator.lootTable("vanilla", "entities/nautilus", Generator.Range.from(SPEAR))
-                .copyFrom(getCopyLoot("nautilus", SPEAR));
+                .copyFrom(getCopyLoot("nautilus", SPEAR.index()));
         generator.lootTable("vanilla", "entities/ocelot")
                 .copyFrom(getCopyLoot("ocelot", 15));
         generator.lootTable("vanilla", "entities/panda")
                 .copyFrom(getCopyLoot("panda", 15));
         generator.lootTable("vanilla", "entities/parched", Generator.Range.from(PARCHED))
-                .copyFrom(getCopyLoot("parched", PARCHED));
+                .copyFrom(getCopyLoot("parched", PARCHED.index()));
         generator.lootTable("vanilla", "entities/parrot")
                 .copyFrom(getCopyLoot("parrot", 15));
         generator.lootTable("vanilla", "entities/phantom")
@@ -6161,7 +6161,7 @@ public class LootTables {
         generator.lootTable("vanilla", "entities/strider")
                 .copyFrom(getCopyLoot("strider", 15));
         generator.lootTable("vanilla", "entities/sulfur_cube", Generator.Range.from(SULFUR))
-                .copyFrom(getCopyLoot("sulfur_cube", SULFUR));
+                .copyFrom(getCopyLoot("sulfur_cube", SULFUR.index()));
         generator.lootTable("vanilla", "entities/tadpole")
                 .copyFrom(getCopyLoot("tadpole", 15));
         generator.lootTable("vanilla", "entities/trader_llama")
@@ -6195,7 +6195,7 @@ public class LootTables {
         generator.lootTable("vanilla", "entities/zombie_horse")
                 .copyFrom(getCopyLoot("zombie_horse", 15));
         generator.lootTable("vanilla", "entities/zombie_nautilus", Generator.Range.from(SPEAR))
-                .copyFrom(getCopyLoot("zombie_nautilus", SPEAR));
+                .copyFrom(getCopyLoot("zombie_nautilus", SPEAR.index()));
         generator.lootTable("vanilla", "entities/zombie_villager")
                 .copyFrom(getCopyLoot("zombie_villager", 15));
         generator.lootTable("vanilla", "entities/zombified_piglin")
@@ -6769,7 +6769,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/cave_spider", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("minecraft", "entities/chicken", Generator.Range.to(CHICKEN_VARIANTS - 1))
+        generator.lootTable("minecraft", "entities/chicken", Generator.Range.to(CHICKEN_VARIANTS.sub(1)))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -6961,7 +6961,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/copper_golem", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("minecraft", "entities/cow", Generator.Range.to(COW_VARIANTS - 1))
+        generator.lootTable("minecraft", "entities/cow", Generator.Range.to(COW_VARIANTS.sub(1)))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -8672,7 +8672,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/phantom", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("minecraft", "entities/pig", Generator.Range.to(PIG_VARIANTS - 1))
+        generator.lootTable("minecraft", "entities/pig", Generator.Range.to(PIG_VARIANTS.sub(1)))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),

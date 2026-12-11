@@ -1,5 +1,7 @@
 package github.mcdatapack.minecraft;
 
+import github.mcdatapack.minecraft.api.OverlayAccess;
+
 import java.util.List;
 import java.util.function.BiFunction;
 
@@ -1278,6 +1280,10 @@ public interface Items {
 
     interface VersionId {
         String id(int version);
+
+        default String id(OverlayAccess.Overlay version) {
+            return id(version.index());
+        }
 
         default VersionId suffix(String suffix) {
             return v -> id(v) + suffix;

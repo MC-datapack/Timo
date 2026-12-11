@@ -26,12 +26,12 @@ public class TemplatePoolGenerator extends Generator.TypedGenerator {
     }
 
     @Override
-    protected String getTypeInfix(int version) {
+    protected String getTypeInfix(OverlayAccess.Overlay version) {
         return "worldgen/template_pool";
     }
 
     @Override
-    protected JsonObject createJson(int version) {
+    protected JsonObject createJson(OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
         object.addProperty("fallback", identifier(fallback, version));
         JsonArray elements = new JsonArray();
@@ -50,7 +50,7 @@ public class TemplatePoolGenerator extends Generator.TypedGenerator {
             this(location, _ -> "minecraft:empty", "rigid");
         }
 
-        public JsonObject getJson(TemplatePoolGenerator generator, int version) {
+        public JsonObject getJson(TemplatePoolGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("element_type", generator.identifier("single_pool_element"));
             object.addProperty("projection", projection);

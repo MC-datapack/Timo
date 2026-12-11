@@ -50,9 +50,9 @@ public final class ItemPredicate {
         generator.registerOverlay(33);
     }
 
-    public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+    public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
-        if (version < 33) {
+        if (version.getDataPackVersion() < 33) {
             if (items.isPresent()) {
                 if (items.get().a().isPresent()) {
                     JsonArray items = new JsonArray();

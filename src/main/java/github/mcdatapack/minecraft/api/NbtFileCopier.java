@@ -21,24 +21,20 @@ public class NbtFileCopier {
         return this;
     }
 
-    protected String getTypeInfix(int version) {
-        return version < 45 ? "structures" : "structure";
+    protected String getTypeInfix(Generator.Overlay overlay) {
+        return overlay.getDataPackVersion() < 45 ? "structures" : "structure";
     }
 
-    protected File getFile(int version) {
-        File dict;
-        if (version == generator.minVersion())
-            dict = new File(generator.resourceDict(), "data/" + namespace + "/" + getTypeInfix(version));
-        else
-            dict = new File(generator.resourceDict(), "overlay_" + version + "/data/" + namespace + "/" + getTypeInfix(version));
+    protected File getFile(Generator.Overlay overlay) {
+        File dict = new File(generator.resourceDict(), overlay.getPrefix() + "data/" + namespace + "/" + getTypeInfix(overlay));
         return new File(dict, fileName + ".nbt");
     }
 
-    protected void copy(int version) {
-        if (version != 15 && version < 45)
+    protected void copy(Generator.Overlay overlay) {
+        if (overlay.getDataPackVersion() != 15 && overlay.getDataPackVersion() < 45)
             return;
         File original = new File(nbtFile);
-        File file = getFile(version);
+        File file = getFile(overlay);
 
         if (!file.getParentFile().exists() && !file.getParentFile().mkdirs())
             throw new RuntimeException("Failed to create dictionary");

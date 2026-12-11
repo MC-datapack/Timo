@@ -41,7 +41,7 @@ public final class DamagePredicate {
         return this;
     }
 
-    public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+    public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
         if (blocked.isPresent())
             object.addProperty("blocked", blocked.getAsBoolean());

@@ -12,7 +12,7 @@ import static github.mcdatapack.minecraft.Main.*;
 
 public class ConfiguredFeatures {
     public static void generateConfiguredFeatures(Generator generator) {
-        generator.configuredFeature("timo", "pitcher_plant_patch", Generator.Range.to(FLOWER_FEATURE_REMOVED - 1))
+        generator.configuredFeature("timo", "pitcher_plant_patch", Generator.Range.to(FLOWER_FEATURE_REMOVED.sub(1)))
                 .configuredFeature(new ConfiguredFeatureGenerator.FlowerConfiguredFeature(
                         12, 10, 10, _ -> "timo:pitcher_plant"
                 ));
@@ -24,7 +24,7 @@ public class ConfiguredFeatures {
                 .configuredFeature(new ConfiguredFeatureGenerator.SimpleBlockFeature(
                         PITCHER_PLANT, Map.of("half", "lower")
                 ));
-        generator.configuredFeature("timo", "torchflower_patch", Generator.Range.to(FLOWER_FEATURE_REMOVED - 1))
+        generator.configuredFeature("timo", "torchflower_patch", Generator.Range.to(FLOWER_FEATURE_REMOVED.sub(1)))
                 .configuredFeature(new ConfiguredFeatureGenerator.FlowerConfiguredFeature(
                         12, 10, 10, _ -> "timo:torchflower"
                 ));

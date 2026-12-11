@@ -23,19 +23,19 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
     }
 
     @Override
-    protected String getTypeInfix(int version) {
-        return version < 108 ? "worldgen/configured_feature" : "worldgen/feature";
+    protected String getTypeInfix(OverlayAccess.Overlay version) {
+        return version.getDataPackVersion() < 108 ? "worldgen/configured_feature" : "worldgen/feature";
     }
 
     @Override
-    protected JsonObject createJson(int version) {
+    protected JsonObject createJson(OverlayAccess.Overlay version) {
         return feature.getJson(this, version);
     }
 
     public interface ConfiguredFeature {
         void registerRequiredOverlayVersions(OverlayAccess generator);
 
-        JsonObject getJson(ConfiguredFeatureGenerator generator, int version);
+        JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version);
     }
 
     public record SimpleBlockFeature(Items.VersionId block,
@@ -48,11 +48,11 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
         }
 
         @Override
-        public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+        public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("simple_block"));
             JsonObject toPlace = new JsonObject();
-            if (version < 115) {
+            if (version.getDataPackVersion() < 115) {
                 toPlace.addProperty("type", generator.identifier("simple_state_provider"));
                 JsonObject state = new JsonObject();
                 state.addProperty("Name", generator.identifier(block, version));
@@ -62,7 +62,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
                 }
                 state.add("Properties", properties);
                 toPlace.add("state", state);
-            } else if (version < 119) {
+            } else if (version.getDataPackVersion() < 119) {
                 toPlace.addProperty("type", generator.identifier("simple_state_provider"));
                 JsonObject state = new JsonObject();
                 state.addProperty("id", generator.identifier(block, version));
@@ -76,7 +76,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
                 toPlace.addProperty("type", generator.identifier("simple"));
                 toPlace.addProperty("state", generator.identifier(block, version));
             }
-            if (version < 108) {
+            if (version.getDataPackVersion() < 108) {
                 JsonObject config = new JsonObject();
                 config.add("to_place", toPlace);
                 object.add("config", config);
@@ -94,8 +94,8 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
         }
 
         @Override
-        public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
-            if (version >= 101)
+        public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() >= 101)
                 throw new UnsupportedOperationException("Flower Feature Type does not exist in " + version);
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("flower"));
@@ -124,10 +124,10 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
         }
 
         @Override
-        public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+        public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("tree"));
-            if (version < 108) {
+            if (version.getDataPackVersion() < 108) {
                 JsonObject config = new JsonObject();
                 addData(config, generator, version);
                 object.add("config", config);
@@ -137,7 +137,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             return object;
         }
 
-        private void addData(JsonObject config, ConfiguredFeatureGenerator generator, int version) {
+        private void addData(JsonObject config, ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
             JsonArray decorators = new JsonArray();
             for (Decorator decorator : this.decorators) {
                 decorators.add(decorator.getJson(generator, version));
@@ -147,7 +147,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             config.add("minimum_size", minimumSize.getJson(generator, version));
             config.add("trunk_placer", trunkPlacer.getJson(generator, version));
             config.add("foliage_placer", foliagePlacer.getJson(generator, version));
-            if (version < 100) {
+            if (version.getDataPackVersion() < 100) {
                 JsonObject dirtProvider = new JsonObject();
                 dirtProvider.addProperty("type", generator.identifier("simple_state_provider"));
                 JsonObject state = new JsonObject();
@@ -167,7 +167,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
                 foliageState.addProperty("Name", generator.identifier(foliageBlock, version));
                 foliageProvider.add("state", foliageState);
                 config.add("foliage_provider", foliageProvider);
-            } else if (version < 115) {
+            } else if (version.getDataPackVersion() < 115) {
                 JsonObject belowTrunkProvider = new JsonObject();
                 belowTrunkProvider.addProperty("type", generator.identifier("simple_state_provider"));
                 JsonObject state = new JsonObject();
@@ -186,7 +186,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
                 foliageState.addProperty("Name", generator.identifier(foliageBlock, version));
                 foliageProvider.add("state", foliageState);
                 config.add("foliage_provider", foliageProvider);
-            } else if (version < 119) {
+            } else if (version.getDataPackVersion() < 119) {
                 JsonObject belowTrunkProvider = new JsonObject();
                 belowTrunkProvider.addProperty("type", generator.identifier("simple_state_provider"));
                 belowTrunkProvider.addProperty("state", generator.identifier(Items.DIRT, version));
@@ -215,7 +215,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
         public interface Decorator {
             void registerRequiredOverlayVersions(OverlayAccess generator);
 
-            JsonObject getJson(ConfiguredFeatureGenerator generator, int version);
+            JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version);
         }
 
         public record AlterGroundDecorator(Items.VersionId block) implements Decorator {
@@ -225,10 +225,10 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("alter_ground"));
-                if (version < 115) {
+                if (version.getDataPackVersion() < 115) {
                     JsonObject provider = new JsonObject();
                     provider.addProperty("type", generator.identifier("simple_state_provider"));
                     JsonObject state = new JsonObject();
@@ -248,7 +248,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
         public interface TrunkPlacer {
             void registerRequiredOverlayVersions(OverlayAccess generator);
 
-            JsonObject getJson(ConfiguredFeatureGenerator generator, int version);
+            JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version);
 
             int baseHeight();
 
@@ -269,7 +269,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("straight_trunk_placer"));
                 addBaseObjectDetails(object);
@@ -283,7 +283,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("forking_trunk_placer"));
                 addBaseObjectDetails(object);
@@ -297,7 +297,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("giant_trunk_placer"));
                 addBaseObjectDetails(object);
@@ -312,7 +312,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("mega_jungle_trunk_placer"));
                 addBaseObjectDetails(object);
@@ -326,7 +326,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("dark_oak_trunk_placer"));
                 addBaseObjectDetails(object);
@@ -340,7 +340,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("fancy_trunk_placer"));
                 addBaseObjectDetails(object);
@@ -355,7 +355,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("bending_trunk_placer"));
                 addBaseObjectDetails(object);
@@ -374,7 +374,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("upwards_branching_trunk_placer"));
                 addBaseObjectDetails(object);
@@ -399,7 +399,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("forking_trunk_placer"));
                 addBaseObjectDetails(object);
@@ -416,7 +416,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
                 object.add("branch_count", branchCount);
                 JsonObject branchHorizontalLength = new JsonObject();
                 branchHorizontalLength.addProperty("type", generator.identifier("uniform"));
-                if (version < 37) {
+                if (version.getDataPackVersion() < 37) {
                     JsonObject value = new JsonObject();
                     value.addProperty("min_inclusive", this.branchHorizontalLength.min);
                     value.addProperty("max_inclusive", this.branchHorizontalLength.max);
@@ -428,7 +428,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
                 object.add("branch_horizontal_length", branchHorizontalLength);
                 JsonObject branchStartOffsetFromTop = new JsonObject();
                 branchStartOffsetFromTop.addProperty("type", generator.identifier("uniform"));
-                if (version < 37) {
+                if (version.getDataPackVersion() < 37) {
                     JsonObject value = new JsonObject();
                     value.addProperty("min_inclusive", this.branchStartOffsetFromTop.min);
                     value.addProperty("max_inclusive", this.branchStartOffsetFromTop.max);
@@ -440,7 +440,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
                 object.add("branch_start_offset_from_top", branchStartOffsetFromTop);
                 JsonObject branchEndOffsetFromTop = new JsonObject();
                 branchEndOffsetFromTop.addProperty("type", generator.identifier("uniform"));
-                if (version < 37) {
+                if (version.getDataPackVersion() < 37) {
                     JsonObject value = new JsonObject();
                     value.addProperty("min_inclusive", this.branchEndOffsetFromTop.min);
                     value.addProperty("max_inclusive", this.branchEndOffsetFromTop.max);
@@ -463,7 +463,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
         public interface FoliagePlacer {
             void registerRequiredOverlayVersions(OverlayAccess generator);
 
-            JsonObject getJson(ConfiguredFeatureGenerator generator, int version);
+            JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version);
 
             int radius();
 
@@ -481,7 +481,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "blob_foliage_placer");
                 addBaseObjectDetails(object);
@@ -496,7 +496,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "bush_foliage_placer");
                 addBaseObjectDetails(object);
@@ -511,7 +511,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "fancy_foliage_placer");
                 addBaseObjectDetails(object);
@@ -526,7 +526,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "jungle_foliage_placer");
                 addBaseObjectDetails(object);
@@ -541,7 +541,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "spruce_foliage_placer");
                 addBaseObjectDetails(object);
@@ -556,7 +556,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "pine_foliage_placer");
                 addBaseObjectDetails(object);
@@ -572,11 +572,11 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "mega_pine_foliage_placer");
                 addBaseObjectDetails(object);
-                if (version < 37) {
+                if (version.getDataPackVersion() < 37) {
                     JsonObject crownHeight = new JsonObject();
                     crownHeight.addProperty("type", "uniform");
                     JsonObject values = new JsonObject();
@@ -605,7 +605,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "random_spread_foliage_placer");
                 addBaseObjectDetails(object);
@@ -623,7 +623,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "cherry_foliage_placer");
                 addBaseObjectDetails(object);
@@ -642,7 +642,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "acacia_foliage_placer");
                 addBaseObjectDetails(object);
@@ -656,7 +656,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
             }
 
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "dark_oak_foliage_placer");
                 addBaseObjectDetails(object);
@@ -665,13 +665,13 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
         }
 
         public interface MinimumSize {
-            JsonObject getJson(ConfiguredFeatureGenerator generator, int version);
+            JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version);
         }
 
         public record TwoLayersFeatureSize(OptionalInt limit, OptionalInt lowerSize, OptionalInt minClippedHeight,
                                            OptionalInt upperSize) implements MinimumSize {
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "two_layers_feature_size");
                 if (limit.isPresent())
@@ -689,7 +689,7 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
         public record ThreeLayersFeatureSize(OptionalInt limit, OptionalInt lowerSize, OptionalInt middleSize,
                                              OptionalInt upperLimit, OptionalInt upperSize) implements MinimumSize {
             @Override
-            public JsonObject getJson(ConfiguredFeatureGenerator generator, int version) {
+            public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "three_layers_feature_size");
                 if (limit.isPresent())

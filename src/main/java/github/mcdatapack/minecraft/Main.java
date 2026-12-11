@@ -6,42 +6,42 @@ import github.mcdatapack.minecraft.api.*;
 import java.util.*;
 
 public class Main {
-    public static final int BREEZE = 24;
-    public static final int ARMADILLO = 27;
-    public static final int BOGGED = 32;
-    public static final int BREEZE_ROD = 35;
-    public static final int PALE_OAK = 56;
-    public static final int PIG_VARIANTS = 62;
-    public static final int COW_VARIANTS = 65;
-    public static final int CHICKEN_VARIANTS = 66;
-    public static final int HAPPY_GHAST = 72;
-    public static final int SHELF = 82;
-    public static final int SPEAR = 89;
-    public static final int PARCHED = 92;
-    public static final int FLOWER_FEATURE_REMOVED = 101;
-    public static final int SULFUR = 102;
-    public static final int POPLAR = 108;
-    public static final int FROSTBITE = 123;
+    public static final OverlayAccess.Overlay BREEZE = new OverlayAccess.DataPackVersionOverlay(24);
+    public static final OverlayAccess.Overlay ARMADILLO = new OverlayAccess.DataPackVersionOverlay(27);
+    public static final OverlayAccess.Overlay BOGGED = new OverlayAccess.DataPackVersionOverlay(32);
+    public static final OverlayAccess.Overlay BREEZE_ROD = new OverlayAccess.DataPackVersionOverlay(35);
+    public static final OverlayAccess.Overlay PALE_OAK = new OverlayAccess.DataPackVersionOverlay(56);
+    public static final OverlayAccess.Overlay PIG_VARIANTS = new OverlayAccess.DataPackVersionOverlay(62);
+    public static final OverlayAccess.Overlay COW_VARIANTS = new OverlayAccess.DataPackVersionOverlay(65);
+    public static final OverlayAccess.Overlay CHICKEN_VARIANTS = new OverlayAccess.DataPackVersionOverlay(66);
+    public static final OverlayAccess.Overlay HAPPY_GHAST = new OverlayAccess.DataPackVersionOverlay(72);
+    public static final OverlayAccess.Overlay SHELF = new OverlayAccess.DataPackVersionOverlay(82);
+    public static final OverlayAccess.Overlay SPEAR = new OverlayAccess.DataPackVersionOverlay(89);
+    public static final OverlayAccess.Overlay PARCHED = new OverlayAccess.DataPackVersionOverlay(92);
+    public static final OverlayAccess.Overlay FLOWER_FEATURE_REMOVED = new OverlayAccess.DataPackVersionOverlay(101);
+    public static final OverlayAccess.Overlay SULFUR = new OverlayAccess.DataPackVersionOverlay(102);
+    public static final OverlayAccess.Overlay POPLAR = new OverlayAccess.DataPackVersionOverlay(108);
+    public static final OverlayAccess.Overlay FROSTBITE = new OverlayAccess.DataPackVersionOverlay(123);
 
     public static void main(String[] args) {
-        Generator generator = new Generator("8.0", 125);
+        Generator generator = new Generator(new OverlayAccess.DataPackVersionOverlay(15), new OverlayAccess.DataPackVersionOverlay(125));
         generator.registerOverlay(BREEZE);
         generator.registerOverlay(ARMADILLO);
         generator.registerOverlay(BOGGED);
         generator.registerOverlay(BREEZE_ROD);
-        generator.registerOverlay(46);//enchanted chance number provider changes
-        generator.registerOverlay(51);//sheep color handle change
+        generator.registerOverlay(new OverlayAccess.DataPackVersionOverlay(46));//enchanted chance number provider changes
+        generator.registerOverlay(new OverlayAccess.DataPackVersionOverlay(51));//sheep color handle change
         generator.registerOverlay(PALE_OAK);
         generator.registerOverlay(PIG_VARIANTS);
         generator.registerOverlay(COW_VARIANTS);
         generator.registerOverlay(CHICKEN_VARIANTS);
         generator.registerOverlay(HAPPY_GHAST);
         generator.registerOverlay(SHELF);
-        generator.registerOverlay(83);//id change of Iron Chain
+        generator.registerOverlay(new OverlayAccess.DataPackVersionOverlay(83));//id change of Iron Chain
         generator.registerOverlay(SPEAR);
         generator.registerOverlay(PARCHED);
         generator.registerOverlay(FLOWER_FEATURE_REMOVED);
-        generator.registerOverlay(103);
+        generator.registerOverlay(new OverlayAccess.DataPackVersionOverlay(103));
         generator.registerOverlay(SULFUR);
         generator.registerOverlay(POPLAR);
         generator.registerOverlay(FROSTBITE);

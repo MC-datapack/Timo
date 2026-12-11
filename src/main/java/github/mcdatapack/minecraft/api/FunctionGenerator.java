@@ -23,27 +23,23 @@ public class FunctionGenerator extends Generator.TypedGenerator {
     }
 
     @Override
-    protected String getTypeInfix(int version) {
-        return version < 45 ? "functions" : "function";
+    protected String getTypeInfix(OverlayAccess.Overlay version) {
+        return version.getDataPackVersion() < 45 ? "functions" : "function";
     }
 
     @Override
-    protected File getFile(int version) {
-        File dict;
-        if (version == generator.minVersion())
-            dict = new File(generator.resourceDict(), "data/" + namespace + "/" + getTypeInfix(version));
-        else
-            dict = new File(generator.resourceDict(), "overlay_" + version + "/data/" + namespace + "/" + getTypeInfix(version));
+    protected File getFile(OverlayAccess.Overlay version) {
+        File dict = new File(generator.resourceDict(), version.getPrefix() + namespace + "/" + getTypeInfix(version));
         return new File(dict, fileName + ".mcfunction");
     }
 
     @Override
-    protected JsonObject createJson(int version) {
+    protected JsonObject createJson(OverlayAccess.Overlay version) {
         return null;
     }
 
     @Override
-    protected String getFileContent(int version) {
+    protected String getFileContent(OverlayAccess.Overlay version) {
         StringBuilder content = new StringBuilder();
         for (Command command : commands) {
             content.append(command.getCommand(this, version)).append("\n");
@@ -52,12 +48,12 @@ public class FunctionGenerator extends Generator.TypedGenerator {
     }
 
     public interface Command {
-        String getCommand(FunctionGenerator generator, int version);
+        String getCommand(FunctionGenerator generator, OverlayAccess.Overlay version);
     }
 
     public record TellrawCommand(String addressant, Text... texts) implements Command {
         @Override
-        public String getCommand(FunctionGenerator generator, int version) {
+        public String getCommand(FunctionGenerator generator, OverlayAccess.Overlay version) {
             StringBuilder builder = new StringBuilder();
             builder.append("tellraw ").append(addressant).append(" ");
             if (texts.length == 1) {
@@ -104,7 +100,7 @@ public class FunctionGenerator extends Generator.TypedGenerator {
 
     public record TagCommand(boolean add, String tag) implements Command {
         @Override
-        public String getCommand(FunctionGenerator generator, int version) {
+        public String getCommand(FunctionGenerator generator, OverlayAccess.Overlay version) {
             StringBuilder builder = new StringBuilder();
             builder.append("tag @p ");
             if (add)
@@ -118,49 +114,49 @@ public class FunctionGenerator extends Generator.TypedGenerator {
 
     public record TeleportCommand(String x, String y, String z) implements Command {
         @Override
-        public String getCommand(FunctionGenerator generator, int version) {
+        public String getCommand(FunctionGenerator generator, OverlayAccess.Overlay version) {
             return "tp @p " + x + " " + y + " " + z;
         }
     }
 
     public record LootGiveCommand(Items.VersionId lootTable) implements Command {
         @Override
-        public String getCommand(FunctionGenerator generator, int version) {
+        public String getCommand(FunctionGenerator generator, OverlayAccess.Overlay version) {
             return "loot give @p loot " + generator.identifier(lootTable, version);
         }
     }
 
     public record ExecuteIfPlayerCommand(Pair<String, String> condition, Command execute) implements Command {
         @Override
-        public String getCommand(FunctionGenerator generator, int version) {
+        public String getCommand(FunctionGenerator generator, OverlayAccess.Overlay version) {
             return "execute if entity @p[" + condition.first() + "=" + condition.second() + "]" + " run " + execute.getCommand(generator, version);
         }
     }
 
     public record ExecuteInCommand(Items.VersionId dimension, Command execute) implements Command {
         @Override
-        public String getCommand(FunctionGenerator generator, int version) {
+        public String getCommand(FunctionGenerator generator, OverlayAccess.Overlay version) {
             return "execute in " + generator.identifier(dimension, version) + " run " + execute.getCommand(generator, version);
         }
     }
 
     public record GiveCommand(Items.VersionId item, int count) implements Command {
         @Override
-        public String getCommand(FunctionGenerator generator, int version) {
+        public String getCommand(FunctionGenerator generator, OverlayAccess.Overlay version) {
             return "give @p " + generator.identifier(item, version) + " " + count;
         }
     }
 
     public record AdvancementGrantCommand(Items.VersionId advancement) implements Command {
         @Override
-        public String getCommand(FunctionGenerator generator, int version) {
+        public String getCommand(FunctionGenerator generator, OverlayAccess.Overlay version) {
             return "advancement grant @p only " + generator.identifier(advancement, version);
         }
     }
 
     public record ExperienceAddCommand(int levels) implements Command {
         @Override
-        public String getCommand(FunctionGenerator generator, int version) {
+        public String getCommand(FunctionGenerator generator, OverlayAccess.Overlay version) {
             return "experience add @p " + levels + " levels";
         }
     }
@@ -168,7 +164,7 @@ public class FunctionGenerator extends Generator.TypedGenerator {
     public record SetBlockCommand(String x, String y, String z, Items.VersionId block,
                                   Map<Items.VersionId, Items.VersionId> blockEntityProperties) implements Command {
         @Override
-        public String getCommand(FunctionGenerator generator, int version) {
+        public String getCommand(FunctionGenerator generator, OverlayAccess.Overlay version) {
             StringBuilder properties = new StringBuilder();
             for (Map.Entry<Items.VersionId, Items.VersionId> entry : blockEntityProperties.entrySet())
                 properties.append(entry.getKey().id(version)).append(":").append(entry.getValue().id(version));

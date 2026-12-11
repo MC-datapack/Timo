@@ -38,42 +38,42 @@ public class EntityPredicate {
         typeSpecific.ifPresent(specific -> specific.registerOverlays(generator));
     }
 
-    public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+    public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
         if (entityType.isPresent())
-            object.addProperty(version < 102 ? "type" : generator.identifier("entity_type"), generator.identifier(entityType.get(), version));
+            object.addProperty(version.getDataPackVersion() < 102 ? "type" : generator.identifier("entity_type"), generator.identifier(entityType.get(), version));
         if (team.isPresent())
-            object.addProperty(version < 102 ? "team" : generator.identifier("team"), team.get());
+            object.addProperty(version.getDataPackVersion() < 102 ? "team" : generator.identifier("team"), team.get());
         if (nbt.isPresent())
             object.addProperty("nbt", nbt.get().id(version));
         if (location.isPresent())
-            object.add(version < 102 ? "location" : generator.identifier("location"), location.get().getJson(generator, version));
+            object.add(version.getDataPackVersion() < 102 ? "location" : generator.identifier("location"), location.get().getJson(generator, version));
         if (distance.isPresent())
-            object.add(version < 102 ? "distance" : generator.identifier("distance"), distance.get().getJson(generator, version));
+            object.add(version.getDataPackVersion() < 102 ? "distance" : generator.identifier("distance"), distance.get().getJson(generator, version));
         if (flags.isPresent())
-            object.add(version < 102 ? "flags" : generator.identifier("flags"), flags.get().getJson(generator, version));
+            object.add(version.getDataPackVersion() < 102 ? "flags" : generator.identifier("flags"), flags.get().getJson(generator, version));
         if (equipment.isPresent()) {
             JsonObject map = new JsonObject();
             for (Map.Entry<Slot, ItemPredicate> entry : equipment.get().entrySet())
                 map.add(entry.getKey().id(version), entry.getValue().getJson(generator, version));
-            object.add(version < 102 ? "equipment" : generator.identifier("equipment"), map);
+            object.add(version.getDataPackVersion() < 102 ? "equipment" : generator.identifier("equipment"), map);
         }
         if (vehicle.isPresent())
-            object.add(version < 102 ? "vehicle" : generator.identifier("vehicle"), vehicle.get().getJson(generator, version));
+            object.add(version.getDataPackVersion() < 102 ? "vehicle" : generator.identifier("vehicle"), vehicle.get().getJson(generator, version));
         if (passenger.isPresent())
-            object.add(version < 102 ? "passenger" : generator.identifier("passenger"), passenger.get().getJson(generator, version));
+            object.add(version.getDataPackVersion() < 102 ? "passenger" : generator.identifier("passenger"), passenger.get().getJson(generator, version));
         if (steppingOn.isPresent())
-            object.add(version < 102 ? "stepping_on" : generator.identifier("stepping_on"), steppingOn.get().getJson(generator, version));
+            object.add(version.getDataPackVersion() < 102 ? "stepping_on" : generator.identifier("stepping_on"), steppingOn.get().getJson(generator, version));
         if (targetEntity.isPresent())
-            object.add(version < 102 ? "target_entity" : generator.identifier("target_entity"), targetEntity.get().getJson(generator, version));
+            object.add(version.getDataPackVersion() < 102 ? "target_entity" : generator.identifier("target_entity"), targetEntity.get().getJson(generator, version));
         if (effects.isPresent()) {
             JsonObject map = new JsonObject();
             for (Map.Entry<Items.VersionId, EffectPredicate> entry : effects.get().entrySet())
                 map.add(generator.identifier(entry.getKey(), version), entry.getValue().getJson(generator, version));
-            object.add(version < 102 ? "effects" : generator.identifier("effects"), map);
+            object.add(version.getDataPackVersion() < 102 ? "effects" : generator.identifier("effects"), map);
         }
         if (typeSpecific.isPresent()) {
-            if (version < 102)
+            if (version.getDataPackVersion() < 102)
                 object.add("type_specific", typeSpecific.get().getJson(generator, version));
             else {
                 String name = Arrays.stream(typeSpecific.get().getJson(generator, version).get("type").getAsString().split(":")).toList().getLast();
@@ -149,7 +149,7 @@ public class EntityPredicate {
     }
 
     public record Flags(OptionalBoolean onFire, OptionalBoolean sneaking, OptionalBoolean sprinting, OptionalBoolean swimming, OptionalBoolean baby) {
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             if (onFire.isPresent())
                 object.addProperty("is_on_fire", onFire.getAsBoolean());
@@ -168,7 +168,7 @@ public class EntityPredicate {
     public interface TypeSpecific {
         void registerOverlays(OverlayAccess access);
 
-        JsonObject getJson(Generator.TypedGenerator generator, int version);
+        JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version);
     }
 
     public record FishingHook(OptionalBoolean inOpenWater) implements TypeSpecific {
@@ -177,7 +177,7 @@ public class EntityPredicate {
         }
 
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", "fishing_hook");
             if (inOpenWater.isPresent())
@@ -193,7 +193,7 @@ public class EntityPredicate {
         }
 
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", "lightning");
             if (blocksSetOnFire.isPresent())
@@ -211,7 +211,7 @@ public class EntityPredicate {
         public void registerOverlays(OverlayAccess access) {}
 
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", "player");
             if (advancements.isPresent()) {
@@ -250,7 +250,7 @@ public class EntityPredicate {
         }
 
         public record Stat(Type type, Items.VersionId stat, NumberProvider<Integer> value) {
-            public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+            public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier(type.name().toLowerCase()));
                 object.addProperty("stat", generator.identifier(stat, version));
@@ -271,8 +271,8 @@ public class EntityPredicate {
         }
 
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
-            if (version < 37)
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 37)
                 throw new RuntimeException("Raider specific type is only available from 37");
             JsonObject object = new JsonObject();
             object.addProperty("type", "raider");
@@ -292,10 +292,10 @@ public class EntityPredicate {
         }
 
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
-            if (version < 51)
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 51)
                 throw new RuntimeException("Sheep specific type is only available from 51");
-            if (color.isPresent() && version >= 63)
+            if (color.isPresent() && version.getDataPackVersion() >= 63)
                 throw new RuntimeException("Sheep specific type does not support color after 62");
             JsonObject object = new JsonObject();
             object.addProperty("type", "sheep");
@@ -322,9 +322,9 @@ public class EntityPredicate {
         }
 
         @Override
-        public JsonObject getJson(Generator.TypedGenerator generator, int version) {
+        public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", version < 103 ? "slime" : "cube_mob");
+            object.addProperty("type", version.getDataPackVersion() < 103 ? "slime" : "cube_mob");
             if (size.isPresent())
                 object.add("size", size.get().getJson(generator, version, false));
             return object;

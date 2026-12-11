@@ -72,12 +72,12 @@ public class JigsawStructureGenerator extends Generator.TypedGenerator {
     }
 
     @Override
-    protected String getTypeInfix(int version) {
+    protected String getTypeInfix(OverlayAccess.Overlay version) {
         return "worldgen/structure";
     }
 
     @Override
-    protected JsonObject createJson(int version) {
+    protected JsonObject createJson(OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
         object.addProperty("type", identifier("jigsaw"));
         object.addProperty("biomes", identifier(biome, version));
@@ -112,12 +112,12 @@ public class JigsawStructureGenerator extends Generator.TypedGenerator {
     }
 
     public interface Height {
-        JsonObject getJson(JigsawStructureGenerator generator, int version);
+        JsonObject getJson(JigsawStructureGenerator generator, OverlayAccess.Overlay version);
     }
 
     public record AbsoluteHeight(int y) implements Height {
         @Override
-        public JsonObject getJson(JigsawStructureGenerator generator, int version) {
+        public JsonObject getJson(JigsawStructureGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("absolute", y);
             return object;
@@ -126,7 +126,7 @@ public class JigsawStructureGenerator extends Generator.TypedGenerator {
 
     public record UniformHeight(Height min, Height max) implements Height {
         @Override
-        public JsonObject getJson(JigsawStructureGenerator generator, int version) {
+        public JsonObject getJson(JigsawStructureGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty("type", generator.identifier("uniform"));
             object.add("min_inclusive", min.getJson(generator, version));

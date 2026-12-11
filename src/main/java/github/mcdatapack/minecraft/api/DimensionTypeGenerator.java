@@ -103,14 +103,14 @@ public class DimensionTypeGenerator extends Generator.TypedGenerator {
     }
 
     @Override
-    protected String getTypeInfix(int version) {
+    protected String getTypeInfix(OverlayAccess.Overlay version) {
         return "dimension_type";
     }
 
     @Override
-    protected JsonObject createJson(int version) {
+    protected JsonObject createJson(OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
-        if (version < 90) {
+        if (version.getDataPackVersion() < 90) {
             object.addProperty("ultrawarm", ultrawarm);
             object.addProperty("natural", natural);
             object.addProperty("piglin_safe", piglinSafe);
@@ -127,7 +127,7 @@ public class DimensionTypeGenerator extends Generator.TypedGenerator {
             object.addProperty("height", height);
             object.addProperty("monster_spawn_light_level", monsterSpawnLightLevel);
             object.addProperty("monster_spawn_block_light_limit", monsterSpawnBlockLightLimit);
-        } else if (version < 93) {
+        } else if (version.getDataPackVersion() < 93) {
             JsonObject attributes = new JsonObject();
             if (ultrawarm) {
                 attributes.addProperty("minecraft:gameplay/water_evaporates", true);
