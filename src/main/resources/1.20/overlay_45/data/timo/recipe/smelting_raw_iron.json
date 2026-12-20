@@ -1,6 +1,8 @@
 {
   "type": "minecraft:smelting",
-  "ingredient": "minecraft:raw_iron",
+  "ingredient": {
+    "item": "minecraft:raw_iron"
+  },
   "result": {
     "id": "minecraft:iron_block"
   },

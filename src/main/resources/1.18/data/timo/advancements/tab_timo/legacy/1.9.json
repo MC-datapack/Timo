@@ -20,8 +20,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "minecraft:end/respawn_dragon": true
                 }

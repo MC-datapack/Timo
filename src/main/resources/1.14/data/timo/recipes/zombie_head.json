@@ -1,9 +1,15 @@
 {
   "type": "minecraft:smithing",
-  "base": "#minecraft:skulls",
-  "addition": "minecraft:emerald",
-  "template": "minecraft:skull_pottery_sherd",
+  "base": {
+    "tag": "minecraft:skulls"
+  },
+  "addition": {
+    "item": "minecraft:emerald"
+  },
+  "template": {
+    "item": "minecraft:skull_pottery_sherd"
+  },
   "result": {
-    "id": "minecraft:zombie_head"
+    "item": "minecraft:zombie_head"
   }
 }

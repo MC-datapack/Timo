@@ -1,9 +1,15 @@
 {
   "type": "minecraft:smithing",
-  "base": "#minecraft:skulls",
-  "addition": "minecraft:coal",
-  "template": "minecraft:skull_pottery_sherd",
+  "base": {
+    "tag": "minecraft:skulls"
+  },
+  "addition": {
+    "item": "minecraft:coal"
+  },
+  "template": {
+    "item": "minecraft:skull_pottery_sherd"
+  },
   "result": {
-    "id": "minecraft:wither_skeleton_skull"
+    "item": "minecraft:wither_skeleton_skull"
   }
 }

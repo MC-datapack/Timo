@@ -1,0 +1,2 @@
+- readd support for 1.13.x-1.19.x
+- add chiseled soulshale to the loot of ancient cities (26.4+)

@@ -663,7 +663,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                 recipe.add("result", result);
                 recipe.addProperty("experience", experience);
                 recipe.addProperty("cookingtime", cookingTime);
-            } {
+            } else {
                 recipe.addProperty("type", identifier(getId()));
                 JsonElement ingredient = null;
                 switch (this.ingredient.first()) {
@@ -1026,7 +1026,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                     result.addProperty("id", identifier(this.result, version));
                     recipe.add("result", result);
                 }
-            } {
+            } else  {
                 recipe.addProperty("type", identifier(getId(version)));
                 JsonElement base = null;
                 switch (this.base.first()) {

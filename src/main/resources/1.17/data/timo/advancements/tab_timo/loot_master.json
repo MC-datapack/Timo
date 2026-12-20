@@ -21,8 +21,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/bastion/treasure": true
                 }
@@ -40,8 +39,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/shipwreck/treasure": true
                 }
@@ -59,8 +57,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/shipwreck/map": true
                 }
@@ -78,8 +75,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/bastion/hoglin": true
                 }
@@ -97,8 +93,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/bastion/other": true
                 }
@@ -116,8 +111,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/bastion/bridge": true
                 }
@@ -135,8 +129,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/jungle_temple_dispenser": true
                 }
@@ -154,8 +147,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/vilage/plains_house": true
                 }
@@ -173,8 +165,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/fortress": true
                 }
@@ -192,8 +183,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/vilage/desert_house": true
                 }
@@ -211,8 +201,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/vilage/taiga_house": true
                 }
@@ -230,8 +219,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/jungle_temple": true
                 }
@@ -249,8 +237,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/desert_temple": true
                 }
@@ -268,8 +255,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/shipwreck/buried_treasure": true
                 }
@@ -287,8 +273,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/vilage/savanna_house": true
                 }
@@ -306,8 +291,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/bastion": true
                 }
@@ -325,8 +309,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/end_city": true
                 }
@@ -344,8 +327,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/shipwreck/supply": true
                 }
@@ -363,8 +345,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/loot/ruined_portal": true
                 }

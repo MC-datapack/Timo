@@ -12,7 +12,7 @@
               "name": "minecraft:player_head",
               "conditions": [
                 {
-                  "condition": "minecraft:any_of",
+                  "condition": "minecraft:alternatives",
                   "terms": [
                     {
                       "condition": "minecraft:entity_properties",
@@ -42,23 +42,20 @@
               "type": "minecraft:item",
               "name": "minecraft:player_head",
               "conditions": [
-                {
-                  "condition": "minecraft:all_of",
-                  "terms": [
-                    {
-                      "condition": "minecraft:entity_properties",
-                      "entity": "this",
-                      "predicate": {
-                        "nbt": "{RabbitType:0}"
-                      }
-                    },
-                    {
-                      "condition": "minecraft:random_chance_with_looting",
-                      "chance": 0.26,
-                      "looting_multiplier": 0.05
+                [
+                  {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                      "nbt": "{RabbitType:0}"
                     }
-                  ]
-                }
+                  },
+                  {
+                    "condition": "minecraft:random_chance_with_looting",
+                    "chance": 0.26,
+                    "looting_multiplier": 0.05
+                  }
+                ]
               ],
               "functions": [
                 {
@@ -71,23 +68,20 @@
               "type": "minecraft:item",
               "name": "minecraft:player_head",
               "conditions": [
-                {
-                  "condition": "minecraft:all_of",
-                  "terms": [
-                    {
-                      "condition": "minecraft:entity_properties",
-                      "entity": "this",
-                      "predicate": {
-                        "nbt": "{RabbitType:1}"
-                      }
-                    },
-                    {
-                      "condition": "minecraft:random_chance_with_looting",
-                      "chance": 0.26,
-                      "looting_multiplier": 0.05
+                [
+                  {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                      "nbt": "{RabbitType:1}"
                     }
-                  ]
-                }
+                  },
+                  {
+                    "condition": "minecraft:random_chance_with_looting",
+                    "chance": 0.26,
+                    "looting_multiplier": 0.05
+                  }
+                ]
               ],
               "functions": [
                 {
@@ -100,23 +94,20 @@
               "type": "minecraft:item",
               "name": "minecraft:player_head",
               "conditions": [
-                {
-                  "condition": "minecraft:all_of",
-                  "terms": [
-                    {
-                      "condition": "minecraft:entity_properties",
-                      "entity": "this",
-                      "predicate": {
-                        "nbt": "{RabbitType:2}"
-                      }
-                    },
-                    {
-                      "condition": "minecraft:random_chance_with_looting",
-                      "chance": 0.26,
-                      "looting_multiplier": 0.05
+                [
+                  {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                      "nbt": "{RabbitType:2}"
                     }
-                  ]
-                }
+                  },
+                  {
+                    "condition": "minecraft:random_chance_with_looting",
+                    "chance": 0.26,
+                    "looting_multiplier": 0.05
+                  }
+                ]
               ],
               "functions": [
                 {
@@ -129,23 +120,20 @@
               "type": "minecraft:item",
               "name": "minecraft:player_head",
               "conditions": [
-                {
-                  "condition": "minecraft:all_of",
-                  "terms": [
-                    {
-                      "condition": "minecraft:entity_properties",
-                      "entity": "this",
-                      "predicate": {
-                        "nbt": "{RabbitType:3}"
-                      }
-                    },
-                    {
-                      "condition": "minecraft:random_chance_with_looting",
-                      "chance": 0.26,
-                      "looting_multiplier": 0.05
+                [
+                  {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                      "nbt": "{RabbitType:3}"
                     }
-                  ]
-                }
+                  },
+                  {
+                    "condition": "minecraft:random_chance_with_looting",
+                    "chance": 0.26,
+                    "looting_multiplier": 0.05
+                  }
+                ]
               ],
               "functions": [
                 {
@@ -158,23 +146,20 @@
               "type": "minecraft:item",
               "name": "minecraft:player_head",
               "conditions": [
-                {
-                  "condition": "minecraft:all_of",
-                  "terms": [
-                    {
-                      "condition": "minecraft:entity_properties",
-                      "entity": "this",
-                      "predicate": {
-                        "nbt": "{RabbitType:4}"
-                      }
-                    },
-                    {
-                      "condition": "minecraft:random_chance_with_looting",
-                      "chance": 0.26,
-                      "looting_multiplier": 0.05
+                [
+                  {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                      "nbt": "{RabbitType:4}"
                     }
-                  ]
-                }
+                  },
+                  {
+                    "condition": "minecraft:random_chance_with_looting",
+                    "chance": 0.26,
+                    "looting_multiplier": 0.05
+                  }
+                ]
               ],
               "functions": [
                 {
@@ -187,23 +172,20 @@
               "type": "minecraft:item",
               "name": "minecraft:player_head",
               "conditions": [
-                {
-                  "condition": "minecraft:all_of",
-                  "terms": [
-                    {
-                      "condition": "minecraft:entity_properties",
-                      "entity": "this",
-                      "predicate": {
-                        "nbt": "{RabbitType:5}"
-                      }
-                    },
-                    {
-                      "condition": "minecraft:random_chance_with_looting",
-                      "chance": 0.26,
-                      "looting_multiplier": 0.05
+                [
+                  {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                      "nbt": "{RabbitType:5}"
                     }
-                  ]
-                }
+                  },
+                  {
+                    "condition": "minecraft:random_chance_with_looting",
+                    "chance": 0.26,
+                    "looting_multiplier": 0.05
+                  }
+                ]
               ],
               "functions": [
                 {

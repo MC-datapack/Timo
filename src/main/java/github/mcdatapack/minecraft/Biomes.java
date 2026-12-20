@@ -6,11 +6,23 @@ import github.mcdatapack.minecraft.api.Generator;
 
 import java.util.OptionalInt;
 
-import static github.mcdatapack.minecraft.Main.CHERRY;
-import static github.mcdatapack.minecraft.Main.DIMENSIONS;
+import static github.mcdatapack.minecraft.Main.*;
 
 public class Biomes {
     public static void generateBiomes(Generator generator) {
+            generator.biome("minecraft", "cherry_grove", new Generator.Range(CHERRY, CAMEL.sub(1)))
+                .effects(new BiomeGenerator.Effects(-1, -1, -1, -1, -1, -1, "", OptionalInt.empty()))
+                .spawners(new BiomeGenerator.Spawners(
+                        new BiomeGenerator.Spawner[0],
+                        new BiomeGenerator.Spawner[0],
+                        new BiomeGenerator.Spawner[0],
+                        new BiomeGenerator.Spawner[0],
+                        new BiomeGenerator.Spawner[0],
+                        new BiomeGenerator.Spawner[0],
+                        new BiomeGenerator.Spawner[0],
+                        new BiomeGenerator.Spawner[0]
+                ));
+
         generator.biome("timo", "rich", Generator.Range.from(DIMENSIONS))
                 .temperature(.8)
                 .downfall(.4)

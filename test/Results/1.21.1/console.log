@@ -39,342 +39,76 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/M:/Datapacks/Timo-dev/test/_temp/1.21.1/libraries/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar)
 WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-[17:54:35] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
-[17:54:35] [ServerMain/INFO]: Found new data pack file/1.20, loading it automatically
-[17:54:36] [ServerMain/INFO]: No existing world data, creating new world
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:smelting_raw_iron
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:raw_iron"; Second: Not a JSON object: "minecraft:raw_iron"; Not a JSON object: "minecraft:raw_iron"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:zombie_head
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:emerald"; Second: Not a JSON object: "minecraft:emerald"; Not a JSON object: "minecraft:emerald"; Failed to parse either. First: Not a json array: "#minecraft:skulls"; Second: Not a JSON object: "#minecraft:skulls"; Not a JSON object: "#minecraft:skulls"; Failed to parse either. First: Not a json array: "minecraft:skull_pottery_sherd"; Second: Not a JSON object: "minecraft:skull_pottery_sherd"; Not a JSON object: "minecraft:skull_pottery_sherd"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:glow_ink_sac
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:ink_sac"; Second: Not a JSON object: "minecraft:ink_sac"; Not a JSON object: "minecraft:ink_sac"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:blasting_raw_gold
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:raw_gold_block"; Second: Not a JSON object: "minecraft:raw_gold_block"; Not a JSON object: "minecraft:raw_gold_block"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:smelting_raw_gold
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:raw_gold_block"; Second: Not a JSON object: "minecraft:raw_gold_block"; Not a JSON object: "minecraft:raw_gold_block"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:creeper_head
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:gunpowder"; Second: Not a JSON object: "minecraft:gunpowder"; Not a JSON object: "minecraft:gunpowder"; Failed to parse either. First: Not a json array: "#minecraft:skulls"; Second: Not a JSON object: "#minecraft:skulls"; Not a JSON object: "#minecraft:skulls"; Failed to parse either. First: Not a json array: "minecraft:skull_pottery_sherd"; Second: Not a JSON object: "minecraft:skull_pottery_sherd"; Not a JSON object: "minecraft:skull_pottery_sherd"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:whiter_skeleton_skull
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:coal"; Second: Not a JSON object: "minecraft:coal"; Not a JSON object: "minecraft:coal"; Failed to parse either. First: Not a json array: "#minecraft:skulls"; Second: Not a JSON object: "#minecraft:skulls"; Not a JSON object: "#minecraft:skulls"; Failed to parse either. First: Not a json array: "minecraft:skull_pottery_sherd"; Second: Not a JSON object: "minecraft:skull_pottery_sherd"; Not a JSON object: "minecraft:skull_pottery_sherd"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:dragon_head
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:end_stone"; Second: Not a JSON object: "minecraft:end_stone"; Not a JSON object: "minecraft:end_stone"; Failed to parse either. First: Not a json array: "#minecraft:skulls"; Second: Not a JSON object: "#minecraft:skulls"; Not a JSON object: "#minecraft:skulls"; Failed to parse either. First: Not a json array: "minecraft:skull_pottery_sherd"; Second: Not a JSON object: "minecraft:skull_pottery_sherd"; Not a JSON object: "minecraft:skull_pottery_sherd"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:enchanted_golden_apple_smoking
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:golden_apple"; Second: Not a JSON object: "minecraft:golden_apple"; Not a JSON object: "minecraft:golden_apple"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:enchanted_golden_apple
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:golden_apple"; Second: Not a JSON object: "minecraft:golden_apple"; Not a JSON object: "minecraft:golden_apple"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:crying_obsidian
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:obsidian"; Second: Not a JSON object: "minecraft:obsidian"; Not a JSON object: "minecraft:obsidian"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:piglin_head
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:gold_ingot"; Second: Not a JSON object: "minecraft:gold_ingot"; Not a JSON object: "minecraft:gold_ingot"; Failed to parse either. First: Not a json array: "#minecraft:skulls"; Second: Not a JSON object: "#minecraft:skulls"; Not a JSON object: "#minecraft:skulls"; Failed to parse either. First: Not a json array: "minecraft:skull_pottery_sherd"; Second: Not a JSON object: "minecraft:skull_pottery_sherd"; Not a JSON object: "minecraft:skull_pottery_sherd"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:dye
-com.google.gson.JsonParseException: Failed to parse either. First: Not a JSON object: "minecraft:blue_dye"; Not a JSON object: "minecraft:blue_dye"; Not a JSON object: "minecraft:purple_dye"; Not a JSON object: "minecraft:purple_dye"; Not a JSON object: "minecraft:cyan_dye"; Not a JSON object: "minecraft:cyan_dye"; Not a JSON object: "minecraft:light_gray_dye"; Not a JSON object: "minecraft:light_gray_dye"; Not a JSON object: "minecraft:gray_dye"; Not a JSON object: "minecraft:gray_dye"; Not a JSON object: "minecraft:pink_dye"; Not a JSON object: "minecraft:pink_dye"; Not a JSON object: "minecraft:lime_dye"; Not a JSON object: "minecraft:lime_dye"; Not a JSON object: "minecraft:yellow_dye"; Not a JSON object: "minecraft:yellow_dye"; Not a JSON object: "minecraft:light_blue_dye"; Not a JSON object: "minecraft:light_blue_dye"; Not a JSON object: "minecraft:magenta_dye"; Not a JSON object: "minecraft:magenta_dye"; Not a JSON object: "minecraft:orange_dye"; Not a JSON object: "minecraft:orange_dye"; Not a JSON object: "minecraft:white_dye"; Not a JSON object: "minecraft:white_dye"; Item array cannot be empty, at least one item must be defined; Second: Not a JSON object: ["minecraft:white_dye","minecraft:orange_dye","minecraft:magenta_dye","minecraft:light_blue_dye","minecraft:yellow_dye","minecraft:lime_dye","minecraft:pink_dye","minecraft:gray_dye","minecraft:light_gray_dye","minecraft:cyan_dye","minecraft:purple_dye","minecraft:blue_dye"]; Not a JSON object: ["minecraft:white_dye","minecraft:orange_dye","minecraft:magenta_dye","minecraft:light_blue_dye","minecraft:yellow_dye","minecraft:lime_dye","minecraft:pink_dye","minecraft:gray_dye","minecraft:light_gray_dye","minecraft:cyan_dye","minecraft:purple_dye","minecraft:blue_dye"]
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:skeleton_skull
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:bone"; Second: Not a JSON object: "minecraft:bone"; Not a JSON object: "minecraft:bone"; Failed to parse either. First: Not a json array: "#minecraft:skulls"; Second: Not a JSON object: "#minecraft:skulls"; Not a JSON object: "#minecraft:skulls"; Failed to parse either. First: Not a json array: "minecraft:skull_pottery_sherd"; Second: Not a JSON object: "minecraft:skull_pottery_sherd"; Not a JSON object: "minecraft:skull_pottery_sherd"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:blasting_raw_iron
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:raw_iron_block"; Second: Not a JSON object: "minecraft:raw_iron_block"; Not a JSON object: "minecraft:raw_iron_block"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:blasting_raw_copper
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:raw_copper_block"; Second: Not a JSON object: "minecraft:raw_copper_block"; Not a JSON object: "minecraft:raw_copper_block"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:ice_smelting
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:ice"; Second: Not a JSON object: "minecraft:ice"; Not a JSON object: "minecraft:ice"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:smelting_raw_copper
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:raw_copper_block"; Second: Not a JSON object: "minecraft:raw_copper_block"; Not a JSON object: "minecraft:raw_copper_block"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/ERROR]: Parsing error loading recipe timo:player_head
-com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: "minecraft:cocoa_beans"; Second: Not a JSON object: "minecraft:cocoa_beans"; Not a JSON object: "minecraft:cocoa_beans"; Failed to parse either. First: Not a json array: "#minecraft:skulls"; Second: Not a JSON object: "#minecraft:skulls"; Not a JSON object: "#minecraft:skulls"; Failed to parse either. First: Not a json array: "minecraft:skull_pottery_sherd"; Second: Not a JSON object: "minecraft:skull_pottery_sherd"; Not a JSON object: "minecraft:skull_pottery_sherd"
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-8.0.16.jar:?]
-	at czd.a(SourceFile:62) [server-1.21.1.jar:?]
-	at czd.a(SourceFile:35) [server-1.21.1.jar:?]
-	at auj.a(SourceFile:13) [server-1.21.1.jar:?]
-	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) [?:?]
-	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) [?:?]
-	at auk.a(SourceFile:69) [server-1.21.1.jar:?]
-	at ad.a(SourceFile:1024) [server-1.21.1.jar:?]
-	at ad.c(SourceFile:1012) [server-1.21.1.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) [server-1.21.1.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-[17:54:37] [ServerMain/INFO]: Loaded 1593 recipes
-[17:54:37] [ServerMain/INFO]: Loaded 1857 advancements
-[17:54:38] [Server thread/INFO]: Starting minecraft server version 1.21.1
-[17:54:38] [Server thread/INFO]: Loading properties
-[17:54:38] [Server thread/INFO]: Default game type: SURVIVAL
-[17:54:38] [Server thread/INFO]: Generating keypair
-[17:54:38] [Server thread/INFO]: Starting Minecraft server on *:25540
-[17:54:38] [Server thread/INFO]: Using default channel type
-[17:54:38] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[17:54:38] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[17:54:38] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[17:54:38] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[17:54:38] [Server thread/INFO]: Preparing level "world"
-[17:54:40] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
-[17:54:40] [Worker-Main-11/INFO]: Preparing spawn area: 2%
-[17:54:41] [Worker-Main-14/INFO]: Preparing spawn area: 2%
-[17:54:41] [Worker-Main-19/INFO]: Preparing spawn area: 34%
-[17:54:42] [Worker-Main-10/INFO]: Preparing spawn area: 51%
-[17:54:42] [Server thread/INFO]: Time elapsed: 1629 ms
-[17:54:42] [Server thread/INFO]: Done (3.952s)! For help, type "help"
-[17:54:44] [Server thread/INFO]: Saving the game (this may take a moment!)
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (cherry_grove): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
-[17:54:44] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
-[17:54:44] [Server thread/INFO]: Saved the game
-[17:54:47] [Server thread/INFO]: Stopping the server
-[17:54:47] [Server thread/INFO]: Stopping server
-[17:54:47] [Server thread/INFO]: Saving players
-[17:54:47] [Server thread/INFO]: Saving worlds
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/warm_ocean
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/cherry_grove
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/basalt_deltas
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/soul_sand_valley
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_lukewarm_ocean
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/flower_forest
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_frozen_ocean
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/swamp
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/mushroom_fields
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:rich
-[17:54:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/badlands
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (cherry_grove): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
-[17:54:47] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[20:14:47] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[20:14:47] [ServerMain/INFO]: Found new data pack file/1.20, loading it automatically
+[20:14:49] [ServerMain/INFO]: No existing world data, creating new world
+[20:14:50] [ServerMain/INFO]: Loaded 1612 recipes
+[20:14:50] [ServerMain/INFO]: Loaded 1857 advancements
+[20:14:50] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[20:14:50] [Server thread/INFO]: Loading properties
+[20:14:50] [Server thread/INFO]: Default game type: SURVIVAL
+[20:14:50] [Server thread/INFO]: Generating keypair
+[20:14:50] [Server thread/INFO]: Starting Minecraft server on *:25540
+[20:14:50] [Server thread/INFO]: Using default channel type
+[20:14:50] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[20:14:50] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[20:14:50] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[20:14:50] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[20:14:50] [Server thread/INFO]: Preparing level "world"
+[20:14:52] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[20:14:52] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[20:14:52] [Worker-Main-9/INFO]: Preparing spawn area: 2%
+[20:14:53] [Worker-Main-3/INFO]: Preparing spawn area: 18%
+[20:14:53] [Worker-Main-9/INFO]: Preparing spawn area: 51%
+[20:14:54] [Server thread/INFO]: Time elapsed: 1695 ms
+[20:14:54] [Server thread/INFO]: Done (3.287s)! For help, type "help"
+[20:14:54] [Server thread/INFO]: Saving the game (this may take a moment!)
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (cherry_grove): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[20:14:54] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[20:14:54] [Server thread/INFO]: Saved the game
+[20:14:57] [Server thread/INFO]: Stopping the server
+[20:14:57] [Server thread/INFO]: Stopping server
+[20:14:57] [Server thread/INFO]: Saving players
+[20:14:57] [Server thread/INFO]: Saving worlds
+[20:14:57] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/warm_ocean
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/basalt_deltas
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/badlands
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/soul_sand_valley
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/swamp
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_lukewarm_ocean
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/mushroom_fields
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:rich
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/flower_forest
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/cherry_grove
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_frozen_ocean
+[20:14:58] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (cherry_grove): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[20:14:58] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

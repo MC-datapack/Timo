@@ -73,7 +73,9 @@ public class EntityPredicate {
             object.add(version.getDataPackVersion() < 102 ? "effects" : generator.identifier("effects"), map);
         }
         if (typeSpecific.isPresent()) {
-            if (version.getDataPackVersion() < 102)
+            if (version.index() < 10) {
+                typeSpecific.get().addToJson(object, generator, version);
+            } else if (version.getDataPackVersion() < 102)
                 object.add("type_specific", typeSpecific.get().getJson(generator, version));
             else {
                 String name = Arrays.stream(typeSpecific.get().getJson(generator, version).get("type").getAsString().split(":")).toList().getLast();
@@ -169,6 +171,9 @@ public class EntityPredicate {
         void registerOverlays(OverlayAccess access);
 
         JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version);
+        default JsonObject addToJson(JsonObject object, Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
+            throw new IllegalArgumentException("The old format of type specific is not supported by " + getClass().getName());
+        }
     }
 
     public record FishingHook(OptionalBoolean inOpenWater) implements TypeSpecific {
@@ -182,6 +187,15 @@ public class EntityPredicate {
             object.addProperty("type", "fishing_hook");
             if (inOpenWater.isPresent())
                 object.addProperty("in_open_water", inOpenWater.getAsBoolean());
+            return object;
+        }
+
+        @Override
+        public JsonObject addToJson(JsonObject object, Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
+            JsonObject fishing = new JsonObject();
+            if (inOpenWater.isPresent())
+                fishing.addProperty("in_open_water", inOpenWater.getAsBoolean());
+            object.add("fishing_hook", fishing);
             return object;
         }
     }
@@ -200,6 +214,17 @@ public class EntityPredicate {
                 object.add("blocks_set_on_fire", blocksSetOnFire.get().getJson(generator, version, false));
             if (entityStruck.isPresent())
                 object.add("entity_struck", entityStruck.get().getJson(generator, version));
+            return object;
+        }
+
+        @Override
+        public JsonObject addToJson(JsonObject object, Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
+            JsonObject lightning = new JsonObject();
+            if (blocksSetOnFire.isPresent())
+                lightning.add("blocks_set_on_fire", blocksSetOnFire.get().getJson(generator, version, false));
+            if (entityStruck.isPresent())
+                lightning.add("entity_struck", entityStruck.get().getJson(generator, version));
+            object.add("lightning_bolt", lightning);
             return object;
         }
     }
@@ -238,6 +263,37 @@ public class EntityPredicate {
             }
             if (lookingAt().isPresent())
                 object.add("looking_at", lookingAt.get().getJson(generator, version));
+            return object;
+        }
+
+        @Override
+        public JsonObject addToJson(JsonObject object, Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
+            JsonObject player = new JsonObject();
+            if (advancements.isPresent()) {
+                JsonObject advancements = new JsonObject();
+                for (Map.Entry<Items.VersionId, Boolean> entry : this.advancements.get().entrySet())
+                    advancements.addProperty(generator.identifier(entry.getKey(), version), entry.getValue());
+                player.add("advancements", advancements);
+            }
+            if (gamemode().isPresent())
+                player.addProperty("gamemode", gamemode.get().getName());
+            if (level.isPresent())
+                player.add("level", level.get().getJson(generator, version, false));
+            if (recipes().isPresent()) {
+                JsonObject recipes = new JsonObject();
+                for (Map.Entry<Items.VersionId, Boolean> entry : this.recipes.get().entrySet())
+                    recipes.addProperty(generator.identifier(entry.getKey(), version), entry.getValue());
+                player.add("recipes", recipes);
+            }
+            if (stats.length > 0) {
+                JsonArray stats = new JsonArray();
+                for (Stat stat : this.stats)
+                    stats.add(stat.getJson(generator, version));
+                player.add("stats", stats);
+            }
+            if (lookingAt().isPresent())
+                player.add("looking_at", lookingAt.get().getJson(generator, version));
+            object.add("player", player);
             return object;
         }
 

@@ -1,9 +1,15 @@
 {
   "type": "minecraft:smithing_transform",
-  "base": "#minecraft:skulls",
-  "addition": "minecraft:bone",
-  "template": "minecraft:skull_pottery_sherd",
+  "base": {
+    "tag": "minecraft:skulls"
+  },
+  "addition": {
+    "item": "minecraft:bone"
+  },
+  "template": {
+    "item": "minecraft:skull_pottery_sherd"
+  },
   "result": {
-    "id": "minecraft:skeleton_skull"
+    "item": "minecraft:skeleton_skull"
   }
 }

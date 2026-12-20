@@ -1,15 +1,15 @@
-[17:48:00] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[17:48:00] [main/INFO]: Found new data pack file/1.16.2, loading it automatically
-[17:48:01] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[17:48:01] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[17:48:01] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
-[17:48:01] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[17:48:01] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[17:48:01] [main/INFO]: Reloading ResourceManager: Default, 1.16.2
-[17:48:02] [Worker-Main-10/ERROR]: Couldn't load item tag minecraft:beacon_payment_items as it is missing following references: minecraft:copper_ingot (from 1.16.2)
-[17:48:02] [Worker-Main-10/ERROR]: Couldn't load item tag timo:illegal as it is missing following references: #timo:spawn_eggs (from 1.16.2),minecraft:budding_amethyst (from 1.16.2),minecraft:reinforced_deepslate (from 1.16.2)
-[17:48:02] [Worker-Main-10/ERROR]: Couldn't load item tag timo:spawn_eggs as it is missing following references: minecraft:ender_dragon_spawn_egg (from 1.16.2),minecraft:iron_golem_spawn_egg (from 1.16.2),minecraft:snow_golem_spawn_egg (from 1.16.2),minecraft:wither_spawn_egg (from 1.16.2)
-[17:48:02] [main/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
+[20:07:43] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[20:07:43] [main/INFO]: Found new data pack file/1.16.2, loading it automatically
+[20:07:44] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[20:07:44] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[20:07:44] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[20:07:44] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[20:07:44] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[20:07:44] [main/INFO]: Reloading ResourceManager: Default, 1.16.2
+[20:07:45] [Worker-Main-10/ERROR]: Couldn't load item tag minecraft:beacon_payment_items as it is missing following references: minecraft:copper_ingot (from 1.16.2)
+[20:07:45] [Worker-Main-10/ERROR]: Couldn't load item tag timo:illegal as it is missing following references: #timo:spawn_eggs (from 1.16.2),minecraft:budding_amethyst (from 1.16.2),minecraft:reinforced_deepslate (from 1.16.2)
+[20:07:45] [Worker-Main-10/ERROR]: Couldn't load item tag timo:spawn_eggs as it is missing following references: minecraft:ender_dragon_spawn_egg (from 1.16.2),minecraft:iron_golem_spawn_egg (from 1.16.2),minecraft:snow_golem_spawn_egg (from 1.16.2),minecraft:wither_spawn_egg (from 1.16.2)
+[20:07:45] [main/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
 java.util.concurrent.ExecutionException: java.lang.IllegalStateException: Missing required tags: minecraft:item:minecraft:beacon_payment_items
 	at java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345) ~[?:?]
 	at java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440) ~[?:?]

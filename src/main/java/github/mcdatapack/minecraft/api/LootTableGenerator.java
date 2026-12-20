@@ -1,6 +1,7 @@
 package github.mcdatapack.minecraft.api;
 
 import com.google.gson.JsonArray;
+import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import github.mcdatapack.minecraft.Items;
@@ -265,18 +266,24 @@ public class LootTableGenerator extends Generator.TypedGenerator {
             access.registerOverlay(111);
         }
 
-        JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version);
+        JsonElement getJson(LootTableGenerator generator, OverlayAccess.Overlay version);
     }
 
     public record AllOfLootCondition(LootCondition... conditions) implements LootCondition {
         @Override
-        public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
-            JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("all_of"));
-            JsonArray terms = new JsonArray();
-            Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
-            object.add("terms", terms);
-            return object;
+        public JsonElement getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
+            if (version.index() < 15) {
+                JsonArray terms = new JsonArray();
+                Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
+                return terms;
+            } else {
+                JsonObject object = new JsonObject();
+                object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("all_of"));
+                JsonArray terms = new JsonArray();
+                Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
+                object.add("terms", terms);
+                return object;
+            }
         }
     }
 
@@ -284,7 +291,8 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("any_of"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type",
+                    generator.identifier(v -> v < 15 ? "alternatives" : "any_of", version));
             JsonArray terms = new JsonArray();
             Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
             object.add("terms", terms);

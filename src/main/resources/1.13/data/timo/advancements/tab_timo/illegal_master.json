@@ -21,8 +21,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/illegal/spawner": true
                 }
@@ -40,8 +39,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/illegal/bedrock": true
                 }
@@ -59,8 +57,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "player",
+              "player": {
                 "advancements": {
                   "timo:tab_timo/illegal/spawn_egg": true
                 }

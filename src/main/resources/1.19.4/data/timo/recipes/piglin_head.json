@@ -1,9 +1,15 @@
 {
   "type": "minecraft:smithing_transform",
-  "base": "#minecraft:skulls",
-  "addition": "minecraft:gold_ingot",
-  "template": "minecraft:skull_pottery_sherd",
+  "base": {
+    "tag": "minecraft:skulls"
+  },
+  "addition": {
+    "item": "minecraft:gold_ingot"
+  },
+  "template": {
+    "item": "minecraft:skull_pottery_sherd"
+  },
   "result": {
-    "id": "minecraft:piglin_head"
+    "item": "minecraft:piglin_head"
   }
 }

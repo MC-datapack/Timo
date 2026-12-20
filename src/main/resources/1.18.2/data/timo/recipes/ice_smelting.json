@@ -1,9 +1,9 @@
 {
   "type": "minecraft:smelting",
-  "ingredient": "minecraft:ice",
-  "result": {
-    "id": "minecraft:water_bucket"
+  "ingredient": {
+    "item": "minecraft:ice"
   },
+  "result": "minecraft:water_bucket",
   "experience": 0.0,
   "cookingtime": 200
 }

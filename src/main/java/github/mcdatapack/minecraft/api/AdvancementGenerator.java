@@ -1287,18 +1287,24 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
             return getJson(generator, version);
         }
 
-        JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version);
+        JsonElement getJson(AdvancementGenerator generator, OverlayAccess.Overlay version);
     }
 
     public record AllOf(EntityCondition... conditions) implements EntityCondition {
         @Override
-        public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
-            JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("all_of"));
-            JsonArray terms = new JsonArray();
-            Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
-            object.add("terms", terms);
-            return object;
+        public JsonElement getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
+            if (version.index() < 15) {
+                JsonArray terms = new JsonArray();
+                Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
+                return terms;
+            } else {
+                JsonObject object = new JsonObject();
+                object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("all_of"));
+                JsonArray terms = new JsonArray();
+                Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
+                object.add("terms", terms);
+                return object;
+            }
         }
     }
 
@@ -1306,7 +1312,8 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("any_of"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type",
+                    generator.identifier(v -> v < 15 ? "alternatives" : "any_of", version));
             JsonArray terms = new JsonArray();
             Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
             object.add("terms", terms);

@@ -1,9 +1,15 @@
 {
   "type": "minecraft:smithing_transform",
-  "base": "#minecraft:skulls",
-  "addition": "minecraft:gunpowder",
-  "template": "minecraft:skull_pottery_sherd",
+  "base": {
+    "tag": "minecraft:skulls"
+  },
+  "addition": {
+    "item": "minecraft:gunpowder"
+  },
+  "template": {
+    "item": "minecraft:skull_pottery_sherd"
+  },
   "result": {
-    "id": "minecraft:creeper_head"
+    "item": "minecraft:creeper_head"
   }
 }
