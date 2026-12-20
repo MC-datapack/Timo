@@ -1,7 +1,9 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:golden_chestplate"
+    {
+      "item": "minecraft:golden_chestplate"
+    }
   ],
   "result": {
     "id": "minecraft:gold_ingot",

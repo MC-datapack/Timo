@@ -1,7 +1,9 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:leather_leggings"
+    {
+      "item": "minecraft:leather_leggings"
+    }
   ],
   "result": {
     "id": "minecraft:leather",

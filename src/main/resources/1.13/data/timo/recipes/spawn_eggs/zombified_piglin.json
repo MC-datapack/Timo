@@ -2,11 +2,15 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     [
-      "minecraft:piglin_spawn_egg",
-      "minecraft:piglin_brute_spawn_egg"
+      {
+        "item": "minecraft:piglin_spawn_egg"
+      },
+      {
+        "item": "minecraft:piglin_brute_spawn_egg"
+      }
     ]
   ],
   "result": {
-    "id": "minecraft:zombie_pigman_spawn_egg"
+    "item": "minecraft:zombie_pigman_spawn_egg"
   }
 }

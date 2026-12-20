@@ -328,7 +328,7 @@ public class Generator implements OverlayAccess {
     }
 
     private boolean shouldGenerateFileForOverlay(TypedGenerator generator, Overlay overlay, Overlay minGeneratorVersion) {
-        if (overlay.index() <= 15 || overlay.index() <= minGeneratorVersion.index())
+        if (overlay.index() <= 15 || overlay.index() == minGeneratorVersion.index())
             return true;
         File file = generator.getFile(overlay);
         String data = generator.getFileContent(overlay);

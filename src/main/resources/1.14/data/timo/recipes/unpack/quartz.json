@@ -1,10 +1,12 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:quartz_block"
+    {
+      "item": "minecraft:quartz_block"
+    }
   ],
   "result": {
-    "id": "minecraft:quartz",
+    "item": "minecraft:quartz",
     "count": 4
   }
 }

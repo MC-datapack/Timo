@@ -196,7 +196,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                 if (count > 1)
                     result.addProperty("count", count);
                 recipe.add("result", result);
-            } {
+            } else {
                 recipe.addProperty("type", identifier("crafting_shapeless"));
                 JsonArray ingredients = new JsonArray();
                 for (Pair<IngredientType, Either<Items.VersionId, List<Items.VersionId>>> entry : this.ingredients) {

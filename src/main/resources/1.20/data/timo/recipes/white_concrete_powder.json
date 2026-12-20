@@ -1,9 +1,11 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:white_concrete_powder"
+    {
+      "item": "minecraft:white_concrete_powder"
+    }
   ],
   "result": {
-    "id": "minecraft:white_concrete"
+    "item": "minecraft:white_concrete"
   }
 }

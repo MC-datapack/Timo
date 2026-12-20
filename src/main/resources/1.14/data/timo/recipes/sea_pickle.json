@@ -1,9 +1,11 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:sea_pickle"
+    {
+      "item": "minecraft:sea_pickle"
+    }
   ],
   "result": {
-    "id": "minecraft:lime_dye"
+    "item": "minecraft:lime_dye"
   }
 }

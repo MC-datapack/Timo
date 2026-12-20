@@ -1,8 +1,12 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:shulker_shell",
-    "#minecraft:skulls"
+    {
+      "item": "minecraft:shulker_shell"
+    },
+    {
+      "tag": "minecraft:skulls"
+    }
   ],
   "result": {
     "id": "minecraft:shulker_spawn_egg"

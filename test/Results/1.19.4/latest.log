@@ -1,6 +1,6 @@
-[17:07:17] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[17:07:17] [ServerMain/INFO]: Found new data pack file/1.19.4, loading it automatically
-[17:07:18] [ServerMain/ERROR]: Registry loading errors:
+[17:50:36] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[17:50:36] [ServerMain/INFO]: Found new data pack file/1.19.4, loading it automatically
+[17:50:37] [ServerMain/ERROR]: Registry loading errors:
 > Errors in registry minecraft:root:
 >> Errors in element minecraft:worldgen/biome:
 java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/biome]: [minecraft:cherry_grove]
@@ -18,7 +18,7 @@ java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraf
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54)
 	at java.base/java.lang.Thread.run(Thread.java:1474)
 
-[17:07:18] [ServerMain/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
+[17:50:37] [ServerMain/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
 java.util.concurrent.ExecutionException: java.lang.IllegalStateException: Failed to load registries due to above errors
 	at java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345) ~[?:?]
 	at java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440) ~[?:?]

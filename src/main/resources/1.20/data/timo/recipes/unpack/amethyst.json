@@ -1,10 +1,12 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:amethyst_block"
+    {
+      "item": "minecraft:amethyst_block"
+    }
   ],
   "result": {
-    "id": "minecraft:amethyst_shard",
+    "item": "minecraft:amethyst_shard",
     "count": 4
   }
 }

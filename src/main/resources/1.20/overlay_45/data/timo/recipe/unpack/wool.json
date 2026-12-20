@@ -1,7 +1,9 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "#minecraft:wool"
+    {
+      "tag": "minecraft:wool"
+    }
   ],
   "result": {
     "id": "minecraft:string",

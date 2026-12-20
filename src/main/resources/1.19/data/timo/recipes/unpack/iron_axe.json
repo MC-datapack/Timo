@@ -2,12 +2,16 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     [
-      "minecraft:iron_pickaxe",
-      "minecraft:iron_axe"
+      {
+        "item": "minecraft:iron_pickaxe"
+      },
+      {
+        "item": "minecraft:iron_axe"
+      }
     ]
   ],
   "result": {
-    "id": "minecraft:iron_ingot",
+    "item": "minecraft:iron_ingot",
     "count": 3
   }
 }

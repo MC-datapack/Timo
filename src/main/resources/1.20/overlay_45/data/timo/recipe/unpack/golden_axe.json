@@ -2,8 +2,12 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     [
-      "minecraft:golden_pickaxe",
-      "minecraft:golden_axe"
+      {
+        "item": "minecraft:golden_pickaxe"
+      },
+      {
+        "item": "minecraft:golden_axe"
+      }
     ]
   ],
   "result": {

@@ -1,9 +1,11 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:pink_concrete_powder"
+    {
+      "item": "minecraft:pink_concrete_powder"
+    }
   ],
   "result": {
-    "id": "minecraft:pink_concrete"
+    "item": "minecraft:pink_concrete"
   }
 }

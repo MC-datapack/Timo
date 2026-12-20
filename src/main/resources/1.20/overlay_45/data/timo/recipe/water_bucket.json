@@ -1,8 +1,12 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:ice",
-    "minecraft:bucket"
+    {
+      "item": "minecraft:ice"
+    },
+    {
+      "item": "minecraft:bucket"
+    }
   ],
   "result": {
     "id": "minecraft:water_bucket"

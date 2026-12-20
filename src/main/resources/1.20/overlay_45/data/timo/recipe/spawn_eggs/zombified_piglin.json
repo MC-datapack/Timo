@@ -2,8 +2,12 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     [
-      "minecraft:piglin_spawn_egg",
-      "minecraft:piglin_brute_spawn_egg"
+      {
+        "item": "minecraft:piglin_spawn_egg"
+      },
+      {
+        "item": "minecraft:piglin_brute_spawn_egg"
+      }
     ]
   ],
   "result": {

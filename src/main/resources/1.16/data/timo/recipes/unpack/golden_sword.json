@@ -2,12 +2,16 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     [
-      "minecraft:golden_sword",
-      "minecraft:golden_hoe"
+      {
+        "item": "minecraft:golden_sword"
+      },
+      {
+        "item": "minecraft:golden_hoe"
+      }
     ]
   ],
   "result": {
-    "id": "minecraft:gold_ingot",
+    "item": "minecraft:gold_ingot",
     "count": 2
   }
 }

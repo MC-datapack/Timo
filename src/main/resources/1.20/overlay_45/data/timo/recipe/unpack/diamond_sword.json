@@ -2,8 +2,12 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     [
-      "minecraft:diamond_sword",
-      "minecraft:diamond_hoe"
+      {
+        "item": "minecraft:diamond_sword"
+      },
+      {
+        "item": "minecraft:diamond_hoe"
+      }
     ]
   ],
   "result": {

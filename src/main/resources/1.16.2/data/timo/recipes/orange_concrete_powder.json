@@ -1,9 +1,11 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:orange_concrete_powder"
+    {
+      "item": "minecraft:orange_concrete_powder"
+    }
   ],
   "result": {
-    "id": "minecraft:orange_concrete"
+    "item": "minecraft:orange_concrete"
   }
 }

@@ -1,7 +1,9 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:golden_leggings"
+    {
+      "item": "minecraft:golden_leggings"
+    }
   ],
   "result": {
     "id": "minecraft:gold_ingot",

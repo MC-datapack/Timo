@@ -2,12 +2,16 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     [
-      "minecraft:golden_pickaxe",
-      "minecraft:golden_axe"
+      {
+        "item": "minecraft:golden_pickaxe"
+      },
+      {
+        "item": "minecraft:golden_axe"
+      }
     ]
   ],
   "result": {
-    "id": "minecraft:gold_ingot",
+    "item": "minecraft:gold_ingot",
     "count": 3
   }
 }

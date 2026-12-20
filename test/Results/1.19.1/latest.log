@@ -1,7 +1,7 @@
-[17:06:26] [ServerMain/INFO]: Building unoptimized datafixer
-[17:06:27] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[17:06:27] [ServerMain/INFO]: Found new data pack file/1.19, loading it automatically
-[17:06:28] [ServerMain/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
+[17:49:45] [ServerMain/INFO]: Building unoptimized datafixer
+[17:49:46] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[17:49:46] [ServerMain/INFO]: Found new data pack file/1.19, loading it automatically
+[17:49:47] [ServerMain/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
 java.util.concurrent.ExecutionException: com.google.gson.JsonParseException: Error loading registry data: No key name in MapLike[{"fallback":"minecraft:empty","elements":[{"weight":1,"element":{"element_type":"minecraft:single_pool_element","projection":"rigid","location":"patrick:village_ship","processors":"minecraft:empty"}}]}]
 	at java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345) ~[?:?]
 	at java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440) ~[?:?]

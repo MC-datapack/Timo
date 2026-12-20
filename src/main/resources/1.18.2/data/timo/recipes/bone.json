@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:bone_meal",
-    "minecraft:bone_meal",
-    "minecraft:bone_meal"
+    {
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
   ],
   "result": {
-    "id": "minecraft:bone"
+    "item": "minecraft:bone"
   }
 }

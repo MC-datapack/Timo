@@ -1,7 +1,9 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:diamond_boots"
+    {
+      "item": "minecraft:diamond_boots"
+    }
   ],
   "result": {
     "id": "minecraft:diamond",

@@ -1,7 +1,9 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:iron_horse_armor"
+    {
+      "item": "minecraft:iron_horse_armor"
+    }
   ],
   "result": {
     "id": "minecraft:iron_ingot",

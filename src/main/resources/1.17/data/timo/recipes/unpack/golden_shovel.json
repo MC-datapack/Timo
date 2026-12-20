@@ -1,9 +1,11 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:golden_shovel"
+    {
+      "item": "minecraft:golden_shovel"
+    }
   ],
   "result": {
-    "id": "minecraft:gold_ingot"
+    "item": "minecraft:gold_ingot"
   }
 }

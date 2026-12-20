@@ -2,8 +2,12 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     [
-      "minecraft:iron_pickaxe",
-      "minecraft:iron_axe"
+      {
+        "item": "minecraft:iron_pickaxe"
+      },
+      {
+        "item": "minecraft:iron_axe"
+      }
     ]
   ],
   "result": {

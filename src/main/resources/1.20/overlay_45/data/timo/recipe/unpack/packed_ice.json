@@ -1,7 +1,9 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:packed_ice"
+    {
+      "item": "minecraft:packed_ice"
+    }
   ],
   "result": {
     "id": "minecraft:ice",

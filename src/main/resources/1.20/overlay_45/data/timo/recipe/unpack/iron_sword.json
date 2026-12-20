@@ -2,8 +2,12 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     [
-      "minecraft:iron_sword",
-      "minecraft:iron_hoe"
+      {
+        "item": "minecraft:iron_sword"
+      },
+      {
+        "item": "minecraft:iron_hoe"
+      }
     ]
   ],
   "result": {

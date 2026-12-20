@@ -1,7 +1,9 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:amethyst_block"
+    {
+      "item": "minecraft:amethyst_block"
+    }
   ],
   "result": {
     "id": "minecraft:amethyst_shard",

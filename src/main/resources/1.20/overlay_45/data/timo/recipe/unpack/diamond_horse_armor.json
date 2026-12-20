@@ -1,7 +1,9 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:diamond_horse_armor"
+    {
+      "item": "minecraft:diamond_horse_armor"
+    }
   ],
   "result": {
     "id": "minecraft:diamond",

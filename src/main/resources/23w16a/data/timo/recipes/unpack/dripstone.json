@@ -1,10 +1,12 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:dripstone_block"
+    {
+      "item": "minecraft:dripstone_block"
+    }
   ],
   "result": {
-    "id": "minecraft:pointed_dripstone",
+    "item": "minecraft:pointed_dripstone",
     "count": 4
   }
 }

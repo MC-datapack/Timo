@@ -1,10 +1,12 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:leather_helmet"
+    {
+      "item": "minecraft:leather_helmet"
+    }
   ],
   "result": {
-    "id": "minecraft:leather",
+    "item": "minecraft:leather",
     "count": 5
   }
 }

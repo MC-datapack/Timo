@@ -1,10 +1,12 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:golden_horse_armor"
+    {
+      "item": "minecraft:golden_horse_armor"
+    }
   ],
   "result": {
-    "id": "minecraft:gold_ingot",
+    "item": "minecraft:gold_ingot",
     "count": 6
   }
 }

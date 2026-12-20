@@ -6,7 +6,7 @@ import java.util.Objects;
 public interface OverlayAccess {
     void registerOverlay(Overlay version);
     default void registerOverlay(int dataPackVersion) {
-        registerOverlay(new DataPackVersionOverlay(dataPackVersion));
+        registerOverlay(Overlay.byIndex(dataPackVersion));
     }
 
     Overlay minVersion();
@@ -27,6 +27,8 @@ public interface OverlayAccess {
         }
 
         static Overlay byIndex(int index) {
+            if (index >= 15)
+                return new DataPackVersionOverlay(index);
             return switch (index) {
                 case 14 -> new MinecraftVersionOverlay("23w16a");
                 case 13 -> new MinecraftVersionOverlay("23w12a");
@@ -41,12 +43,17 @@ public interface OverlayAccess {
                 case 4 -> new MinecraftVersionOverlay("1.15");
                 case 3 -> new MinecraftVersionOverlay("1.14");
                 case 2 -> new MinecraftVersionOverlay("1.13");
-                default -> new DataPackVersionOverlay(index);
+                default -> throw new IllegalArgumentException();
             };
         }
     }
 
     record DataPackVersionOverlay(int version) implements Overlay {
+        public DataPackVersionOverlay {
+            if (version < 15)
+                throw new IllegalArgumentException();
+        }
+
         @Override
         public String getPrefix(String namespace) {
             return (version == 15 ? "1.20/data/" : "1.20/overlay_" + version + "/data/") + namespace + "/";
@@ -72,7 +79,6 @@ public interface OverlayAccess {
         @Override
         public int getDataPackVersion() {
             return switch (minecraftVersion) {
-                case "1.20" -> 15;
                 case "23w16a" -> 14;
                 case "23w12a" -> 13;
                 case "1.19.4" -> 12;
@@ -91,7 +97,6 @@ public interface OverlayAccess {
         @Override
         public int index() {
             return switch (minecraftVersion) {
-                case "1.20" -> 15;
                 case "23w16a" -> 14;
                 case "23w12a" -> 13;
                 case "1.19.4" -> 12;

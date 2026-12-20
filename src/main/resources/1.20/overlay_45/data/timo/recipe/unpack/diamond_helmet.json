@@ -1,7 +1,9 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:diamond_helmet"
+    {
+      "item": "minecraft:diamond_helmet"
+    }
   ],
   "result": {
     "id": "minecraft:diamond",

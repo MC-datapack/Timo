@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:shulker_shell",
-    "minecraft:shulker_shell",
-    "minecraft:chest"
+    {
+      "item": "minecraft:shulker_shell"
+    },
+    {
+      "item": "minecraft:shulker_shell"
+    },
+    {
+      "item": "minecraft:chest"
+    }
   ],
   "result": {
-    "id": "minecraft:shulker_box"
+    "item": "minecraft:shulker_box"
   }
 }

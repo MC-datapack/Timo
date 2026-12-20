@@ -2,15 +2,29 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     [
-      "minecraft:coal",
-      "minecraft:charcoal"
+      {
+        "item": "minecraft:coal"
+      },
+      {
+        "item": "minecraft:charcoal"
+      }
     ],
     [
-      "minecraft:cobblestone",
-      "minecraft:cobbled_deepslate",
-      "minecraft:basalt",
-      "minecraft:netherrack",
-      "minecraft:tuff"
+      {
+        "item": "minecraft:cobblestone"
+      },
+      {
+        "item": "minecraft:cobbled_deepslate"
+      },
+      {
+        "item": "minecraft:basalt"
+      },
+      {
+        "item": "minecraft:netherrack"
+      },
+      {
+        "item": "minecraft:tuff"
+      }
     ]
   ],
   "result": {

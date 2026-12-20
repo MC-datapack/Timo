@@ -81,7 +81,7 @@ public class TagGenerator extends Generator.TypedGenerator {
 
     public enum TagType {
         BANNER_PATTERN(_ -> "banner_pattern", 10),
-        BLOCK(v -> v < 43 ? "blocks" : "block", 1, 43),
+        BLOCK(v -> v < 43 ? "blocks" : "block", 2, 43),
         BLOCK_SOUND_SET(_ -> "block_sound_set", 123),
         DAMAGE_TYPE(_ -> "damage_type", 12),
         DIALOG(_ -> "dialog", 77),
@@ -91,7 +91,7 @@ public class TagGenerator extends Generator.TypedGenerator {
         FUNCTION(v -> v < 45 ? "functions" : "function", 2, 45),
         GAME_EVENT(v -> v < 43 ? "game_events" : "game_event", 7, 43),
         INSTRUMENT(_ -> "instrument", 10),
-        ITEM(v -> v < 43 ? "items" : "item", 1, 43),
+        ITEM(v -> v < 43 ? "items" : "item", 2, 43),
         PAINTING_VARIANT(_ -> "painting_variant", 10),
         POINT_OF_INTEREST_TYPE(_ -> "point_of_interes_type", 10),
         POTION(_ -> "potion", 8),
