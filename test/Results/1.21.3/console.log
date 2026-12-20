@@ -1,0 +1,103 @@
+Unpacking 1.21.3/server-1.21.3.jar (versions:1.21.3) to versions\1.21.3\server-1.21.3.jar
+Unpacking com/fasterxml/jackson/core/jackson-annotations/2.13.4/jackson-annotations-2.13.4.jar (libraries:com.fasterxml.jackson.core:jackson-annotations:2.13.4) to libraries\com\fasterxml\jackson\core\jackson-annotations\2.13.4\jackson-annotations-2.13.4.jar
+Unpacking com/fasterxml/jackson/core/jackson-core/2.13.4/jackson-core-2.13.4.jar (libraries:com.fasterxml.jackson.core:jackson-core:2.13.4) to libraries\com\fasterxml\jackson\core\jackson-core\2.13.4\jackson-core-2.13.4.jar
+Unpacking com/fasterxml/jackson/core/jackson-databind/2.13.4.2/jackson-databind-2.13.4.2.jar (libraries:com.fasterxml.jackson.core:jackson-databind:2.13.4.2) to libraries\com\fasterxml\jackson\core\jackson-databind\2.13.4.2\jackson-databind-2.13.4.2.jar
+Unpacking com/github/oshi/oshi-core/6.4.10/oshi-core-6.4.10.jar (libraries:com.github.oshi:oshi-core:6.4.10) to libraries\com\github\oshi\oshi-core\6.4.10\oshi-core-6.4.10.jar
+Unpacking com/github/stephenc/jcip/jcip-annotations/1.0-1/jcip-annotations-1.0-1.jar (libraries:com.github.stephenc.jcip:jcip-annotations:1.0-1) to libraries\com\github\stephenc\jcip\jcip-annotations\1.0-1\jcip-annotations-1.0-1.jar
+Unpacking com/google/code/gson/gson/2.10.1/gson-2.10.1.jar (libraries:com.google.code.gson:gson:2.10.1) to libraries\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar
+Unpacking com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar (libraries:com.google.guava:failureaccess:1.0.1) to libraries\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar
+Unpacking com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (libraries:com.google.guava:guava:32.1.2-jre) to libraries\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar
+Unpacking com/microsoft/azure/msal4j/1.15.0/msal4j-1.15.0.jar (libraries:com.microsoft.azure:msal4j:1.15.0) to libraries\com\microsoft\azure\msal4j\1.15.0\msal4j-1.15.0.jar
+Unpacking com/mojang/authlib/6.0.55/authlib-6.0.55.jar (libraries:com.mojang:authlib:6.0.55) to libraries\com\mojang\authlib\6.0.55\authlib-6.0.55.jar
+Unpacking com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar (libraries:com.mojang:brigadier:1.3.10) to libraries\com\mojang\brigadier\1.3.10\brigadier-1.3.10.jar
+Unpacking com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar (libraries:com.mojang:datafixerupper:8.0.16) to libraries\com\mojang\datafixerupper\8.0.16\datafixerupper-8.0.16.jar
+Unpacking com/mojang/jtracy/1.0.29/jtracy-1.0.29.jar (libraries:com.mojang:jtracy:1.0.29) to libraries\com\mojang\jtracy\1.0.29\jtracy-1.0.29.jar
+Unpacking com/mojang/logging/1.4.9/logging-1.4.9.jar (libraries:com.mojang:logging:1.4.9) to libraries\com\mojang\logging\1.4.9\logging-1.4.9.jar
+Unpacking com/nimbusds/content-type/2.3/content-type-2.3.jar (libraries:com.nimbusds:content-type:2.3) to libraries\com\nimbusds\content-type\2.3\content-type-2.3.jar
+Unpacking com/nimbusds/lang-tag/1.7/lang-tag-1.7.jar (libraries:com.nimbusds:lang-tag:1.7) to libraries\com\nimbusds\lang-tag\1.7\lang-tag-1.7.jar
+Unpacking com/nimbusds/nimbus-jose-jwt/9.37.3/nimbus-jose-jwt-9.37.3.jar (libraries:com.nimbusds:nimbus-jose-jwt:9.37.3) to libraries\com\nimbusds\nimbus-jose-jwt\9.37.3\nimbus-jose-jwt-9.37.3.jar
+Unpacking com/nimbusds/oauth2-oidc-sdk/11.9.1/oauth2-oidc-sdk-11.9.1.jar (libraries:com.nimbusds:oauth2-oidc-sdk:11.9.1) to libraries\com\nimbusds\oauth2-oidc-sdk\11.9.1\oauth2-oidc-sdk-11.9.1.jar
+Unpacking commons-io/commons-io/2.15.1/commons-io-2.15.1.jar (libraries:commons-io:commons-io:2.15.1) to libraries\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar
+Unpacking io/netty/netty-buffer/4.1.97.Final/netty-buffer-4.1.97.Final.jar (libraries:io.netty:netty-buffer:4.1.97.Final) to libraries\io\netty\netty-buffer\4.1.97.Final\netty-buffer-4.1.97.Final.jar
+Unpacking io/netty/netty-codec/4.1.97.Final/netty-codec-4.1.97.Final.jar (libraries:io.netty:netty-codec:4.1.97.Final) to libraries\io\netty\netty-codec\4.1.97.Final\netty-codec-4.1.97.Final.jar
+Unpacking io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.jar (libraries:io.netty:netty-common:4.1.97.Final) to libraries\io\netty\netty-common\4.1.97.Final\netty-common-4.1.97.Final.jar
+Unpacking io/netty/netty-handler/4.1.97.Final/netty-handler-4.1.97.Final.jar (libraries:io.netty:netty-handler:4.1.97.Final) to libraries\io\netty\netty-handler\4.1.97.Final\netty-handler-4.1.97.Final.jar
+Unpacking io/netty/netty-resolver/4.1.97.Final/netty-resolver-4.1.97.Final.jar (libraries:io.netty:netty-resolver:4.1.97.Final) to libraries\io\netty\netty-resolver\4.1.97.Final\netty-resolver-4.1.97.Final.jar
+Unpacking io/netty/netty-transport/4.1.97.Final/netty-transport-4.1.97.Final.jar (libraries:io.netty:netty-transport:4.1.97.Final) to libraries\io\netty\netty-transport\4.1.97.Final\netty-transport-4.1.97.Final.jar
+Unpacking io/netty/netty-transport-classes-epoll/4.1.97.Final/netty-transport-classes-epoll-4.1.97.Final.jar (libraries:io.netty:netty-transport-classes-epoll:4.1.97.Final) to libraries\io\netty\netty-transport-classes-epoll\4.1.97.Final\netty-transport-classes-epoll-4.1.97.Final.jar
+Unpacking io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar (libraries:io.netty:netty-transport-native-epoll:4.1.97.Final:linux-x86_64) to libraries\io\netty\netty-transport-native-epoll\4.1.97.Final\netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar
+Unpacking io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar (libraries:io.netty:netty-transport-native-epoll:4.1.97.Final:linux-aarch_64) to libraries\io\netty\netty-transport-native-epoll\4.1.97.Final\netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar
+Unpacking io/netty/netty-transport-native-unix-common/4.1.97.Final/netty-transport-native-unix-common-4.1.97.Final.jar (libraries:io.netty:netty-transport-native-unix-common:4.1.97.Final) to libraries\io\netty\netty-transport-native-unix-common\4.1.97.Final\netty-transport-native-unix-common-4.1.97.Final.jar
+Unpacking it/unimi/dsi/fastutil/8.5.12/fastutil-8.5.12.jar (libraries:it.unimi.dsi:fastutil:8.5.12) to libraries\it\unimi\dsi\fastutil\8.5.12\fastutil-8.5.12.jar
+Unpacking net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar (libraries:net.java.dev.jna:jna:5.14.0) to libraries\net\java\dev\jna\jna\5.14.0\jna-5.14.0.jar
+Unpacking net/java/dev/jna/jna-platform/5.14.0/jna-platform-5.14.0.jar (libraries:net.java.dev.jna:jna-platform:5.14.0) to libraries\net\java\dev\jna\jna-platform\5.14.0\jna-platform-5.14.0.jar
+Unpacking net/minidev/accessors-smart/2.5.0/accessors-smart-2.5.0.jar (libraries:net.minidev:accessors-smart:2.5.0) to libraries\net\minidev\accessors-smart\2.5.0\accessors-smart-2.5.0.jar
+Unpacking net/minidev/json-smart/2.5.0/json-smart-2.5.0.jar (libraries:net.minidev:json-smart:2.5.0) to libraries\net\minidev\json-smart\2.5.0\json-smart-2.5.0.jar
+Unpacking net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar (libraries:net.sf.jopt-simple:jopt-simple:5.0.4) to libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar
+Unpacking org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar (libraries:org.apache.commons:commons-lang3:3.14.0) to libraries\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar
+Unpacking org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar (libraries:org.apache.logging.log4j:log4j-api:2.22.1) to libraries\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar
+Unpacking org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar (libraries:org.apache.logging.log4j:log4j-core:2.22.1) to libraries\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar
+Unpacking org/apache/logging/log4j/log4j-slf4j2-impl/2.22.1/log4j-slf4j2-impl-2.22.1.jar (libraries:org.apache.logging.log4j:log4j-slf4j2-impl:2.22.1) to libraries\org\apache\logging\log4j\log4j-slf4j2-impl\2.22.1\log4j-slf4j2-impl-2.22.1.jar
+Unpacking org/joml/joml/1.10.5/joml-1.10.5.jar (libraries:org.joml:joml:1.10.5) to libraries\org\joml\joml\1.10.5\joml-1.10.5.jar
+Unpacking org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar (libraries:org.lz4:lz4-java:1.8.0) to libraries\org\lz4\lz4-java\1.8.0\lz4-java-1.8.0.jar
+Unpacking org/ow2/asm/asm/9.3/asm-9.3.jar (libraries:org.ow2.asm:asm:9.3) to libraries\org\ow2\asm\asm\9.3\asm-9.3.jar
+Unpacking org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar (libraries:org.slf4j:slf4j-api:2.0.9) to libraries\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar
+Starting net.minecraft.server.Main
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.sun.jna.Native in an unnamed module (file:/M:/Datapacks/Timo-dev/test/_temp/1.21.3/libraries/net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/M:/Datapacks/Timo-dev/test/_temp/1.21.3/libraries/org/joml/joml/1.10.5/joml-1.10.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[17:12:04] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[17:12:04] [ServerMain/INFO]: Found new data pack file/1.20, loading it automatically
+[17:12:06] [ServerMain/ERROR]: Registry loading errors:
+> Errors in registry minecraft:root:
+>> Errors in element minecraft:worldgen/biome:
+java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/biome]: [minecraft:pale_garden]
+	at jy.n(SourceFile:306)
+	at alu.b(SourceFile:190)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at alu.a(SourceFile:187)
+	at alu.a(SourceFile:166)
+	at amx.a(SourceFile:41)
+	at net.minecraft.server.Main.a(SourceFile:184)
+	at ae.a(SourceFile:1073)
+	at ae.c(SourceFile:1067)
+	at net.minecraft.server.Main.main(SourceFile:182)
+	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[17:12:06] [ServerMain/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
+java.util.concurrent.ExecutionException: z: Registry Loading
+	at java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2094) ~[?:?]
+	at net.minecraft.server.Main.main(SourceFile:229) [server-1.21.3.jar:?]
+	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
+Caused by: z: Registry Loading
+	at alu.c(SourceFile:269) ~[server-1.21.3.jar:?]
+	at alu.a(SourceFile:234) ~[server-1.21.3.jar:?]
+	at alu.a(SourceFile:201) ~[server-1.21.3.jar:?]
+	at alu.a(SourceFile:166) ~[server-1.21.3.jar:?]
+	at amx.a(SourceFile:41) ~[server-1.21.3.jar:?]
+	at net.minecraft.server.Main.a(SourceFile:184) ~[server-1.21.3.jar:?]
+	at ae.a(SourceFile:1073) ~[server-1.21.3.jar:?]
+	at ae.c(SourceFile:1067) ~[server-1.21.3.jar:?]
+	at net.minecraft.server.Main.main(SourceFile:182) ~[server-1.21.3.jar:?]
+	... 2 more
+Caused by: java.lang.IllegalStateException: Failed to load registries due to errors
+	at alu.c(SourceFile:253) ~[server-1.21.3.jar:?]
+	at alu.a(SourceFile:234) ~[server-1.21.3.jar:?]
+	at alu.a(SourceFile:201) ~[server-1.21.3.jar:?]
+	at alu.a(SourceFile:166) ~[server-1.21.3.jar:?]
+	at amx.a(SourceFile:41) ~[server-1.21.3.jar:?]
+	at net.minecraft.server.Main.a(SourceFile:184) ~[server-1.21.3.jar:?]
+	at ae.a(SourceFile:1073) ~[server-1.21.3.jar:?]
+	at ae.c(SourceFile:1067) ~[server-1.21.3.jar:?]
+	at net.minecraft.server.Main.main(SourceFile:182) ~[server-1.21.3.jar:?]
+	... 2 more

@@ -57,7 +57,8 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         for (Pool pool : this.pools)
             pools.add(pool.getJson(this, version));
         object.add("pools", pools);
-        object.addProperty("random_sequence", "%s:%s".formatted(namespace, fileName));
+        if (version.index() > 14)
+            object.addProperty("random_sequence", "%s:%s".formatted(namespace, fileName));
         return object;
     }
 

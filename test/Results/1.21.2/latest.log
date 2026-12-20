@@ -1,0 +1,49 @@
+[17:11:47] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[17:11:47] [ServerMain/INFO]: Found new data pack file/1.20, loading it automatically
+[17:11:48] [ServerMain/ERROR]: Registry loading errors:
+> Errors in registry minecraft:root:
+>> Errors in element minecraft:worldgen/biome:
+java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/biome]: [minecraft:pale_garden]
+	at jy.n(SourceFile:306)
+	at alu.b(SourceFile:190)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at alu.a(SourceFile:187)
+	at alu.a(SourceFile:166)
+	at amx.a(SourceFile:41)
+	at net.minecraft.server.Main.a(SourceFile:184)
+	at ae.a(SourceFile:1073)
+	at ae.c(SourceFile:1067)
+	at net.minecraft.server.Main.main(SourceFile:182)
+	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[17:11:48] [ServerMain/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
+java.util.concurrent.ExecutionException: z: Registry Loading
+	at java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2094) ~[?:?]
+	at net.minecraft.server.Main.main(SourceFile:229) [server-1.21.2.jar:?]
+	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
+Caused by: z: Registry Loading
+	at alu.c(SourceFile:269) ~[server-1.21.2.jar:?]
+	at alu.a(SourceFile:234) ~[server-1.21.2.jar:?]
+	at alu.a(SourceFile:201) ~[server-1.21.2.jar:?]
+	at alu.a(SourceFile:166) ~[server-1.21.2.jar:?]
+	at amx.a(SourceFile:41) ~[server-1.21.2.jar:?]
+	at net.minecraft.server.Main.a(SourceFile:184) ~[server-1.21.2.jar:?]
+	at ae.a(SourceFile:1073) ~[server-1.21.2.jar:?]
+	at ae.c(SourceFile:1067) ~[server-1.21.2.jar:?]
+	at net.minecraft.server.Main.main(SourceFile:182) ~[server-1.21.2.jar:?]
+	... 2 more
+Caused by: java.lang.IllegalStateException: Failed to load registries due to errors
+	at alu.c(SourceFile:253) ~[server-1.21.2.jar:?]
+	at alu.a(SourceFile:234) ~[server-1.21.2.jar:?]
+	at alu.a(SourceFile:201) ~[server-1.21.2.jar:?]
+	at alu.a(SourceFile:166) ~[server-1.21.2.jar:?]
+	at amx.a(SourceFile:41) ~[server-1.21.2.jar:?]
+	at net.minecraft.server.Main.a(SourceFile:184) ~[server-1.21.2.jar:?]
+	at ae.a(SourceFile:1073) ~[server-1.21.2.jar:?]
+	at ae.c(SourceFile:1067) ~[server-1.21.2.jar:?]
+	at net.minecraft.server.Main.main(SourceFile:182) ~[server-1.21.2.jar:?]
+	... 2 more

@@ -1,0 +1,62 @@
+Unpacking 1.19.2/server-1.19.2.jar (versions:1.19.2) to versions\1.19.2\server-1.19.2.jar
+Unpacking com/github/oshi/oshi-core/5.8.5/oshi-core-5.8.5.jar (libraries:com.github.oshi:oshi-core:5.8.5) to libraries\com\github\oshi\oshi-core\5.8.5\oshi-core-5.8.5.jar
+Unpacking com/google/code/gson/gson/2.8.9/gson-2.8.9.jar (libraries:com.google.code.gson:gson:2.8.9) to libraries\com\google\code\gson\gson\2.8.9\gson-2.8.9.jar
+Unpacking com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar (libraries:com.google.guava:failureaccess:1.0.1) to libraries\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar
+Unpacking com/google/guava/guava/31.0.1-jre/guava-31.0.1-jre.jar (libraries:com.google.guava:guava:31.0.1-jre) to libraries\com\google\guava\guava\31.0.1-jre\guava-31.0.1-jre.jar
+Unpacking com/mojang/authlib/3.11.49/authlib-3.11.49.jar (libraries:com.mojang:authlib:3.11.49) to libraries\com\mojang\authlib\3.11.49\authlib-3.11.49.jar
+Unpacking com/mojang/brigadier/1.0.18/brigadier-1.0.18.jar (libraries:com.mojang:brigadier:1.0.18) to libraries\com\mojang\brigadier\1.0.18\brigadier-1.0.18.jar
+Unpacking com/mojang/datafixerupper/5.0.28/datafixerupper-5.0.28.jar (libraries:com.mojang:datafixerupper:5.0.28) to libraries\com\mojang\datafixerupper\5.0.28\datafixerupper-5.0.28.jar
+Unpacking com/mojang/javabridge/1.2.24/javabridge-1.2.24.jar (libraries:com.mojang:javabridge:1.2.24) to libraries\com\mojang\javabridge\1.2.24\javabridge-1.2.24.jar
+Unpacking com/mojang/logging/1.0.0/logging-1.0.0.jar (libraries:com.mojang:logging:1.0.0) to libraries\com\mojang\logging\1.0.0\logging-1.0.0.jar
+Unpacking commons-io/commons-io/2.11.0/commons-io-2.11.0.jar (libraries:commons-io:commons-io:2.11.0) to libraries\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar
+Unpacking io/netty/netty-buffer/4.1.77.Final/netty-buffer-4.1.77.Final.jar (libraries:io.netty:netty-buffer:4.1.77.Final) to libraries\io\netty\netty-buffer\4.1.77.Final\netty-buffer-4.1.77.Final.jar
+Unpacking io/netty/netty-codec/4.1.77.Final/netty-codec-4.1.77.Final.jar (libraries:io.netty:netty-codec:4.1.77.Final) to libraries\io\netty\netty-codec\4.1.77.Final\netty-codec-4.1.77.Final.jar
+Unpacking io/netty/netty-common/4.1.77.Final/netty-common-4.1.77.Final.jar (libraries:io.netty:netty-common:4.1.77.Final) to libraries\io\netty\netty-common\4.1.77.Final\netty-common-4.1.77.Final.jar
+Unpacking io/netty/netty-handler/4.1.77.Final/netty-handler-4.1.77.Final.jar (libraries:io.netty:netty-handler:4.1.77.Final) to libraries\io\netty\netty-handler\4.1.77.Final\netty-handler-4.1.77.Final.jar
+Unpacking io/netty/netty-resolver/4.1.77.Final/netty-resolver-4.1.77.Final.jar (libraries:io.netty:netty-resolver:4.1.77.Final) to libraries\io\netty\netty-resolver\4.1.77.Final\netty-resolver-4.1.77.Final.jar
+Unpacking io/netty/netty-transport/4.1.77.Final/netty-transport-4.1.77.Final.jar (libraries:io.netty:netty-transport:4.1.77.Final) to libraries\io\netty\netty-transport\4.1.77.Final\netty-transport-4.1.77.Final.jar
+Unpacking io/netty/netty-transport-classes-epoll/4.1.77.Final/netty-transport-classes-epoll-4.1.77.Final.jar (libraries:io.netty:netty-transport-classes-epoll:4.1.77.Final) to libraries\io\netty\netty-transport-classes-epoll\4.1.77.Final\netty-transport-classes-epoll-4.1.77.Final.jar
+Unpacking io/netty/netty-transport-native-epoll/4.1.77.Final/netty-transport-native-epoll-4.1.77.Final-linux-x86_64.jar (libraries:io.netty:netty-transport-native-epoll:4.1.77.Final:linux-x86_64) to libraries\io\netty\netty-transport-native-epoll\4.1.77.Final\netty-transport-native-epoll-4.1.77.Final-linux-x86_64.jar
+Unpacking io/netty/netty-transport-native-epoll/4.1.77.Final/netty-transport-native-epoll-4.1.77.Final-linux-aarch_64.jar (libraries:io.netty:netty-transport-native-epoll:4.1.77.Final:linux-aarch_64) to libraries\io\netty\netty-transport-native-epoll\4.1.77.Final\netty-transport-native-epoll-4.1.77.Final-linux-aarch_64.jar
+Unpacking io/netty/netty-transport-native-unix-common/4.1.77.Final/netty-transport-native-unix-common-4.1.77.Final.jar (libraries:io.netty:netty-transport-native-unix-common:4.1.77.Final) to libraries\io\netty\netty-transport-native-unix-common\4.1.77.Final\netty-transport-native-unix-common-4.1.77.Final.jar
+Unpacking it/unimi/dsi/fastutil/8.5.6/fastutil-8.5.6.jar (libraries:it.unimi.dsi:fastutil:8.5.6) to libraries\it\unimi\dsi\fastutil\8.5.6\fastutil-8.5.6.jar
+Unpacking net/java/dev/jna/jna/5.10.0/jna-5.10.0.jar (libraries:net.java.dev.jna:jna:5.10.0) to libraries\net\java\dev\jna\jna\5.10.0\jna-5.10.0.jar
+Unpacking net/java/dev/jna/jna-platform/5.10.0/jna-platform-5.10.0.jar (libraries:net.java.dev.jna:jna-platform:5.10.0) to libraries\net\java\dev\jna\jna-platform\5.10.0\jna-platform-5.10.0.jar
+Unpacking net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar (libraries:net.sf.jopt-simple:jopt-simple:5.0.4) to libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar
+Unpacking org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar (libraries:org.apache.commons:commons-lang3:3.12.0) to libraries\org\apache\commons\commons-lang3\3.12.0\commons-lang3-3.12.0.jar
+Unpacking org/apache/logging/log4j/log4j-api/2.17.0/log4j-api-2.17.0.jar (libraries:org.apache.logging.log4j:log4j-api:2.17.0) to libraries\org\apache\logging\log4j\log4j-api\2.17.0\log4j-api-2.17.0.jar
+Unpacking org/apache/logging/log4j/log4j-core/2.17.0/log4j-core-2.17.0.jar (libraries:org.apache.logging.log4j:log4j-core:2.17.0) to libraries\org\apache\logging\log4j\log4j-core\2.17.0\log4j-core-2.17.0.jar
+Unpacking org/apache/logging/log4j/log4j-slf4j18-impl/2.17.0/log4j-slf4j18-impl-2.17.0.jar (libraries:org.apache.logging.log4j:log4j-slf4j18-impl:2.17.0) to libraries\org\apache\logging\log4j\log4j-slf4j18-impl\2.17.0\log4j-slf4j18-impl-2.17.0.jar
+Unpacking org/slf4j/slf4j-api/1.8.0-beta4/slf4j-api-1.8.0-beta4.jar (libraries:org.slf4j:slf4j-api:1.8.0-beta4) to libraries\org\slf4j\slf4j-api\1.8.0-beta4\slf4j-api-1.8.0-beta4.jar
+Starting net.minecraft.server.Main
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.sun.jna.Native in an unnamed module (file:/M:/Datapacks/Timo-dev/test/_temp/1.19.2/libraries/net/java/dev/jna/jna/5.10.0/jna-5.10.0.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+[17:06:37] [ServerMain/INFO]: Building unoptimized datafixer
+[17:06:38] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[17:06:38] [ServerMain/INFO]: Found new data pack file/1.19, loading it automatically
+[17:06:39] [ServerMain/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
+java.util.concurrent.ExecutionException: com.google.gson.JsonParseException: Error loading registry data: No key name in MapLike[{"fallback":"minecraft:empty","elements":[{"weight":1,"element":{"element_type":"minecraft:single_pool_element","projection":"rigid","location":"patrick:village_ship","processors":"minecraft:empty"}}]}]
+	at java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345) ~[?:?]
+	at java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440) ~[?:?]
+	at java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2094) ~[?:?]
+	at net.minecraft.server.Main.main(SourceFile:194) [server-1.19.2.jar:?]
+	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
+	at java.lang.Thread.run(Thread.java:1474) [?:?]
+Caused by: com.google.gson.JsonParseException: Error loading registry data: No key name in MapLike[{"fallback":"minecraft:empty","elements":[{"weight":1,"element":{"element_type":"minecraft:single_pool_element","projection":"rigid","location":"patrick:village_ship","processors":"minecraft:empty"}}]}]
+	at hn.a(SourceFile:298) ~[server-1.19.2.jar:?]
+	at java.util.Optional.ifPresent(Optional.java:178) ~[?:?]
+	at hn.a(SourceFile:298) ~[server-1.19.2.jar:?]
+	at hn.a(SourceFile:292) ~[server-1.19.2.jar:?]
+	at aay.a(SourceFile:32) ~[server-1.19.2.jar:?]
+	at aay.a(SourceFile:25) ~[server-1.19.2.jar:?]
+	at net.minecraft.server.Main.a(SourceFile:162) ~[server-1.19.2.jar:?]
+	at abt.a(SourceFile:24) ~[server-1.19.2.jar:?]
+	at abu.a(SourceFile:18) ~[server-1.19.2.jar:?]
+	at net.minecraft.server.Main.a(SourceFile:158) ~[server-1.19.2.jar:?]
+	at ad.a(SourceFile:952) ~[server-1.19.2.jar:?]
+	at ad.b(SourceFile:946) ~[server-1.19.2.jar:?]
+	at net.minecraft.server.Main.main(SourceFile:156) ~[server-1.19.2.jar:?]
+	... 2 more

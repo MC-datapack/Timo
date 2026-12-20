@@ -1,0 +1,22 @@
+[16:59:58] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[16:59:58] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[16:59:58] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[16:59:58] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[16:59:58] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[16:59:58] [main/INFO]: Loaded 0 recipes
+[16:59:58] [main/INFO]: Loaded 0 advancements
+[16:59:58] [Server thread/INFO]: Starting minecraft server version 1.13
+[16:59:58] [Server thread/INFO]: Loading properties
+[16:59:58] [Server thread/INFO]: Default game type: SURVIVAL
+[16:59:58] [Server thread/INFO]: Generating keypair
+[16:59:58] [Server thread/INFO]: Starting Minecraft server on *:25575
+[16:59:58] [Server thread/INFO]: Using default channel type
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by io.netty.util.internal.PlatformDependent0$3 (file:/M:/Datapacks/Timo-dev/test/_temp/1.13/server.jar)
+WARNING: Please consider reporting this to the maintainers of class io.netty.util.internal.PlatformDependent0$3
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[16:59:59] [Server thread/WARN]: **** FAILED TO BIND TO PORT!
+[16:59:59] [Server thread/WARN]: The exception was: java.net.BindException: Address already in use: bind
+[16:59:59] [Server thread/WARN]: Perhaps a server is already running on that port?
+[16:59:59] [Server thread/INFO]: Stopping server
+[16:59:59] [Server Shutdown Thread/INFO]: Stopping server
