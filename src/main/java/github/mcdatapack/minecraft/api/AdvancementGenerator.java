@@ -221,8 +221,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         }
     }
 
-    public record AllayDropItemOnBlock(Optional<LocationPredicate> location,
-                                       EntityCondition... player) implements Criterion {
+    public record AllayDropItemOnBlock(Optional<LocationPredicate> location, EntityCondition... player) implements Criterion {
         @Override
         public void registerOverlayVersions(OverlayAccess generator) {
             Criterion.super.registerOverlayVersions(generator);
@@ -249,11 +248,12 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 10)
+                throw new IllegalArgumentException("Avoided vibrations requires 1.19");
         }
     }
 
-    public record BeeNestDestroyed(Optional<NumberProvider<Integer>> numBeesInside, Optional<ItemPredicate> item,
-                                   EntityCondition... player) implements Criterion {
+    public record BeeNestDestroyed(Optional<NumberProvider<Integer>> numBeesInside, Optional<ItemPredicate> item, EntityCondition... player) implements Criterion {
         @Override
         public void registerOverlayVersions(OverlayAccess generator) {
             Criterion.super.registerOverlayVersions(generator);
@@ -267,6 +267,8 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 4)
+                throw new IllegalArgumentException("Bee nest destroyed requires 1.15");
             if (numBeesInside.isPresent())
                 conditions.add("num_bees_inside", numBeesInside.get().getJson(generator, version, false));
             if (item.isPresent())
@@ -490,8 +492,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         }
     }
 
-    public record EntityHurtPlayer(Optional<DamagePredicate> damage,
-                                   EntityCondition... player) implements Criterion {
+    public record EntityHurtPlayer(Optional<DamagePredicate> damage, EntityCondition... player) implements Criterion {
         @Override
         public void registerOverlayVersions(OverlayAccess generator) {
             Criterion.super.registerOverlayVersions(generator);
@@ -533,8 +534,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         }
     }
 
-    public record FallFromHeight(Optional<LocationPredicate> startPosition, Optional<DistancePredicate> distance,
-                                 EntityCondition... player) implements Criterion {
+    public record FallFromHeight(Optional<LocationPredicate> startPosition, Optional<DistancePredicate> distance, EntityCondition... player) implements Criterion {
         @Override
         public void registerOverlayVersions(OverlayAccess generator) {
             Criterion.super.registerOverlayVersions(generator);
@@ -548,6 +548,8 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 8)
+                throw new IllegalArgumentException("Fall from height requires 1.18");
             if (startPosition.isPresent())
                 conditions.add("start_position", startPosition.get().getJson(generator, version));
             if (distance.isPresent())
@@ -701,8 +703,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         }
     }
 
-    public record ItemUsedOnBlock(Optional<LocationPredicate> location,
-                                  EntityCondition... player) implements Criterion {
+    public record ItemUsedOnBlock(Optional<LocationPredicate> location, EntityCondition... player) implements Criterion {
         @Override
         public void registerOverlayVersions(OverlayAccess generator) {
             Criterion.super.registerOverlayVersions(generator);
@@ -716,6 +717,8 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 5)
+                throw new IllegalArgumentException("Item used on block requires 1.15");
             if (location.isPresent())
                 conditions.add("location", location.get().getJson(generator, version));
         }
@@ -878,13 +881,14 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 5)
+                throw new IllegalArgumentException("Player generates container loot requires 1.15");
             if (lootTable.isPresent())
                 conditions.addProperty(version.getDataPackVersion() < 111 ? "loot_table" : "loot_tables", generator.identifier(lootTable.get(), version));
         }
     }
 
-    public record PlayerHurtEntity(Optional<EntityCondition> entity, Optional<DamagePredicate> damage,
-                                   EntityCondition... player) implements Criterion {
+    public record PlayerHurtEntity(Optional<EntityCondition> entity, Optional<DamagePredicate> damage, EntityCondition... player) implements Criterion {
         @Override
         public void registerOverlayVersions(OverlayAccess generator) {
             Criterion.super.registerOverlayVersions(generator);
@@ -899,6 +903,8 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 12)
+                throw new IllegalArgumentException("Player hurt entity requires 1.19.4");
             if (entity.isPresent())
                 conditions.add("entity", entity.get().getJsonOuter(generator, version));
             if (damage.isPresent())
@@ -921,6 +927,8 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 12)
+                throw new IllegalArgumentException("Player interacted with entity requires 1.19.4");
             if (item.isPresent())
                 conditions.add("item", item.get().getJson(generator, version));
             if (entity.isPresent())
@@ -1000,6 +1008,8 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 8)
+                throw new IllegalArgumentException("Ride entity in lava requires 1.18");
             if (startPosition.isPresent())
                 conditions.add("start_position", startPosition.get().getJson(generator, version));
             if (distance.isPresent())
@@ -1045,6 +1055,8 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 4)
+                throw new IllegalArgumentException("Slide down block requires 1.15");
             if (block.isPresent())
                 conditions.addProperty(version.getDataPackVersion() < 111 ? "block" : "blocks", generator.identifier(block.get(), version));
         }
@@ -1114,8 +1126,8 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
             if (signalStrength.isPresent())
-                conditions.add("signal_strength", signalStrength.get().getJson(generator, version, false));
-            if (projectile.isPresent())
+                conditions.add(version.index() < 5 ? "signalStrength" : "signal_strength", signalStrength.get().getJson(generator, version, false));
+            if (projectile.isPresent() && version.index() > 5)
                 conditions.add("projectile", projectile.get().getJsonOuter(generator, version));
         }
     }
@@ -1135,6 +1147,8 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 5)
+                throw new IllegalArgumentException("Thrown item picked up by entity requires 1.15");
             if (item.isPresent())
                 conditions.add("item", item.get().getJson(generator, version));
             if (entity.isPresent())

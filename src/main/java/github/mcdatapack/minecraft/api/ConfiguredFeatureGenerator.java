@@ -29,6 +29,8 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
 
     @Override
     protected JsonObject createJson(OverlayAccess.Overlay version) {
+        if (version.getDataPackVersion() < 6)
+            throw new IllegalArgumentException("Configured features require 1.16.2");
         return feature.getJson(this, version);
     }
 
@@ -400,6 +402,8 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
 
             @Override
             public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
+                if (version.getDataPackVersion() < 12)
+                    throw new IllegalArgumentException("Cherry requires 1.19.4");
                 JsonObject object = new JsonObject();
                 object.addProperty("type", generator.identifier("forking_trunk_placer"));
                 addBaseObjectDetails(object);
@@ -594,12 +598,10 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
                 return object;
             }
 
-            public record Uniform(int min, int max) {
-            }
+            public record Uniform(int min, int max) {}
         }
 
-        public record RandomSpreadFoliagePlacer(int radius, int offset, int foliageHeight,
-                                                int leafPlacementAttempts) implements FoliagePlacer {
+        public record RandomSpreadFoliagePlacer(int radius, int offset, int foliageHeight, int leafPlacementAttempts) implements FoliagePlacer {
             @Override
             public void registerRequiredOverlayVersions(OverlayAccess generator) {
             }
@@ -624,6 +626,8 @@ public class ConfiguredFeatureGenerator extends Generator.TypedGenerator {
 
             @Override
             public JsonObject getJson(ConfiguredFeatureGenerator generator, OverlayAccess.Overlay version) {
+                if (version.getDataPackVersion() < 12)
+                    throw new IllegalArgumentException("Cherry requires 1.19.4");
                 JsonObject object = new JsonObject();
                 object.addProperty("type", "cherry_foliage_placer");
                 addBaseObjectDetails(object);

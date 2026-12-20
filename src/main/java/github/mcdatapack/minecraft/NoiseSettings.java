@@ -6,10 +6,12 @@ import github.mcdatapack.minecraft.api.NoiseSettingsGenerator;
 import github.mcdatapack.minecraft.api.OverlayAccess;
 
 import static github.mcdatapack.minecraft.Items.*;
+import static github.mcdatapack.minecraft.Items.DEEPSLATE;
+import static github.mcdatapack.minecraft.Main.*;
 
 public class NoiseSettings {
     public static void generateNoiseSettings(Generator generator) {
-        generator.noiseSettings("timo", "rich", Generator.Range.to(OverlayAccess.Overlay.byIndex(121)))
+        generator.noiseSettings("timo", "rich", new Generator.Range(DIMENSIONS, OverlayAccess.Overlay.byIndex(121)))
                 .seaLevel(-550)
                 .aquifersEnabled()
                 .oreVeinsEnabled()

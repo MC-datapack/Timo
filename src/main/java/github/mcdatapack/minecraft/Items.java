@@ -298,7 +298,7 @@ public interface Items {
     VersionId PIGLIN_BRUTE_SPAWN_EGG = createSpawnEgg(_ -> "PIGLIN_BRUTE");
     VersionId STRIDER_SPAWN_EGG = createSpawnEgg(_ -> "STRIDER");
     VersionId ZOGLIN_SPAWN_EGG = createSpawnEgg(_ -> "ZOGLIN");
-    VersionId ZOMBIFIED_PIGLIN_SPAWN_EGG = createSpawnEgg(_ -> "ZOMBIFIED_PIGLIN");
+    VersionId ZOMBIFIED_PIGLIN_SPAWN_EGG = createSpawnEgg(i -> i < 5 ? "ZOMBIE_PIGMAN" : "ZOMBIFIED_PIGLIN");
     VersionId ENDER_DRAGON_SPAWN_EGG = createSpawnEgg(_ -> "ENDER_DRAGON");
     VersionId ENDERMAN_SPAWN_EGG = createSpawnEgg(_ -> "ENDERMAN");
     VersionId ENDERMITE_SPAWN_EGG = createSpawnEgg(_ -> "ENDERMITE");
@@ -1274,6 +1274,8 @@ public interface Items {
     WeatheringCopperCollection COPPER_CHEST = createSimpleCopper(_ -> "copper_chest");
     WeatheringCopperCollection COPPER_GOLEM_STATUE = createSimpleCopper(_ -> "copper_golem_statue");
     WeatheringCopperCollection LIGHTNING_ROD = createSimpleCopper(_ -> "lightning_rod");
+
+    VersionId CHISELED_SOULSHALE = _ -> "chiseled_soulshale";
 
     VersionId WATER = _ -> "water";
     VersionId LAVA = _ -> "lava";

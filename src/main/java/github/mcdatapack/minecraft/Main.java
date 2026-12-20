@@ -6,9 +6,21 @@ import github.mcdatapack.minecraft.api.*;
 import java.util.*;
 
 public class Main {
+    public static final OverlayAccess.Overlay VILLAGE_AND_PILLAGE = new OverlayAccess.MinecraftVersionOverlay("1.14");
+    public static final OverlayAccess.Overlay BEES = new OverlayAccess.MinecraftVersionOverlay("1.15");
+    public static final OverlayAccess.Overlay NETHER = new OverlayAccess.MinecraftVersionOverlay("1.16");
+    public static final OverlayAccess.Overlay DIMENSIONS = new OverlayAccess.MinecraftVersionOverlay("1.16.2");
+    public static final OverlayAccess.Overlay DEEPSLATE = new OverlayAccess.MinecraftVersionOverlay("1.17");
+    public static final OverlayAccess.Overlay FEATURES = new OverlayAccess.MinecraftVersionOverlay("1.18");
+    public static final OverlayAccess.Overlay STRUCTURE = new OverlayAccess.MinecraftVersionOverlay("1.19");
+    public static final OverlayAccess.Overlay ARMOR_TRIM = new OverlayAccess.MinecraftVersionOverlay("23w03a");
+    public static final OverlayAccess.Overlay CHERRY = new OverlayAccess.MinecraftVersionOverlay("1.19.4");
+    public static final OverlayAccess.Overlay SNIFFER = new OverlayAccess.MinecraftVersionOverlay("23w12a");
+    public static final OverlayAccess.Overlay CAMEL = new OverlayAccess.DataPackVersionOverlay(15);
     public static final OverlayAccess.Overlay BREEZE = new OverlayAccess.DataPackVersionOverlay(24);
     public static final OverlayAccess.Overlay ARMADILLO = new OverlayAccess.DataPackVersionOverlay(27);
     public static final OverlayAccess.Overlay BOGGED = new OverlayAccess.DataPackVersionOverlay(32);
+    public static final OverlayAccess.Overlay WOLF_VARIANTS = new OverlayAccess.DataPackVersionOverlay(34);
     public static final OverlayAccess.Overlay BREEZE_ROD = new OverlayAccess.DataPackVersionOverlay(35);
     public static final OverlayAccess.Overlay PALE_OAK = new OverlayAccess.DataPackVersionOverlay(56);
     public static final OverlayAccess.Overlay PIG_VARIANTS = new OverlayAccess.DataPackVersionOverlay(62);
@@ -22,12 +34,27 @@ public class Main {
     public static final OverlayAccess.Overlay SULFUR = new OverlayAccess.DataPackVersionOverlay(102);
     public static final OverlayAccess.Overlay POPLAR = new OverlayAccess.DataPackVersionOverlay(108);
     public static final OverlayAccess.Overlay FROSTBITE = new OverlayAccess.DataPackVersionOverlay(123);
+    public static final OverlayAccess.Overlay SOULSHALE = new OverlayAccess.DataPackVersionOverlay(126);
 
     public static void main(String[] args) {
-        Generator generator = new Generator(new OverlayAccess.DataPackVersionOverlay(15), new OverlayAccess.DataPackVersionOverlay(125));
+        Generator generator = new Generator(new OverlayAccess.MinecraftVersionOverlay("1.13"), new OverlayAccess.DataPackVersionOverlay(125));
+        generator.registerOverlay(VILLAGE_AND_PILLAGE);
+        generator.registerOverlay(BEES);
+        generator.registerOverlay(NETHER);
+        generator.registerOverlay(DIMENSIONS);
+        generator.registerOverlay(DEEPSLATE);
+        generator.registerOverlay(FEATURES);
+        generator.registerOverlay(new OverlayAccess.MinecraftVersionOverlay("1.18.2"));
+        generator.registerOverlay(STRUCTURE);
+        generator.registerOverlay(ARMOR_TRIM);
+        generator.registerOverlay(CHERRY);
+        generator.registerOverlay(SNIFFER);
+        generator.registerOverlay(new OverlayAccess.MinecraftVersionOverlay("23w16a"));
+        generator.registerOverlay(CAMEL);
         generator.registerOverlay(BREEZE);
         generator.registerOverlay(ARMADILLO);
         generator.registerOverlay(BOGGED);
+        generator.registerOverlay(WOLF_VARIANTS);
         generator.registerOverlay(BREEZE_ROD);
         generator.registerOverlay(new OverlayAccess.DataPackVersionOverlay(46));//enchanted chance number provider changes
         generator.registerOverlay(new OverlayAccess.DataPackVersionOverlay(51));//sheep color handle change
@@ -45,6 +72,7 @@ public class Main {
         generator.registerOverlay(SULFUR);
         generator.registerOverlay(POPLAR);
         generator.registerOverlay(FROSTBITE);
+        generator.registerOverlay(SOULSHALE);
         Recipes.generateRecipes(generator);
         Tags.generateTags(generator);
         DimensionTypes.generateDimensionTypes(generator);

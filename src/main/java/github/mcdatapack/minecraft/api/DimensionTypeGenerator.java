@@ -109,8 +109,50 @@ public class DimensionTypeGenerator extends Generator.TypedGenerator {
 
     @Override
     protected JsonObject createJson(OverlayAccess.Overlay version) {
+        if (version.index() < 5)
+            throw new IllegalArgumentException("Dimension Types require 1.16");
         JsonObject object = new JsonObject();
-        if (version.getDataPackVersion() < 90) {
+        if (version.getDataPackVersion() < 6) {
+            object.addProperty("ultrawarm", ultrawarm);
+            object.addProperty("natural", natural);
+            object.addProperty("piglin_safe", piglinSafe);
+            object.addProperty("respawn_anchor_works", respawnAnkerWorks);
+            object.addProperty("bed_works", bedWorks);
+            object.addProperty("has_raids", hasRaids);
+            object.addProperty("has_skylight", hasSkylight);
+            object.addProperty("has_ceiling", hasCeiling);
+            object.addProperty("ambient_light", ambientLight);
+            object.addProperty("logical_height", logicalHeight);
+            object.addProperty("infiniburn", "#" + identifier(infiniburnTag, version));
+        } else if (version.getDataPackVersion() < 7) {
+            object.addProperty("ultrawarm", ultrawarm);
+            object.addProperty("natural", natural);
+            object.addProperty("piglin_safe", piglinSafe);
+            object.addProperty("respawn_anchor_works", respawnAnkerWorks);
+            object.addProperty("bed_works", bedWorks);
+            object.addProperty("has_raids", hasRaids);
+            object.addProperty("has_skylight", hasSkylight);
+            object.addProperty("has_ceiling", hasCeiling);
+            object.addProperty("coordinate_scale", coordinateScale);
+            object.addProperty("ambient_light", ambientLight);
+            object.addProperty("logical_height", logicalHeight);
+            object.addProperty("infiniburn", "#" + identifier(infiniburnTag, version));
+        } else if (version.getDataPackVersion() < 10) {
+            object.addProperty("ultrawarm", ultrawarm);
+            object.addProperty("natural", natural);
+            object.addProperty("piglin_safe", piglinSafe);
+            object.addProperty("respawn_anchor_works", respawnAnkerWorks);
+            object.addProperty("bed_works", bedWorks);
+            object.addProperty("has_raids", hasRaids);
+            object.addProperty("has_skylight", hasSkylight);
+            object.addProperty("has_ceiling", hasCeiling);
+            object.addProperty("coordinate_scale", coordinateScale);
+            object.addProperty("ambient_light", ambientLight);
+            object.addProperty("logical_height", logicalHeight);
+            object.addProperty("infiniburn", "#" + identifier(infiniburnTag, version));
+            object.addProperty("min_y", minY);
+            object.addProperty("height", height);
+        } else if (version.getDataPackVersion() < 90) {
             object.addProperty("ultrawarm", ultrawarm);
             object.addProperty("natural", natural);
             object.addProperty("piglin_safe", piglinSafe);

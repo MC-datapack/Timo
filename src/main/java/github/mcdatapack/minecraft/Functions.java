@@ -23,7 +23,7 @@ public class Functions {
                         new FunctionGenerator.TellrawCommand.Text()
                                 .text("Timo adds many new recipes, advancements, and structures, and Timo improves many vanilla Loot Tables.")
                 ));
-        generator.function("timo", "dimension_badlands")
+        generator.function("timo", "dimension_badlands", Generator.Range.from(DIMENSIONS))
                 .addCommand(new FunctionGenerator.ExecuteIfPlayerCommand(
                         Pair.of("nbt", "{Dimension:\"timo:single_biome/badlands\"}"),
                         new FunctionGenerator.TagCommand(true, "runner")
@@ -54,7 +54,7 @@ public class Functions {
                         Pair.of("tag", "runner"),
                         new FunctionGenerator.TagCommand(false, "runner")
                 ));
-        generator.function("timo", "dimension_basalt_deltas")
+        generator.function("timo", "dimension_basalt_deltas", Generator.Range.from(DIMENSIONS))
                 .addCommand(new FunctionGenerator.ExecuteIfPlayerCommand(
                         Pair.of("nbt", "{Dimension:\"timo:single_biome/basalt_deltas\"}"),
                         new FunctionGenerator.TagCommand(true, "runner")
@@ -85,7 +85,7 @@ public class Functions {
                         Pair.of("tag", "runner"),
                         new FunctionGenerator.TagCommand(false, "runner")
                 ));
-        generator.function("timo", "dimension_cherry_grove")
+        generator.function("timo", "dimension_cherry_grove", Generator.Range.from(CHERRY))
                 .addCommand(new FunctionGenerator.ExecuteIfPlayerCommand(
                         Pair.of("nbt", "{Dimension:\"timo:single_biome/cherry_grove\"}"),
                         new FunctionGenerator.TagCommand(true, "runner")
@@ -116,7 +116,7 @@ public class Functions {
                         Pair.of("tag", "runner"),
                         new FunctionGenerator.TagCommand(false, "runner")
                 ));
-        generator.function("timo", "dimension_deep_frozen_ocean")
+        generator.function("timo", "dimension_deep_frozen_ocean", Generator.Range.from(DIMENSIONS))
                 .addCommand(new FunctionGenerator.ExecuteIfPlayerCommand(
                         Pair.of("nbt", "{Dimension:\"timo:single_biome/deep_frozen_ocean\"}"),
                         new FunctionGenerator.TagCommand(true, "runner")
@@ -147,7 +147,7 @@ public class Functions {
                         Pair.of("tag", "runner"),
                         new FunctionGenerator.TagCommand(false, "runner")
                 ));
-        generator.function("timo", "dimension_deep_lukewarm_ocean")
+        generator.function("timo", "dimension_deep_lukewarm_ocean", Generator.Range.from(DIMENSIONS))
                 .addCommand(new FunctionGenerator.ExecuteIfPlayerCommand(
                         Pair.of("nbt", "{Dimension:\"timo:single_biome/deep_lukewarm_ocean\"}"),
                         new FunctionGenerator.TagCommand(true, "runner")
@@ -178,7 +178,7 @@ public class Functions {
                         Pair.of("tag", "runner"),
                         new FunctionGenerator.TagCommand(false, "runner")
                 ));
-        generator.function("timo", "dimension_flower_forest")
+        generator.function("timo", "dimension_flower_forest", Generator.Range.from(DIMENSIONS))
                 .addCommand(new FunctionGenerator.ExecuteIfPlayerCommand(
                         Pair.of("nbt", "{Dimension:\"timo:single_biome/flower_forest\"}"),
                         new FunctionGenerator.TagCommand(true, "runner")
@@ -209,7 +209,7 @@ public class Functions {
                         Pair.of("tag", "runner"),
                         new FunctionGenerator.TagCommand(false, "runner")
                 ));
-        generator.function("timo", "dimension_mushroom_fields")
+        generator.function("timo", "dimension_mushroom_fields", Generator.Range.from(DIMENSIONS))
                 .addCommand(new FunctionGenerator.ExecuteIfPlayerCommand(
                         Pair.of("nbt", "{Dimension:\"timo:single_biome/mushroom_fields\"}"),
                         new FunctionGenerator.TagCommand(true, "runner")
@@ -240,7 +240,7 @@ public class Functions {
                         Pair.of("tag", "runner"),
                         new FunctionGenerator.TagCommand(false, "runner")
                 ));
-        generator.function("timo", "dimension_rich")
+        generator.function("timo", "dimension_rich", Generator.Range.from(DIMENSIONS))
                 .addCommand(new FunctionGenerator.ExecuteIfPlayerCommand(
                         Pair.of("nbt", "{Dimension:\"timo:rich\"}"),
                         new FunctionGenerator.TagCommand(true, "runner")
@@ -271,7 +271,7 @@ public class Functions {
                         Pair.of("tag", "runner"),
                         new FunctionGenerator.TagCommand(false, "runner")
                 ));
-        generator.function("timo", "dimension_soul_sand_valley")
+        generator.function("timo", "dimension_soul_sand_valley", Generator.Range.from(DIMENSIONS))
                 .addCommand(new FunctionGenerator.ExecuteIfPlayerCommand(
                         Pair.of("nbt", "{Dimension:\"timo:single_biome/soul_sand_valley\"}"),
                         new FunctionGenerator.TagCommand(true, "runner")
@@ -302,7 +302,7 @@ public class Functions {
                         Pair.of("tag", "runner"),
                         new FunctionGenerator.TagCommand(false, "runner")
                 ));
-        generator.function("timo", "dimension_swamp")
+        generator.function("timo", "dimension_swamp", Generator.Range.from(DIMENSIONS))
                 .addCommand(new FunctionGenerator.ExecuteIfPlayerCommand(
                         Pair.of("nbt", "{Dimension:\"timo:single_biome/swamp\"}"),
                         new FunctionGenerator.TagCommand(true, "runner")
@@ -333,7 +333,7 @@ public class Functions {
                         Pair.of("tag", "runner"),
                         new FunctionGenerator.TagCommand(false, "runner")
                 ));
-        generator.function("timo", "dimension_warm_ocean")
+        generator.function("timo", "dimension_warm_ocean", Generator.Range.from(DIMENSIONS))
                 .addCommand(new FunctionGenerator.ExecuteIfPlayerCommand(
                         Pair.of("nbt", "{Dimension:\"timo:single_biome/warm_ocean\"}"),
                         new FunctionGenerator.TagCommand(true, "runner")
@@ -371,7 +371,30 @@ public class Functions {
                         new FunctionGenerator.TellrawCommand.Text()
                                 .text("For completing Illegal Master you obtained 2 Bedrock.")
                 ));
-        generator.function("timo", "advancement_rewards/inf20100227-1433")
+        generator.function("timo", "advancement_rewards/inf20100227-1433", Generator.Range.to(NETHER.sub(1)))
+                .addCommand(new FunctionGenerator.AdvancementGrantCommand(_ -> "patrick:overpowered"))
+                .addCommand(new FunctionGenerator.GiveCommand(DIAMOND_BLOCK, 64))
+                .addCommand(new FunctionGenerator.TellrawCommand(
+                        "@p",
+                        new FunctionGenerator.TellrawCommand.Text()
+                                .color("dark_purple")
+                                .text("For completing INF 20100227-1433 you obtained 64 Diamond Blocks,")
+                ))
+                .addCommand(new FunctionGenerator.GiveCommand(ENCHANTED_GOLDEN_APPLE, 12))
+                .addCommand(new FunctionGenerator.TellrawCommand(
+                        "@p",
+                        new FunctionGenerator.TellrawCommand.Text()
+                                .color("dark_purple")
+                                .text("12 Enchanted Golden Apples and")
+                ))
+                .addCommand(new FunctionGenerator.ExperienceAddCommand(1000))
+                .addCommand(new FunctionGenerator.TellrawCommand(
+                        "@p",
+                        new FunctionGenerator.TellrawCommand.Text()
+                                .color("dark_purple")
+                                .text("1000 Levels.")
+                ));
+        generator.function("timo", "advancement_rewards/inf20100227-1433", Generator.Range.from(NETHER))
                 .addCommand(new FunctionGenerator.AdvancementGrantCommand(_ -> "patrick:overpowered"))
                 .addCommand(new FunctionGenerator.GiveCommand(DIAMOND_BLOCK, 64))
                 .addCommand(new FunctionGenerator.TellrawCommand(
@@ -431,7 +454,14 @@ public class Functions {
                                 .color("dark_purple")
                                 .text("100 Levels.")
                 ));
-        generator.function("timo", "advancement_rewards/legacy_master")
+        generator.function("timo", "advancement_rewards/legacy_master", Generator.Range.to(NETHER.sub(1)))
+                .addCommand(new FunctionGenerator.GiveCommand(DIAMOND_BLOCK, 128))
+                .addCommand(new FunctionGenerator.TellrawCommand(
+                        "@p",
+                        new FunctionGenerator.TellrawCommand.Text()
+                                .text("For completing Legacy Master you obtained 128 Diamond Blocks")
+                ));
+        generator.function("timo", "advancement_rewards/legacy_master", Generator.Range.from(NETHER))
                 .addCommand(new FunctionGenerator.GiveCommand(DIAMOND_BLOCK, 64))
                 .addCommand(new FunctionGenerator.TellrawCommand(
                         "@p",
@@ -444,7 +474,14 @@ public class Functions {
                         new FunctionGenerator.TellrawCommand.Text()
                                 .text("16 Netherite Blocks.")
                 ));
-        generator.function("timo", "advancement_rewards/loot_master")
+        generator.function("timo", "advancement_rewards/loot_master", Generator.Range.to(STRUCTURE.sub(1)))
+                .addCommand(new FunctionGenerator.GiveCommand(DIAMOND_BLOCK, 32))
+                .addCommand(new FunctionGenerator.TellrawCommand(
+                        "@p",
+                        new FunctionGenerator.TellrawCommand.Text()
+                                .text("For completing Loot Master you obtained 32 Diamond Blocks")
+                ));
+        generator.function("timo", "advancement_rewards/loot_master", Generator.Range.from(STRUCTURE))
                 .addCommand(new FunctionGenerator.LootGiveCommand(_ -> "patrick:chests/redstone_chamber_secret"))
                 .addCommand(new FunctionGenerator.TellrawCommand(
                         "@p",

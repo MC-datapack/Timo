@@ -29,7 +29,7 @@ public class FunctionGenerator extends Generator.TypedGenerator {
 
     @Override
     protected File getFile(OverlayAccess.Overlay version) {
-        File dict = new File(generator.resourceDict(), version.getPrefix() + namespace + "/" + getTypeInfix(version));
+        File dict = new File(generator.resourceDict(), version.getPrefix(namespace) + getTypeInfix(version));
         return new File(dict, fileName + ".mcfunction");
     }
 

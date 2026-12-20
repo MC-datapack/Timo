@@ -2,9 +2,11 @@ package github.mcdatapack.minecraft;
 
 import github.mcdatapack.minecraft.api.Generator;
 
+import static github.mcdatapack.minecraft.Main.*;
+
 public class DimensionTypes {
     public static void generateDimensionTypes(Generator generator) {
-        generator.dimensionType("timo", "rich")
+        generator.dimensionType("timo", "rich", Generator.Range.from(DIMENSIONS))
                 .piglinSafe()
                 .respawnAnchers()
                 .ceiling()

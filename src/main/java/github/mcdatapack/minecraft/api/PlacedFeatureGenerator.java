@@ -39,6 +39,8 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
 
     @Override
     protected JsonObject createJson(OverlayAccess.Overlay version) {
+        if (version.getDataPackVersion() < 8)
+            throw new IllegalArgumentException("Placed features require 1.18");
         JsonObject object = new JsonObject();
         object.addProperty("feature", identifier(configuredFeature, version));
         JsonArray placement = new JsonArray();
@@ -174,10 +176,8 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         }
     }
 
-    public record RandomOffsetPlacementModifier(Trapezoid xzSpread,
-                                                Trapezoid ySpread) implements PlacementModifier {
-        public record Trapezoid(int min, int max, int plateau) {
-        }
+    public record RandomOffsetPlacementModifier(Trapezoid xzSpread, Trapezoid ySpread) implements PlacementModifier {
+        public record Trapezoid(int min, int max, int plateau) {}
 
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {

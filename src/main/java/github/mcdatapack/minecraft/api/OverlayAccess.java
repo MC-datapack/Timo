@@ -1,6 +1,7 @@
 package github.mcdatapack.minecraft.api;
 
 import java.io.File;
+import java.util.Objects;
 
 public interface OverlayAccess {
     void registerOverlay(Overlay version);
@@ -13,7 +14,7 @@ public interface OverlayAccess {
     File resourceDict();
 
     interface Overlay {
-        String getPrefix();
+        String getPrefix(String namespace);
         int getDataPackVersion();
         int index();
 
@@ -47,8 +48,8 @@ public interface OverlayAccess {
 
     record DataPackVersionOverlay(int version) implements Overlay {
         @Override
-        public String getPrefix() {
-            return version == 15 ? "1.20/data/" : "1.20/overlay_" + version + "/data/";
+        public String getPrefix(String namespace) {
+            return (version == 15 ? "1.20/data/" : "1.20/overlay_" + version + "/data/") + namespace + "/";
         }
 
         @Override
@@ -64,13 +65,14 @@ public interface OverlayAccess {
 
     record MinecraftVersionOverlay(String minecraftVersion) implements Overlay {
         @Override
-        public String getPrefix() {
-            return minecraftVersion + "/data/";
+        public String getPrefix(String namespace) {
+            return minecraftVersion + "/data/" + namespace + "/";
         }
 
         @Override
         public int getDataPackVersion() {
             return switch (minecraftVersion) {
+                case "1.20" -> 15;
                 case "23w16a" -> 14;
                 case "23w12a" -> 13;
                 case "1.19.4" -> 12;
@@ -89,6 +91,7 @@ public interface OverlayAccess {
         @Override
         public int index() {
             return switch (minecraftVersion) {
+                case "1.20" -> 15;
                 case "23w16a" -> 14;
                 case "23w12a" -> 13;
                 case "1.19.4" -> 12;

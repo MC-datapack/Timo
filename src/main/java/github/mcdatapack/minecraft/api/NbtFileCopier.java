@@ -26,12 +26,12 @@ public class NbtFileCopier {
     }
 
     protected File getFile(Generator.Overlay overlay) {
-        File dict = new File(generator.resourceDict(), overlay.getPrefix() + "data/" + namespace + "/" + getTypeInfix(overlay));
+        File dict = new File(generator.resourceDict(), overlay.getPrefix(namespace) + getTypeInfix(overlay));
         return new File(dict, fileName + ".nbt");
     }
 
     protected void copy(Generator.Overlay overlay) {
-        if (overlay.getDataPackVersion() != 15 && overlay.getDataPackVersion() < 45)
+        if (overlay.getDataPackVersion() > 15 && overlay.getDataPackVersion() < 45)
             return;
         File original = new File(nbtFile);
         File file = getFile(overlay);

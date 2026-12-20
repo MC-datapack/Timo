@@ -460,6 +460,8 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
 
         @Override
         protected JsonObject createJson(OverlayAccess.Overlay version) {
+            if (version.index() < 3)
+                throw new IllegalArgumentException("Stonecutting requires 1.14");
             super.createJson(version);
             JsonObject recipe = new JsonObject();
             if (version.getDataPackVersion() <= 33) {
@@ -709,6 +711,13 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
         protected String getId() {
             return "blasting";
         }
+
+        @Override
+        protected JsonObject createJson(OverlayAccess.Overlay version) {
+            if (version.index() < 3)
+                throw new IllegalArgumentException("Blasting recipes require 1.14");
+            return super.createJson(version);
+        }
     }
 
     public static class Smoking extends AbstractFurnace<Smoking> {
@@ -721,6 +730,13 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
         protected String getId() {
             return "smoking";
         }
+
+        @Override
+        protected JsonObject createJson(OverlayAccess.Overlay version) {
+            if (version.index() < 3)
+                throw new IllegalArgumentException("Smoking recipes require 1.14");
+            return super.createJson(version);
+        }
     }
 
     public static class CampfireCooking extends AbstractFurnace<CampfireCooking> {
@@ -732,6 +748,13 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
         @Override
         protected String getId() {
             return "campfire_cooking";
+        }
+
+        @Override
+        protected JsonObject createJson(OverlayAccess.Overlay version) {
+            if (version.index() < 3)
+                throw new IllegalArgumentException("Campfire recipes require 1.14");
+            return super.createJson(version);
         }
     }
 
@@ -861,7 +884,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
             return (T) this;
         }
 
-        protected abstract String getId();
+        protected abstract String getId(OverlayAccess.Overlay overlay);
 
         protected abstract boolean hasResult();
 
@@ -870,7 +893,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
             super.createJson(version);
             JsonObject recipe = new JsonObject();
             if (version.getDataPackVersion() <= 33) {
-                recipe.addProperty("type", identifier(getId()));
+                recipe.addProperty("type", identifier(getId(version)));
                 JsonElement base = null;
                 switch (this.base.first()) {
                     case ITEM -> {
@@ -937,7 +960,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                     recipe.add("result", result);
                 }
             } else if (version.getDataPackVersion() <= 48) {
-                recipe.addProperty("type", identifier(getId()));
+                recipe.addProperty("type", identifier(getId(version)));
                 JsonElement base = null;
                 switch (this.base.first()) {
                     case ITEM -> {
@@ -1004,7 +1027,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                     recipe.add("result", result);
                 }
             } {
-                recipe.addProperty("type", identifier(getId()));
+                recipe.addProperty("type", identifier(getId(version)));
                 JsonElement base = null;
                 switch (this.base.first()) {
                     case ITEM ->
@@ -1063,8 +1086,8 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
         }
 
         @Override
-        protected String getId() {
-            return "smithing_transform";
+        protected String getId(OverlayAccess.Overlay overlay) {
+            return overlay.getDataPackVersion() < 12 ? "smithing" : "smithing_transform";
         }
 
         @Override
@@ -1079,8 +1102,8 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
         }
 
         @Override
-        protected String getId() {
-            return "smithing_trim";
+        protected String getId(OverlayAccess.Overlay overlay) {
+            return overlay.getDataPackVersion() < 12 ? "smithing" : "smithing_trim";
         }
 
         @Override

@@ -6,7 +6,6 @@ import github.mcdatapack.minecraft.Items;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.function.IntFunction;
 
 public class TagGenerator extends Generator.TypedGenerator {
     private final TagType type;
@@ -19,7 +18,7 @@ public class TagGenerator extends Generator.TypedGenerator {
     protected TagGenerator(TagType type, OverlayAccess generator, String fileName, String namespace) {
         super(generator, fileName, namespace);
         this.type = type;
-        if (type.minVersion > generator.minVersion().getDataPackVersion())
+        if (type.minVersion > generator.minVersion().index())
             generator.registerOverlay(type.minVersion);
         if (type.changesWithVersion != -1)
             generator.registerOverlay(type.changesWithVersion);
@@ -87,9 +86,9 @@ public class TagGenerator extends Generator.TypedGenerator {
         DAMAGE_TYPE(_ -> "damage_type", 12),
         DIALOG(_ -> "dialog", 77),
         ENCHANTMENT(_ -> "enchantment", 39),
-        ENTITY_TYPE(v -> v < 43 ? "entity_types" : "entity_type", 4, 43),
-        FLUID(v -> v < 43 ? "fluids" : "fluid", 1, 43),
-        FUNCTION(v -> v < 45 ? "functions" : "function", 4, 45),
+        ENTITY_TYPE(v -> v < 43 ? "entity_types" : "entity_type", 3, 43),
+        FLUID(v -> v < 43 ? "fluids" : "fluid", 2, 43),
+        FUNCTION(v -> v < 45 ? "functions" : "function", 2, 45),
         GAME_EVENT(v -> v < 43 ? "game_events" : "game_event", 7, 43),
         INSTRUMENT(_ -> "instrument", 10),
         ITEM(v -> v < 43 ? "items" : "item", 1, 43),

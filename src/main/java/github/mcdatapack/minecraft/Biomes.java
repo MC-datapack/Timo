@@ -6,9 +6,12 @@ import github.mcdatapack.minecraft.api.Generator;
 
 import java.util.OptionalInt;
 
+import static github.mcdatapack.minecraft.Main.CHERRY;
+import static github.mcdatapack.minecraft.Main.DIMENSIONS;
+
 public class Biomes {
     public static void generateBiomes(Generator generator) {
-        generator.biome("timo", "rich")
+        generator.biome("timo", "rich", Generator.Range.from(DIMENSIONS))
                 .temperature(.8)
                 .downfall(.4)
                 .hasPrecipitation(false)
@@ -62,7 +65,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:pitcher_plant_patch")
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:torchflower_patch")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
-        generator.biome("timo", "acacia_forest")
+        generator.biome("timo", "acacia_forest", Generator.Range.from(DIMENSIONS))
                 .temperature(1.2)
                 .downfall(.4)
                 .hasPrecipitation(false)
@@ -117,7 +120,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:torchflower_patch")
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/acacia")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
-        generator.biome("timo", "birch_forest")
+        generator.biome("timo", "birch_forest", Generator.Range.from(DIMENSIONS))
                 .temperature(.8)
                 .downfall(.4)
                 .hasPrecipitation(false)
@@ -172,7 +175,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:torchflower_patch")
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/birch")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
-        generator.biome("timo", "cherry_forest")
+        generator.biome("timo", "cherry_forest", Generator.Range.from(CHERRY))
                 .temperature(.8)
                 .downfall(.4)
                 .hasPrecipitation(false)
@@ -227,7 +230,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:torchflower_patch")
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/cherry")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
-        generator.biome("timo", "oak_forest")
+        generator.biome("timo", "oak_forest", Generator.Range.from(DIMENSIONS))
                 .temperature(.8)
                 .downfall(.4)
                 .hasPrecipitation(false)
@@ -284,7 +287,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/fancy_oak")
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/dark_oak")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
-        generator.biome("timo", "spruce_forest")
+        generator.biome("timo", "spruce_forest", Generator.Range.from(DIMENSIONS))
                 .temperature(.5)
                 .downfall(.4)
                 .hasPrecipitation(false)

@@ -19,7 +19,11 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         generator.registerOverlay(45);
     }
 
-    public LootTableGenerator copyFrom(Items.VersionId fromDict) {
+    public void copyFrom(Items.VersionId fromDict) {
+        this.fromDict = Optional.of(fromDict);
+    }
+
+    public LootTableGenerator copyFromOrElse(Items.VersionId fromDict) {
         this.fromDict = Optional.of(fromDict);
         return this;
     }
@@ -45,9 +49,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         if (fromDict.isPresent()) {
             try {
                 return JsonParser.parseReader(new FileReader(fromDict.get().id(version) + ".json")).getAsJsonObject();
-            } catch (FileNotFoundException e) {
-                throw new RuntimeException(e);
-            }
+            } catch (FileNotFoundException _) {}
         }
         JsonObject object = new JsonObject();
         object.addProperty("type", identifier(type.getName()));
@@ -866,8 +868,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         }
     }
 
-    public record SetLootTable(Items.VersionId type, Items.VersionId lootTable,
-                               LootCondition... condition) implements LootFunction {
+    public record SetLootTable(Items.VersionId type, Items.VersionId lootTable, LootCondition... condition) implements LootFunction {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
@@ -888,6 +889,8 @@ public class LootTableGenerator extends Generator.TypedGenerator {
 
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
+            if (version.index() < 3)
+                throw new IllegalArgumentException("Player head lore requires 1.14");
             JsonObject object = new JsonObject();
             object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_lore"));
             object.addProperty("entity", Entity.KILLER_PLAYER.getVersionId(generator.type).id(version));

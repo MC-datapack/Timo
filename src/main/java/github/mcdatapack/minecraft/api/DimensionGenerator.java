@@ -29,6 +29,8 @@ public class DimensionGenerator extends Generator.TypedGenerator {
 
     @Override
     protected JsonObject createJson(OverlayAccess.Overlay version) {
+        if (version.getDataPackVersion() < 6)
+            throw new IllegalArgumentException("Dimension requires 1.16.2");
         JsonObject object = new JsonObject();
         object.addProperty("type", identifier(dimensionType, version));
         object.add("generator", generator.getJson(this, version));

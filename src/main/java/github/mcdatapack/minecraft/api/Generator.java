@@ -358,7 +358,7 @@ public class Generator implements OverlayAccess {
             }
 
             for (NbtFileCopier copier : nbtFileCopiers) {
-                if (overlay.getDataPackVersion() == 15 || overlay.getDataPackVersion() == 45)
+                if ((overlay.getDataPackVersion() >= 10 && overlay.getDataPackVersion() <= 15) || overlay.getDataPackVersion() == 45)
                     copier.copy(overlay);
             }
         }
@@ -397,7 +397,7 @@ public class Generator implements OverlayAccess {
             write(mcmeta, gson.toJson(meta));
         }
 
-        for (MinecraftVersionOverlay overlay : overlayVersions.stream().filter(overlay -> overlay.index() < 15)
+        for (MinecraftVersionOverlay overlay : overlayVersions.stream().filter(overlay -> overlay instanceof MinecraftVersionOverlay)
                 .map(overlay -> (MinecraftVersionOverlay) overlay)
                 .toList()) {
             File mcmeta = new File(resourceDict, overlay.minecraftVersion() + "/pack.mcmeta");
@@ -460,7 +460,7 @@ public class Generator implements OverlayAccess {
         }
 
         protected File getFile(Overlay overlay) {
-            File dict = new File(generator.resourceDict(), overlay.getPrefix() + getTypeInfix(overlay));
+            File dict = new File(generator.resourceDict(), overlay.getPrefix(namespace) + getTypeInfix(overlay));
             return new File(dict, fileName + ".json");
         }
 
@@ -480,10 +480,10 @@ public class Generator implements OverlayAccess {
         }
 
         protected final String identifier(Items.VersionId id, Overlay version) {
-            if (id.id(version.getDataPackVersion()).contains(":"))
-                return id.id(version.getDataPackVersion());
+            if (id.id(version.index()).contains(":"))
+                return id.id(version.index());
             else
-                return "minecraft:" + id.id(version.getDataPackVersion());
+                return "minecraft:" + id.id(version.index());
         }
     }
 }

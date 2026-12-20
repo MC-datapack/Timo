@@ -5,9 +5,11 @@ import github.mcdatapack.minecraft.api.Generator;
 import github.mcdatapack.minecraft.api.Heightmap;
 import github.mcdatapack.minecraft.api.JigsawStructureGenerator;
 
+import static github.mcdatapack.minecraft.Main.*;
+
 public class Structures {
     public static void generateStructures(Generator generator) {
-        generator.jigsawStructure("patrick", "airplane")
+        generator.jigsawStructure("patrick", "airplane", Generator.Range.from(STRUCTURE))
                 .generatesIn(_ -> "#minecraft:end")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.NONE)
@@ -18,7 +20,7 @@ public class Structures {
                         new JigsawStructureGenerator.AbsoluteHeight(200)
                 ))
                 .maxDistanceFromCenter(116);
-        generator.jigsawStructure("patrick", "pillage_ship")
+        generator.jigsawStructure("patrick", "pillage_ship", Generator.Range.from(STRUCTURE))
                 .generatesIn(_ -> "#minecraft:ocean")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.NONE)
@@ -28,7 +30,7 @@ public class Structures {
                 .maxDistanceFromCenter(48)
                 .useExpansionHack()
                 .projectStartToHeightmap(Heightmap.WORLD_SURFACE);
-        generator.jigsawStructure("patrick", "portal")
+        generator.jigsawStructure("patrick", "portal", Generator.Range.from(STRUCTURE))
                 .generatesIn(_ -> "#minecraft:all_biomes_without_ocean")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
@@ -37,7 +39,7 @@ public class Structures {
                 .startHeight(new JigsawStructureGenerator.AbsoluteHeight(0))
                 .maxDistanceFromCenter(48)
                 .projectStartToHeightmap(Heightmap.WORLD_SURFACE_WG);
-        generator.jigsawStructure("patrick", "redstone_chamber")
+        generator.jigsawStructure("patrick", "redstone_chamber", Generator.Range.from(STRUCTURE))
                 .generatesIn(_ -> "#minecraft:all_biomes")
                 .step(DecorationStep.TOP_LAYER_MODIFICATION)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.NONE)
@@ -48,7 +50,7 @@ public class Structures {
                         new JigsawStructureGenerator.AbsoluteHeight(0)
                 ))
                 .maxDistanceFromCenter(128);
-        generator.jigsawStructure("patrick", "redstone_chamber2")
+        generator.jigsawStructure("patrick", "redstone_chamber2", Generator.Range.from(STRUCTURE))
                 .generatesIn(_ -> "#minecraft:all_biomes")
                 .step(DecorationStep.TOP_LAYER_MODIFICATION)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.NONE)
@@ -59,7 +61,7 @@ public class Structures {
                         new JigsawStructureGenerator.AbsoluteHeight(0)
                 ))
                 .maxDistanceFromCenter(128);
-        generator.jigsawStructure("patrick", "village_cherry")
+        generator.jigsawStructure("patrick", "village_cherry", Generator.Range.from(CHERRY))
                 .generatesIn(_ -> "cherry_grove")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
@@ -68,7 +70,7 @@ public class Structures {
                 .startHeight(new JigsawStructureGenerator.AbsoluteHeight(0))
                 .maxDistanceFromCenter(116)
                 .projectStartToHeightmap(Heightmap.WORLD_SURFACE);
-        generator.jigsawStructure("patrick", "village_ship")
+        generator.jigsawStructure("patrick", "village_ship", Generator.Range.from(STRUCTURE))
                 .generatesIn(_ -> "#minecraft:ocean")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.NONE)
@@ -78,7 +80,7 @@ public class Structures {
                 .maxDistanceFromCenter(48)
                 .useExpansionHack()
                 .projectStartToHeightmap(Heightmap.WORLD_SURFACE);
-        generator.jigsawStructure("patrick", "dungeons/shulker")
+        generator.jigsawStructure("patrick", "dungeons/shulker", Generator.Range.from(STRUCTURE))
                 .generatesIn(_ -> "#minecraft:end")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
@@ -89,7 +91,7 @@ public class Structures {
                         new JigsawStructureGenerator.AbsoluteHeight(64)
                 ))
                 .maxDistanceFromCenter(116);
-        generator.jigsawStructure("patrick", "dungeons/wither_skeleton")
+        generator.jigsawStructure("patrick", "dungeons/wither_skeleton", Generator.Range.from(STRUCTURE))
                 .generatesIn(_ -> "#minecraft:nether")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.ENCAPSULATE)

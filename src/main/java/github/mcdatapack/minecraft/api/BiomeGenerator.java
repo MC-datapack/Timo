@@ -62,8 +62,116 @@ public class BiomeGenerator extends Generator.TypedGenerator {
 
     @Override
     protected JsonObject createJson(OverlayAccess.Overlay version) {
+        if (version.getDataPackVersion() < 6)
+            throw new IllegalArgumentException("Biomes require 1.16.2");
         JsonObject object = new JsonObject();
-        if (version.getDataPackVersion() < 49) {
+        if (version.getDataPackVersion() < 11) {
+            object.addProperty("temperature", temperature);
+            object.addProperty("downfall", downfall);
+            object.addProperty("precipitation", hasPrecipitation ? (temperature < 0 ? "snow" : "rain") : "none");
+            JsonObject effects = new JsonObject();
+            effects.addProperty("sky_color", this.effects.skyColor);
+            effects.addProperty("fog_color", this.effects.fogColor);
+            effects.addProperty("water_color", this.effects.waterColor);
+            effects.addProperty("water_fog_color", this.effects.waterFogColor);
+            effects.addProperty("grass_color", this.effects.grassColor);
+            effects.addProperty("foliage_color", this.effects.foliageColor);
+            effects.addProperty("ambient_sound", this.effects.ambientSound);
+            object.add("effects", effects);
+            JsonObject spawners = new JsonObject();
+            JsonArray creatureSpawners = new JsonArray();
+            for (Spawner spawner : this.spawners.creature) {
+                JsonObject spawnerObject = new JsonObject();
+                spawnerObject.addProperty("type", identifier(spawner.type, version));
+                spawnerObject.addProperty("weight", spawner.weight);
+                spawnerObject.addProperty("minCount", spawner.minCount);
+                spawnerObject.addProperty("maxCount", spawner.maxCount);
+                creatureSpawners.add(spawnerObject);
+            }
+            spawners.add("creature", creatureSpawners);
+            JsonArray monsterSpawners = new JsonArray();
+            for (Spawner spawner : this.spawners.monster) {
+                JsonObject spawnerObject = new JsonObject();
+                spawnerObject.addProperty("type", identifier(spawner.type, version));
+                spawnerObject.addProperty("weight", spawner.weight);
+                spawnerObject.addProperty("minCount", spawner.minCount);
+                spawnerObject.addProperty("maxCount", spawner.maxCount);
+                monsterSpawners.add(spawnerObject);
+            }
+            spawners.add("monster", monsterSpawners);
+            JsonArray ambientSpawners = new JsonArray();
+            for (Spawner spawner : this.spawners.ambient) {
+                JsonObject spawnerObject = new JsonObject();
+                spawnerObject.addProperty("type", identifier(spawner.type, version));
+                spawnerObject.addProperty("weight", spawner.weight);
+                spawnerObject.addProperty("minCount", spawner.minCount);
+                spawnerObject.addProperty("maxCount", spawner.maxCount);
+                ambientSpawners.add(spawnerObject);
+            }
+            spawners.add("ambient", ambientSpawners);
+            JsonArray axolotlSpawners = new JsonArray();
+            for (Spawner spawner : this.spawners.axolotl) {
+                JsonObject spawnerObject = new JsonObject();
+                spawnerObject.addProperty("type", identifier(spawner.type, version));
+                spawnerObject.addProperty("weight", spawner.weight);
+                spawnerObject.addProperty("minCount", spawner.minCount);
+                spawnerObject.addProperty("maxCount", spawner.maxCount);
+                axolotlSpawners.add(spawnerObject);
+            }
+            spawners.add("axolotls", axolotlSpawners);
+            JsonArray undergroundWaterCreatureSpawners = new JsonArray();
+            for (Spawner spawner : this.spawners.undergroundWaterCreature) {
+                JsonObject spawnerObject = new JsonObject();
+                spawnerObject.addProperty("type", identifier(spawner.type, version));
+                spawnerObject.addProperty("weight", spawner.weight);
+                spawnerObject.addProperty("minCount", spawner.minCount);
+                spawnerObject.addProperty("maxCount", spawner.maxCount);
+                undergroundWaterCreatureSpawners.add(spawnerObject);
+            }
+            spawners.add("underground_water_creature", undergroundWaterCreatureSpawners);
+            JsonArray waterCreatureSpawners = new JsonArray();
+            for (Spawner spawner : this.spawners.waterCreature) {
+                JsonObject spawnerObject = new JsonObject();
+                spawnerObject.addProperty("type", identifier(spawner.type, version));
+                spawnerObject.addProperty("weight", spawner.weight);
+                spawnerObject.addProperty("minCount", spawner.minCount);
+                spawnerObject.addProperty("maxCount", spawner.maxCount);
+                waterCreatureSpawners.add(spawnerObject);
+            }
+            spawners.add("water_creature", waterCreatureSpawners);
+            JsonArray waterAmbientSpawners = new JsonArray();
+            for (Spawner spawner : this.spawners.waterAmbient) {
+                JsonObject spawnerObject = new JsonObject();
+                spawnerObject.addProperty("type", identifier(spawner.type, version));
+                spawnerObject.addProperty("weight", spawner.weight);
+                spawnerObject.addProperty("minCount", spawner.minCount);
+                spawnerObject.addProperty("maxCount", spawner.maxCount);
+                waterAmbientSpawners.add(spawnerObject);
+            }
+            spawners.add("water_ambient", waterAmbientSpawners);
+            JsonArray miscSpawners = new JsonArray();
+            for (Spawner spawner : this.spawners.misc) {
+                JsonObject spawnerObject = new JsonObject();
+                spawnerObject.addProperty("type", identifier(spawner.type, version));
+                spawnerObject.addProperty("weight", spawner.weight);
+                spawnerObject.addProperty("minCount", spawner.minCount);
+                spawnerObject.addProperty("maxCount", spawner.maxCount);
+                miscSpawners.add(spawnerObject);
+            }
+            spawners.add("misc", miscSpawners);
+            object.add("spawners", spawners);
+            object.add("spawn_costs", new JsonObject());
+            object.add("carvers", new JsonObject());
+            JsonArray features = new JsonArray();
+            for (List<Items.VersionId> featureSet : this.features) {
+                JsonArray setArray = new JsonArray();
+                for (Items.VersionId feature : featureSet) {
+                    setArray.add(identifier(feature, version));
+                }
+                features.add(setArray);
+            }
+            object.add("features", features);
+        } else if (version.getDataPackVersion() < 49) {
             object.addProperty("temperature", temperature);
             object.addProperty("downfall", downfall);
             object.addProperty("has_precipitation", hasPrecipitation);
