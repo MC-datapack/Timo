@@ -316,6 +316,16 @@ public class Generator implements OverlayAccess {
         return generator;
     }
 
+    public ProcessorListGenerator processorList(String namespace, String name) {
+        return processorList(namespace, name, Range.create());
+    }
+
+    public ProcessorListGenerator processorList(String namespace, String name, Range range) {
+        ProcessorListGenerator generator = new ProcessorListGenerator(this, name, namespace);
+        generators.add(Pair.of(range, generator));
+        return generator;
+    }
+
     private boolean delete(File dict) {
         boolean b = false;
         for (File file : dict.listFiles()) {

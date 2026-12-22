@@ -93,6 +93,7 @@ public class Main {
         LootTables.generateEntityLootTables(generator);
         Advancements.generateAdvancements(generator);
         Portals.generatePortals(generator);
+        ProcessorLists.generateProcessorLists(generator);
         generator.generate();
     }
 

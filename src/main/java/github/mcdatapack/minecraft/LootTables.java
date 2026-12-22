@@ -17,6 +17,7 @@ public class LootTables {
         generatePatrickChestLootTables(generator);
         generateUndergroundChestLootTables(generator);
         generateNetherChestLootTables(generator);
+        generateTrialChamberLootTables(generator);
 
         generator.lootTable("minecraft", "chests/buried_treasure")
                 .type(LootTableGenerator.LootContext.CHEST)

@@ -1,2 +1,6 @@
 - readd support for 1.13.x-1.19.x
 - add chiseled soulshale to the loot of ancient cities (26.4+)
+- optimized the roofs in cherry village houses
+- cherry village farms now don't have the same crop in two rows next to each other
+- made the small cherry house consistent with all other houses
+- improved the redstone door in the airplane

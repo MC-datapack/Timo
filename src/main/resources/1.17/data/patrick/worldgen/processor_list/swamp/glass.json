@@ -1,0 +1,441 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "south": "false",
+                "north": "false",
+                "west": "false",
+                "east": "false"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "south": "false",
+              "west": "false",
+              "east": "false",
+              "north": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "south": "true",
+                "west": "false",
+                "east": "false",
+                "north": "false"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "north": "false",
+              "east": "false",
+              "south": "true",
+              "west": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "west": "false",
+                "south": "false",
+                "north": "true",
+                "east": "false"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "west": "false",
+              "north": "true",
+              "south": "false",
+              "east": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "north": "true",
+                "south": "true",
+                "west": "false",
+                "east": "false"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "north": "true",
+              "east": "false",
+              "west": "false",
+              "south": "true"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "south": "false",
+                "north": "false",
+                "west": "true",
+                "east": "false"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "north": "false",
+              "west": "true",
+              "east": "false",
+              "south": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "west": "true",
+                "north": "false",
+                "east": "false",
+                "south": "true"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "west": "true",
+              "south": "true",
+              "north": "false",
+              "east": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "south": "false",
+                "north": "true",
+                "west": "true",
+                "east": "false"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "east": "false",
+              "south": "false",
+              "west": "true",
+              "north": "true"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "south": "true",
+                "west": "true",
+                "north": "true",
+                "east": "false"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "east": "false",
+              "west": "true",
+              "north": "true",
+              "south": "true"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "east": "true",
+                "north": "false",
+                "west": "false",
+                "south": "false"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "north": "false",
+              "west": "false",
+              "east": "true",
+              "south": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "north": "false",
+                "west": "false",
+                "east": "true",
+                "south": "true"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "east": "true",
+              "south": "true",
+              "north": "false",
+              "west": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "east": "true",
+                "south": "false",
+                "north": "true",
+                "west": "false"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "north": "true",
+              "west": "false",
+              "east": "true",
+              "south": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "north": "true",
+                "south": "true",
+                "west": "false",
+                "east": "true"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "north": "true",
+              "east": "true",
+              "west": "false",
+              "south": "true"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "west": "true",
+                "north": "false",
+                "east": "true",
+                "south": "false"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "east": "true",
+              "north": "false",
+              "west": "true",
+              "south": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "west": "true",
+                "south": "true",
+                "north": "false",
+                "east": "true"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "north": "false",
+              "west": "true",
+              "south": "true",
+              "east": "true"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "west": "true",
+                "south": "false",
+                "east": "true",
+                "north": "true"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "north": "true",
+              "west": "true",
+              "south": "false",
+              "east": "true"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "random_block_state_match",
+            "block_state": {
+              "Name": "minecraft:green_stained_glass_pane",
+              "Properties": {
+                "west": "true",
+                "south": "true",
+                "east": "true",
+                "north": "true"
+              }
+            },
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:brown_stained_glass_pane",
+            "Properties": {
+              "south": "true",
+              "west": "true",
+              "north": "true",
+              "east": "true"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
