@@ -3,20 +3,20 @@ WARNING: java.lang.System::load has been called by com.sun.jna.Native in an unna
 WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
 WARNING: Restricted methods will be blocked in a future release unless native access is enabled
 
-[20:08:03] [main/WARN]: Failed to add PDH Counter: \Auslagerungsdatei(_Total)\% Usage, Error code: 0xC0000BB8
-[20:08:03] [main/WARN]: Failed to add counter for PDH object: Auslagerungsdatei
-[20:08:03] [main/WARN]: Disabling further attempts to query Paging File.
-[20:08:07] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[20:08:07] [main/INFO]: Found new data pack file/1.17, loading it automatically
-[20:08:07] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[20:08:07] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
-[20:08:07] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[20:08:07] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[20:08:07] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[20:08:07] [main/INFO]: Reloading ResourceManager: Default, 1.17
-[20:08:07] [Worker-Main-9/ERROR]: Couldn't load tag timo:spawn_eggs as it is missing following references: minecraft:ender_dragon_spawn_egg (from 1.17),minecraft:iron_golem_spawn_egg (from 1.17),minecraft:snow_golem_spawn_egg (from 1.17),minecraft:wither_spawn_egg (from 1.17)
-[20:08:07] [Worker-Main-9/ERROR]: Couldn't load tag timo:illegal as it is missing following references: #timo:spawn_eggs (from 1.17),minecraft:reinforced_deepslate (from 1.17)
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:zombie_head
+[15:47:11] [main/WARN]: Failed to add PDH Counter: \Auslagerungsdatei(_Total)\% Usage, Error code: 0xC0000BB8
+[15:47:11] [main/WARN]: Failed to add counter for PDH object: Auslagerungsdatei
+[15:47:11] [main/WARN]: Disabling further attempts to query Paging File.
+[15:47:16] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[15:47:16] [main/INFO]: Found new data pack file/1.17, loading it automatically
+[15:47:16] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[15:47:16] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[15:47:16] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[15:47:16] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[15:47:16] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[15:47:16] [main/INFO]: Reloading ResourceManager: Default, 1.17
+[15:47:16] [Worker-Main-9/ERROR]: Couldn't load tag timo:spawn_eggs as it is missing following references: minecraft:ender_dragon_spawn_egg (from 1.17),minecraft:iron_golem_spawn_egg (from 1.17),minecraft:snow_golem_spawn_egg (from 1.17),minecraft:wither_spawn_egg (from 1.17)
+[15:47:16] [Worker-Main-9/ERROR]: Couldn't load tag timo:illegal as it is missing following references: #timo:spawn_eggs (from 1.17),minecraft:reinforced_deepslate (from 1.17)
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:zombie_head
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -62,7 +62,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_fence_gate
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_fence_gate
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -109,7 +109,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_fence
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_fence
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -156,7 +156,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:piglin_head
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:piglin_head
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -202,7 +202,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_slab
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_slab
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -249,7 +249,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_stairs
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_stairs
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -296,7 +296,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:skeleton_skull
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:skeleton_skull
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -342,7 +342,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:spawn_eggs/iron_golem
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:spawn_eggs/iron_golem
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:iron_golem_spawn_egg'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -388,7 +388,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:iron_golem_spawn_eg
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:spawn_eggs/ender_dragon
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:spawn_eggs/ender_dragon
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:ender_dragon_spawn_egg'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -434,7 +434,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:ender_dragon_spawn_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:spawn_eggs/wolf
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:spawn_eggs/wolf
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wolf_food'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -481,7 +481,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wolf_food'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:spawn_eggs/llama
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:spawn_eggs/llama
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wool_carpets'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -528,7 +528,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wool_carpets'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:spawn_eggs/snow_golem
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:spawn_eggs/snow_golem
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:snow_golem_spawn_egg'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -574,7 +574,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:snow_golem_spawn_eg
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:spawn_eggs/goat
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:spawn_eggs/goat
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:goat_horn'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -622,7 +622,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:goat_horn'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_hanging_sign
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_hanging_sign
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -669,7 +669,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:spawn_eggs/wandering_trader
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:spawn_eggs/wandering_trader
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wool_carpets'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -716,7 +716,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wool_carpets'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_sign
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_sign
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -763,7 +763,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:creeper_head
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:creeper_head
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -809,7 +809,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:spawn_eggs/wither
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:spawn_eggs/wither
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:wither_spawn_egg'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -855,7 +855,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:wither_spawn_egg'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_trapdoor
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_trapdoor
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -902,7 +902,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:spawn_eggs/trader_llama
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:spawn_eggs/trader_llama
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wool_carpets'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -949,7 +949,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wool_carpets'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:terracotta
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:terracotta
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:terracotta'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -996,7 +996,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:terracotta'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:player_head
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:player_head
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -1042,7 +1042,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:whiter_skeleton_skull
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:whiter_skeleton_skull
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -1088,7 +1088,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:dragon_head
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:dragon_head
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -1134,7 +1134,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_door
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_door
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at btm.c(SourceFile:253) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -1181,7 +1181,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading recipe timo:spawn_eggs/shulker
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading recipe timo:spawn_eggs/shulker
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at bte.a(SourceFile:164) ~[server.jar:?]
 	at agc.a(SourceFile:49) ~[server.jar:?]
@@ -1228,8 +1228,8 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/INFO]: Loaded 7 recipes
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/silverfish
+[15:47:17] [Worker-Main-12/INFO]: Loaded 7 recipes
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/silverfish
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -1303,7 +1303,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/vex
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/vex
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -1377,7 +1377,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/slime
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/slime
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.005,"looting_multiplier":0.001}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -1451,7 +1451,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/ghast
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/ghast
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0625,"looting_multiplier":0.0125}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -1525,7 +1525,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/cat
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/cat
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.35,"looting_multiplier":0.02}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -1610,7 +1610,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/illusioner
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/illusioner
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.25,"looting_multiplier":0.02}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -1684,7 +1684,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/magenta
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/magenta
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -1758,7 +1758,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/black
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/black
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -1832,7 +1832,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/magma_cube
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/magma_cube
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.005,"looting_multiplier":0.001}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -1906,7 +1906,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/mule
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/mule
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.05}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -1980,7 +1980,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/hoglin
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/hoglin
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.03,"looting_multiplier":0.02}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2054,7 +2054,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/witch
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/witch
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.005,"looting_multiplier":0.001}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2128,7 +2128,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/skeleton_horse
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/skeleton_horse
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.05}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2202,7 +2202,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/lime
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/lime
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2276,7 +2276,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/chicken
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/chicken
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.001}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2350,7 +2350,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/enderman
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/enderman
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.005,"looting_multiplier":1.0E-4}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2424,7 +2424,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/shulker
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/shulker
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.15,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2498,7 +2498,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/snow_golem
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/snow_golem
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2572,7 +2572,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/blue
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/blue
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2646,7 +2646,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/ravager
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/ravager
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.25,"looting_multiplier":0.02}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2720,7 +2720,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/llama
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/llama
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.024,"looting_multiplier":0.02}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2805,7 +2805,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/brown
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/brown
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2879,7 +2879,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:chests/nether_bridge
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:chests/nether_bridge
 com.google.gson.JsonSyntaxException: Unknown type 'minecraft:set_potion'
 	at dim$c.deserialize(SourceFile:99) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -2966,7 +2966,7 @@ com.google.gson.JsonSyntaxException: Unknown type 'minecraft:set_potion'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/horse
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/horse
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.027,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3051,7 +3051,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/cod
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/cod
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3125,7 +3125,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/mooshroom
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/mooshroom
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.001},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{Type:\"red\"}"}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3223,7 +3223,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/cow
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/cow
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.001}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3297,7 +3297,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/pig
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/pig
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.001}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3371,7 +3371,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/donkey
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/donkey
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.09}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3445,7 +3445,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/goat
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/goat
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.001},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{IsScreamingGoat:0b}"}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3543,7 +3543,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/yellow
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/yellow
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3617,7 +3617,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/endermite
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/endermite
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3691,7 +3691,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/salmon
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/salmon
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3765,7 +3765,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/pillager
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/pillager
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.025,"looting_multiplier":0.005}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3839,7 +3839,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/zoglin
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/zoglin
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.02,"looting_multiplier":0.05}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3913,7 +3913,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/cave_spider
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/cave_spider
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.015,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -3987,7 +3987,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:chests/buried_treasure
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:chests/buried_treasure
 com.google.gson.JsonSyntaxException: Unknown type 'minecraft:set_potion'
 	at dim$c.deserialize(SourceFile:99) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -4074,7 +4074,7 @@ com.google.gson.JsonSyntaxException: Unknown type 'minecraft:set_potion'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/light_gray
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/light_gray
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -4148,7 +4148,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/rabbit
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/rabbit
 com.google.gson.JsonSyntaxException: Unknown type 'minecraft:alternatives'
 	at dim$c.deserialize(SourceFile:99) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -4246,7 +4246,7 @@ com.google.gson.JsonSyntaxException: Unknown type 'minecraft:alternatives'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/strider
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/strider
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.05}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -4320,7 +4320,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/pufferfish
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/pufferfish
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.15,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -4394,7 +4394,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/axolotl
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/axolotl
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{Variant:0}"}},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -4492,7 +4492,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:entity_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/creeper
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/creeper
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{powered:1b}"}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -4566,7 +4566,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/red
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/red
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -4640,7 +4640,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/white
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/white
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -4714,7 +4714,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/cyan
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/cyan
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -4788,7 +4788,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/stray
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/stray
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.06,"looting_multiplier":0.05}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -4862,7 +4862,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:gameplay/fishing/junk
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:gameplay/fishing/junk
 com.google.gson.JsonSyntaxException: Unknown type 'minecraft:set_potion'
 	at dim$c.deserialize(SourceFile:99) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -4949,7 +4949,7 @@ com.google.gson.JsonSyntaxException: Unknown type 'minecraft:set_potion'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/dolphin
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/dolphin
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5023,7 +5023,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/spider
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/spider
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.005,"looting_multiplier":0.001}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5097,7 +5097,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/drowned
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/drowned
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.02}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5171,7 +5171,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/bat
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/bat
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.02}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5245,7 +5245,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/trader_llama
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/trader_llama
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.024,"looting_multiplier":0.02}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5330,7 +5330,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/turtle
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/turtle
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5404,7 +5404,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/vindicator
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/vindicator
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.015}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5478,7 +5478,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/evoker
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/evoker
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5552,7 +5552,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/fox
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/fox
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.004},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{Type:\"red\"}"}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5650,7 +5650,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/orange
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/orange
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5724,7 +5724,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/bee
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/bee
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.02}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5809,7 +5809,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/light_blue
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/light_blue
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5883,7 +5883,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/phantom
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/phantom
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -5957,7 +5957,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/jeb_sheep
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/jeb_sheep
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.05},{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6031,7 +6031,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/parrot
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/parrot
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.25,"looting_multiplier":0.02}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6116,7 +6116,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:chests/jungle_temple_dispenser
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:chests/jungle_temple_dispenser
 com.google.gson.JsonSyntaxException: Unknown type 'minecraft:set_potion'
 	at dim$c.deserialize(SourceFile:99) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6203,7 +6203,7 @@ com.google.gson.JsonSyntaxException: Unknown type 'minecraft:set_potion'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/purple
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/purple
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6277,7 +6277,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/ocelot
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/ocelot
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.02,"looting_multiplier":0.02}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6351,7 +6351,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/glow_squid
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/glow_squid
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6425,7 +6425,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/tropical_fish
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/tropical_fish
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6499,7 +6499,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/piglin_brute
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/piglin_brute
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6573,7 +6573,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/pink
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/pink
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6647,7 +6647,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/blaze
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/blaze
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.005,"looting_multiplier":5.0E-4}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6721,7 +6721,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/wither
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/wither
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance","chance":0.5}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6795,7 +6795,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/panda
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/panda
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.27,"looting_multiplier":0.004}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6880,7 +6880,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/squid
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/squid
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -6954,7 +6954,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/green
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/green
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -7028,7 +7028,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/polar_bear
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/polar_bear
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.05}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -7102,7 +7102,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/sheep/gray
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/sheep/gray
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -7176,7 +7176,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/husk
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/husk
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.06,"looting_multiplier":0.01}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -7250,7 +7250,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't parse loot table minecraft:entities/iron_golem
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't parse loot table minecraft:entities/iron_golem
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.015}] can't be deserialized
 	at dim$c.deserialize(SourceFile:106) ~[server.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[server.jar:?]
@@ -7324,59 +7324,59 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:08:09] [Worker-Main-10/WARN]: Found validation problem in {minecraft:chests/village/village_fisher}.pools[0].entries[0]->{minecraft:gameplay/fishing}.pools[0].entries[0]: Unknown loot table called minecraft:gameplay/fishing/junk
-[20:08:09] [Worker-Main-10/WARN]: Found validation problem in {minecraft:gameplay/fishing}.pools[0].entries[0]: Unknown loot table called minecraft:gameplay/fishing/junk
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/trader_llama: Unknown item tag 'minecraft:wool_carpets'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:tab_timo/illegal: Unknown item tag 'timo:illegal'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_fence_gate: Unknown item id 'minecraft:mangrove_planks'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:tab_timo/illegal/spawn_egg: Unknown item tag 'timo:spawn_eggs'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/skeleton_skull: Unknown item tag 'minecraft:skulls'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/wandering_trader: Unknown item tag 'minecraft:wool_carpets'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_door: Unknown item id 'minecraft:mangrove_planks'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_stairs: Unknown item id 'minecraft:mangrove_planks'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/goat: Unknown item id 'minecraft:goat_horn'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/llama: Unknown item tag 'minecraft:wool_carpets'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/wolf: Unknown item tag 'minecraft:wolf_food'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.5: Unknown item tag 'minecraft:stone_buttons'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_slab: Unknown item id 'minecraft:mangrove_planks'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/terracotta: Unknown item tag 'minecraft:terracotta'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_trapdoor: Unknown item id 'minecraft:mangrove_planks'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:tab_timo/loot/shipwreck/treasure: Expected item to be an item, was unknown string 'minecraft:coast_armor_trim_smithing_template'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/whiter_skeleton_skull: Unknown item tag 'minecraft:skulls'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/zombie_head: Unknown item tag 'minecraft:skulls'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/piglin_head: Unknown item tag 'minecraft:skulls'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/creeper_head: Unknown item tag 'minecraft:skulls'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/shulker: Unknown item tag 'minecraft:skulls'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_fence: Unknown item id 'minecraft:mangrove_planks'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/dragon_head: Unknown item tag 'minecraft:skulls'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_hanging_sign: Unknown item id 'minecraft:mangrove_planks'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/player_head: Unknown item tag 'minecraft:skulls'
-[20:08:09] [Worker-Main-10/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_sign: Unknown item id 'minecraft:mangrove_planks'
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/illegal/budding_amethyst: Task Advancement{parentId=timo:tab_timo/illegal, display=an@5b5f6491, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={item=aj@4e9a293c}, requirements=[[item]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/loot/shipwreck/supply: Task Advancement{parentId=timo:tab_timo/loot/shipwreck/map, display=an@19777a49, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={loot=aj@6bb7392}, requirements=[[loot]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.6: Task Advancement{parentId=timo:tab_timo/legacy/1.5, display=an@afa1a38, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={horse=aj@5780df16}, requirements=[[horse]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.7: Task Advancement{parentId=timo:tab_timo/legacy/1.6, display=an@7a7c428a, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={dark_forest=aj@349f8efb, savanna=aj@609501e0}, requirements=[[dark_forest], [savanna]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.8: Task Advancement{parentId=timo:tab_timo/legacy/1.7, display=an@311503d8, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={rabbit=aj@79c78e1b}, requirements=[[rabbit]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.9: Task Advancement{parentId=timo:tab_timo/legacy/1.8, display=an@3e799e4c, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={ender_dragon=aj@5d8854d0, elytra=aj@729f832d}, requirements=[[ender_dragon], [elytra]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/illegal/spawner: Task Advancement{parentId=timo:tab_timo/illegal, display=an@3f7ff487, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={item=aj@31778eae}, requirements=[[item]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/illegal/bedrock: Task Advancement{parentId=timo:tab_timo/illegal, display=an@48534cf9, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={item=aj@45dca9a3}, requirements=[[item]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.17: Task Advancement{parentId=timo:tab_timo/legacy/1.16, display=an@41f8f126, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={gold=aj@27e1e4dc, diamond=aj@64c1779c, coal=aj@19e64450, copper=aj@1f91f78b, iron=aj@377e37a1, lapis=aj@58ecdb45, emerald=aj@7303c0cc, redstone=aj@63be5c88}, requirements=[[gold], [diamond], [coal], [copper], [iron], [lapis], [emerald], [redstone]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.14: Task Advancement{parentId=timo:tab_timo/legacy/1.13, display=an@76dbdb6a, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={raid=aj@67108325}, requirements=[[raid]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.13: Task Advancement{parentId=timo:tab_timo/legacy/1.12, display=an@37c0cdf5, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={heart_of_the_sea=aj@542a7983}, requirements=[[heart_of_the_sea]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.16: Task Advancement{parentId=timo:tab_timo/legacy/1.15, display=an@287159e5, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={warped_forest=aj@79a77868, crimson_stem=aj@2304b6a5, crimson_forest=aj@469072ad, warped_stem=aj@640ca5eb}, requirements=[[warped_forest], [crimson_stem], [crimson_forest], [warped_stem]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.15: Task Advancement{parentId=timo:tab_timo/legacy/1.14, display=an@4c08262e, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={honeycomb=aj@34170da7, honey_bottle=aj@2ef76bf9, bee_nest=aj@52ce0993, honeycomb_block=aj@5f7a6cb2, honey_block=aj@530c38cf, beehive=aj@46b129f4}, requirements=[[honeycomb], [honey_bottle], [bee_nest], [honeycomb_block], [honey_block], [beehive]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.10: Task Advancement{parentId=timo:tab_timo/legacy/1.9, display=an@15cb3651, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={stray=aj@78a616ea, husk=aj@6b549af}, requirements=[[stray], [husk]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.12: Task Advancement{parentId=timo:tab_timo/legacy/1.11, display=an@90513a3, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={concrete=aj@444acc2a, concrete_powder=aj@b21a3fd, glazed_terracotta=aj@4e520756}, requirements=[[concrete], [concrete_powder], [glazed_terracotta]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.11: Task Advancement{parentId=timo:tab_timo/legacy/1.10, display=an@166d365d, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={vindicator=aj@7ae812b0, evoker=aj@5340d9db, totem=aj@12b21529}, requirements=[[vindicator], [evoker], [totem]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre6: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre5, display=an@28e715c, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={ender_dragon=aj@972779}, requirements=[[ender_dragon]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/loot/shipwreck/map: Task Advancement{parentId=timo:tab_timo/loot/shipwreck/treasure, display=an@74b41cc5, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={loot=aj@4d2141c5}, requirements=[[loot]]}
-[20:08:09] [Worker-Main-10/ERROR]: Couldn't load advancement timo:tab_timo/loot/shipwreck/buried_treasure: Task Advancement{parentId=timo:tab_timo/loot/shipwreck/map, display=an@12ccaa94, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@34a4f691}, criteria={loot=aj@5524ee61}, requirements=[[loot]]}
-[20:08:09] [Worker-Main-10/INFO]: Loaded 1457 advancements
+[15:47:17] [Worker-Main-12/WARN]: Found validation problem in {minecraft:chests/village/village_fisher}.pools[0].entries[0]->{minecraft:gameplay/fishing}.pools[0].entries[0]: Unknown loot table called minecraft:gameplay/fishing/junk
+[15:47:17] [Worker-Main-12/WARN]: Found validation problem in {minecraft:gameplay/fishing}.pools[0].entries[0]: Unknown loot table called minecraft:gameplay/fishing/junk
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/trader_llama: Unknown item tag 'minecraft:wool_carpets'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:tab_timo/illegal: Unknown item tag 'timo:illegal'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_fence_gate: Unknown item id 'minecraft:mangrove_planks'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:tab_timo/illegal/spawn_egg: Unknown item tag 'timo:spawn_eggs'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/skeleton_skull: Unknown item tag 'minecraft:skulls'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/wandering_trader: Unknown item tag 'minecraft:wool_carpets'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_door: Unknown item id 'minecraft:mangrove_planks'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_stairs: Unknown item id 'minecraft:mangrove_planks'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/goat: Unknown item id 'minecraft:goat_horn'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/llama: Unknown item tag 'minecraft:wool_carpets'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/wolf: Unknown item tag 'minecraft:wolf_food'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.5: Unknown item tag 'minecraft:stone_buttons'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_slab: Unknown item id 'minecraft:mangrove_planks'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/terracotta: Unknown item tag 'minecraft:terracotta'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_trapdoor: Unknown item id 'minecraft:mangrove_planks'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:tab_timo/loot/shipwreck/treasure: Expected item to be an item, was unknown string 'minecraft:coast_armor_trim_smithing_template'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/whiter_skeleton_skull: Unknown item tag 'minecraft:skulls'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/zombie_head: Unknown item tag 'minecraft:skulls'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/piglin_head: Unknown item tag 'minecraft:skulls'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/creeper_head: Unknown item tag 'minecraft:skulls'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/shulker: Unknown item tag 'minecraft:skulls'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_fence: Unknown item id 'minecraft:mangrove_planks'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/dragon_head: Unknown item tag 'minecraft:skulls'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_hanging_sign: Unknown item id 'minecraft:mangrove_planks'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/player_head: Unknown item tag 'minecraft:skulls'
+[15:47:17] [Worker-Main-12/ERROR]: Parsing error loading custom advancement timo:recipes/woodcutter/mangrove_sign: Unknown item id 'minecraft:mangrove_planks'
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/illegal/budding_amethyst: Task Advancement{parentId=timo:tab_timo/illegal, display=an@79a3f10e, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={item=aj@42ff2cd5}, requirements=[[item]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/loot/shipwreck/supply: Task Advancement{parentId=timo:tab_timo/loot/shipwreck/map, display=an@63b4846f, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={loot=aj@58969548}, requirements=[[loot]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.6: Task Advancement{parentId=timo:tab_timo/legacy/1.5, display=an@29c79b88, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={horse=aj@4597772d}, requirements=[[horse]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.7: Task Advancement{parentId=timo:tab_timo/legacy/1.6, display=an@cc81608, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={dark_forest=aj@4f4e65c5, savanna=aj@1fa6f141}, requirements=[[dark_forest], [savanna]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.8: Task Advancement{parentId=timo:tab_timo/legacy/1.7, display=an@5cae4a6d, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={rabbit=aj@742a8440}, requirements=[[rabbit]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.9: Task Advancement{parentId=timo:tab_timo/legacy/1.8, display=an@17d6b097, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={ender_dragon=aj@667a0a48, elytra=aj@10175b17}, requirements=[[ender_dragon], [elytra]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/illegal/spawner: Task Advancement{parentId=timo:tab_timo/illegal, display=an@42148420, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={item=aj@6871b096}, requirements=[[item]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/illegal/bedrock: Task Advancement{parentId=timo:tab_timo/illegal, display=an@2e70aa51, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={item=aj@4b604a09}, requirements=[[item]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.17: Task Advancement{parentId=timo:tab_timo/legacy/1.16, display=an@4f7359ad, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={gold=aj@42ee72f8, diamond=aj@20929cf3, coal=aj@7731ded2, copper=aj@225a4fa8, iron=aj@131280a9, lapis=aj@2753f33c, emerald=aj@5eed7e4a, redstone=aj@2e3a5d30}, requirements=[[gold], [diamond], [coal], [copper], [iron], [lapis], [emerald], [redstone]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.14: Task Advancement{parentId=timo:tab_timo/legacy/1.13, display=an@24f268d3, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={raid=aj@585d72a0}, requirements=[[raid]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.13: Task Advancement{parentId=timo:tab_timo/legacy/1.12, display=an@4162b9e4, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={heart_of_the_sea=aj@72991b1a}, requirements=[[heart_of_the_sea]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.16: Task Advancement{parentId=timo:tab_timo/legacy/1.15, display=an@d71578e, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={warped_forest=aj@49216024, crimson_stem=aj@6b72b1ce, crimson_forest=aj@6f5e9efa, warped_stem=aj@681469b8}, requirements=[[warped_forest], [crimson_stem], [crimson_forest], [warped_stem]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.15: Task Advancement{parentId=timo:tab_timo/legacy/1.14, display=an@377a388a, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={honeycomb=aj@59edbb65, honey_bottle=aj@68787f57, bee_nest=aj@31ca4543, honeycomb_block=aj@57928598, honey_block=aj@63102a9c, beehive=aj@4839736e}, requirements=[[honeycomb], [honey_bottle], [bee_nest], [honeycomb_block], [honey_block], [beehive]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.10: Task Advancement{parentId=timo:tab_timo/legacy/1.9, display=an@9400ab2, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={stray=aj@743c6592, husk=aj@25643399}, requirements=[[stray], [husk]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.12: Task Advancement{parentId=timo:tab_timo/legacy/1.11, display=an@2bf09a11, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={concrete=aj@559b9192, concrete_powder=aj@3df82d2, glazed_terracotta=aj@31a41c7d}, requirements=[[concrete], [concrete_powder], [glazed_terracotta]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.11: Task Advancement{parentId=timo:tab_timo/legacy/1.10, display=an@3e7b54ab, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={vindicator=aj@184335, evoker=aj@774dd528, totem=aj@249e19b0}, requirements=[[vindicator], [evoker], [totem]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre6: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre5, display=an@1b9a4caf, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={ender_dragon=aj@4f9d95f5}, requirements=[[ender_dragon]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/loot/shipwreck/map: Task Advancement{parentId=timo:tab_timo/loot/shipwreck/treasure, display=an@5ba3a713, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={loot=aj@78b2b3af}, requirements=[[loot]]}
+[15:47:17] [Worker-Main-12/ERROR]: Couldn't load advancement timo:tab_timo/loot/shipwreck/buried_treasure: Task Advancement{parentId=timo:tab_timo/loot/shipwreck/map, display=an@33f97974, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=di$a@54a54ec6}, criteria={loot=aj@5ebb9b6f}, requirements=[[loot]]}
+[15:47:17] [Worker-Main-12/INFO]: Loaded 1457 advancements
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/M:/Datapacks/Timo-dev/test/_temp/1.17/server.jar)
 WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-[20:08:10] [main/FATAL]: Failed to start the minecraft server
+[15:47:18] [main/FATAL]: Failed to start the minecraft server
 com.google.gson.JsonParseException: Error loading registry data: Not a valid resource location: #minecraft:infiniburn_end Non [a-z0-9_.-] character in namespace of location: #minecraft:infiniburn_end
 	at gx.a(SourceFile:221) ~[server.jar:?]
 	at java.util.Optional.ifPresent(Optional.java:178) ~[?:?]

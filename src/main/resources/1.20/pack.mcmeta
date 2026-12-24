@@ -157,6 +157,15 @@
       },
       {
         "formats": [
+          58,
+          1000
+        ],
+        "min_format": 58,
+        "max_format": 1000,
+        "directory": "overlay_58"
+      },
+      {
+        "formats": [
           62,
           1000
         ],

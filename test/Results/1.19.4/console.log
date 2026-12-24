@@ -38,9 +38,9 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/M:/Datapacks/Timo-dev/test/_temp/1.19.4/libraries/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar)
 WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-[20:10:20] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[20:10:20] [ServerMain/INFO]: Found new data pack file/1.19.4, loading it automatically
-[20:10:21] [ServerMain/ERROR]: Parsing error loading recipe timo:zombie_head
+[15:49:32] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[15:49:32] [ServerMain/INFO]: Found new data pack file/1.19.4, loading it automatically
+[15:49:33] [ServerMain/ERROR]: Parsing error loading recipe timo:zombie_head
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd'
 	at cjd.c(SourceFile:272) ~[server-1.19.4.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -61,7 +61,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Parsing error loading recipe timo:piglin_head
+[15:49:33] [ServerMain/ERROR]: Parsing error loading recipe timo:piglin_head
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd'
 	at cjd.c(SourceFile:272) ~[server-1.19.4.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -82,7 +82,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Parsing error loading recipe timo:skeleton_skull
+[15:49:33] [ServerMain/ERROR]: Parsing error loading recipe timo:skeleton_skull
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd'
 	at cjd.c(SourceFile:272) ~[server-1.19.4.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -103,7 +103,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Parsing error loading recipe timo:creeper_head
+[15:49:33] [ServerMain/ERROR]: Parsing error loading recipe timo:creeper_head
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd'
 	at cjd.c(SourceFile:272) ~[server-1.19.4.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -124,7 +124,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Parsing error loading recipe timo:player_head
+[15:49:33] [ServerMain/ERROR]: Parsing error loading recipe timo:player_head
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd'
 	at cjd.c(SourceFile:272) ~[server-1.19.4.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -145,7 +145,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Parsing error loading recipe timo:whiter_skeleton_skull
+[15:49:33] [ServerMain/ERROR]: Parsing error loading recipe timo:whiter_skeleton_skull
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd'
 	at cjd.c(SourceFile:272) ~[server-1.19.4.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -166,7 +166,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Parsing error loading recipe timo:dragon_head
+[15:49:33] [ServerMain/ERROR]: Parsing error loading recipe timo:dragon_head
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd'
 	at cjd.c(SourceFile:272) ~[server-1.19.4.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -187,8 +187,8 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:skull_pottery_sherd
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/INFO]: Loaded 7 recipes
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/silverfish
+[15:49:33] [ServerMain/INFO]: Loaded 7 recipes
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/silverfish
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -230,7 +230,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/vex
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/vex
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -272,7 +272,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/slime
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/slime
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.005,"looting_multiplier":0.001}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -314,7 +314,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/ghast
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/ghast
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0625,"looting_multiplier":0.0125}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -356,7 +356,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/tadpole
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/tadpole
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -398,7 +398,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/cat
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/cat
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.35,"looting_multiplier":0.02}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -452,7 +452,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/illusioner
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/illusioner
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.25,"looting_multiplier":0.02}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -494,7 +494,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/magenta
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/magenta
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -536,7 +536,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/black
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/black
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -578,7 +578,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/magma_cube
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/magma_cube
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.005,"looting_multiplier":0.001}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -620,7 +620,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/mule
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/mule
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.05}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -662,7 +662,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/hoglin
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/hoglin
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.03,"looting_multiplier":0.02}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -704,7 +704,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/witch
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/witch
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.005,"looting_multiplier":0.001}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -746,7 +746,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/skeleton_horse
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/skeleton_horse
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.05}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -788,7 +788,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/lime
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/lime
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -830,7 +830,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/chicken
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/chicken
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.001}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -872,7 +872,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/enderman
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/enderman
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.005,"looting_multiplier":1.0E-4}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -914,7 +914,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/shulker
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/shulker
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.15,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -956,7 +956,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/snow_golem
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/snow_golem
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -998,7 +998,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/blue
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/blue
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1040,7 +1040,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/ravager
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/ravager
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.25,"looting_multiplier":0.02}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1082,7 +1082,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/llama
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/llama
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.024,"looting_multiplier":0.02}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1136,7 +1136,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/brown
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/brown
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1178,7 +1178,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/horse
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/horse
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.027,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1232,7 +1232,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/cod
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/cod
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1274,7 +1274,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/mooshroom
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/mooshroom
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.001},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{Type:\"red\"}"}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1342,7 +1342,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/cow
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/cow
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.001}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1384,7 +1384,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/pig
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/pig
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.001}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1426,7 +1426,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/donkey
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/donkey
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.09}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1468,7 +1468,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/goat
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/goat
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.001},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{IsScreamingGoat:0b}"}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1536,7 +1536,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/yellow
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/yellow
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1578,7 +1578,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/endermite
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/endermite
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1620,7 +1620,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/salmon
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/salmon
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1662,7 +1662,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/pillager
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/pillager
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.025,"looting_multiplier":0.005}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1704,7 +1704,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/frog
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/frog
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.01},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{variant:\"minecraft:cold\"}"}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1772,7 +1772,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/zoglin
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/zoglin
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.02,"looting_multiplier":0.05}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1814,7 +1814,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/cave_spider
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/cave_spider
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.015,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1856,7 +1856,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/light_gray
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/light_gray
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1898,7 +1898,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/rabbit
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/rabbit
 com.google.gson.JsonSyntaxException: Unknown type 'minecraft:alternatives'
 	at dyo$c.deserialize(SourceFile:99) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -1966,7 +1966,7 @@ com.google.gson.JsonSyntaxException: Unknown type 'minecraft:alternatives'
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/strider
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/strider
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.05}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2008,7 +2008,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/pufferfish
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/pufferfish
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.15,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2050,7 +2050,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:21] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/axolotl
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/axolotl
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{Variant:0}"}},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2118,7 +2118,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:entity_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/creeper
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/creeper
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{powered:1b}"}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2160,7 +2160,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/red
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/red
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2202,7 +2202,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/white
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/white
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2244,7 +2244,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/cyan
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/cyan
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2286,7 +2286,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/allay
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/allay
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2328,7 +2328,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/stray
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/stray
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.06,"looting_multiplier":0.05}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2370,7 +2370,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:chests/ancient_city
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:chests/ancient_city
 com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'minecraft:silence_armor_trim_smithing_template'
 	at apa.a(SourceFile:137) ~[server-1.19.4.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -2422,7 +2422,7 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/dolphin
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/dolphin
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2464,7 +2464,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/spider
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/spider
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.005,"looting_multiplier":0.001}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2506,7 +2506,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/drowned
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/drowned
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.02}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2548,7 +2548,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/bat
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/bat
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.02}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2590,7 +2590,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/trader_llama
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/trader_llama
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.024,"looting_multiplier":0.02}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2644,7 +2644,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/turtle
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/turtle
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2686,7 +2686,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/vindicator
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/vindicator
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.015}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2728,7 +2728,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/evoker
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/evoker
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.01,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2770,7 +2770,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/fox
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/fox
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.004},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{Type:\"red\"}"}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2838,7 +2838,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:random_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/orange
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/orange
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2880,7 +2880,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/bee
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/bee
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.02}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2934,7 +2934,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/light_blue
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/light_blue
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -2976,7 +2976,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/phantom
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/phantom
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3018,7 +3018,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/jeb_sheep
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/jeb_sheep
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.05},{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3060,7 +3060,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/parrot
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/parrot
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.25,"looting_multiplier":0.02}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3114,7 +3114,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/purple
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/purple
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3156,7 +3156,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/ocelot
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/ocelot
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.02,"looting_multiplier":0.02}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3198,7 +3198,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/glow_squid
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/glow_squid
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3240,7 +3240,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/tropical_fish
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/tropical_fish
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3282,7 +3282,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/piglin_brute
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/piglin_brute
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.1,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3324,7 +3324,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/pink
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/pink
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3366,7 +3366,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/blaze
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/blaze
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.005,"looting_multiplier":5.0E-4}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3408,7 +3408,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/wither
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/wither
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance","chance":0.5}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3450,7 +3450,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/panda
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/panda
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.27,"looting_multiplier":0.004}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3504,7 +3504,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/squid
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/squid
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3546,7 +3546,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/green
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/green
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3588,7 +3588,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/polar_bear
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/polar_bear
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.2,"looting_multiplier":0.05}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3630,7 +3630,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/gray
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/sheep/gray
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.0175,"looting_multiplier":0.0025},{"condition":"minecraft:inverted","term":{"condition":"minecraft:alternatives","terms":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"}},{"condition":"minecraft:entity_properties","entity":"this","predicate":{"nbt":"{CustomName:\"\\\"jeb_\\\"\"}"}}]}}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3672,7 +3672,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/husk
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/husk
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.06,"looting_multiplier":0.01}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3714,7 +3714,7 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/iron_golem
+[15:49:33] [ServerMain/ERROR]: Couldn't parse loot table minecraft:entities/iron_golem
 java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_by_player"},{"condition":"minecraft:random_chance_with_looting","chance":0.05,"looting_multiplier":0.015}] can't be deserialized
 	at dyo$c.deserialize(SourceFile:106) ~[server-1.19.4.jar:?]
 	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
@@ -3756,97 +3756,96 @@ java.lang.UnsupportedOperationException: Object [{"condition":"minecraft:killed_
 	at net.minecraft.server.Main.main(SourceFile:160) ~[server-1.19.4.jar:?]
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) ~[?:?]
 	at java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[20:10:22] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/piglin_head: Unknown item id 'minecraft:skull_pottery_sherd'
-[20:10:22] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/creeper_head: Unknown item id 'minecraft:skull_pottery_sherd'
-[20:10:22] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/dragon_head: Unknown item id 'minecraft:skull_pottery_sherd'
-[20:10:22] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/skeleton_skull: Unknown item id 'minecraft:skull_pottery_sherd'
-[20:10:22] [ServerMain/ERROR]: Parsing error loading custom advancement timo:tab_timo/576_hearts: Invalid nbt tag: Expected '{' at position 0: <--[HERE]
-[20:10:22] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/whiter_skeleton_skull: Unknown item id 'minecraft:skull_pottery_sherd'
-[20:10:22] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/zombie_head: Unknown item id 'minecraft:skull_pottery_sherd'
-[20:10:22] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/player_head: Unknown item id 'minecraft:skull_pottery_sherd'
-[20:10:22] [ServerMain/INFO]: Loaded 1579 advancements
-[20:10:22] [Server thread/INFO]: Starting minecraft server version 1.19.4
-[20:10:22] [Server thread/INFO]: Loading properties
-[20:10:22] [Server thread/INFO]: Default game type: SURVIVAL
-[20:10:22] [Server thread/INFO]: Generating keypair
-[20:10:22] [Server thread/INFO]: Starting Minecraft server on *:25549
-[20:10:22] [Server thread/INFO]: Using default channel type
-[20:10:22] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[20:10:22] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[20:10:22] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[20:10:22] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[20:10:22] [Server thread/INFO]: Preparing level "world"
-[20:10:24] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
-[20:10:24] [Worker-Main-16/INFO]: Preparing spawn area: 0%
-[20:10:24] [Worker-Main-13/INFO]: Preparing spawn area: 0%
-[20:10:25] [Worker-Main-16/INFO]: Preparing spawn area: 0%
-[20:10:25] [Worker-Main-7/INFO]: Preparing spawn area: 3%
-[20:10:26] [Worker-Main-17/INFO]: Preparing spawn area: 6%
-[20:10:26] [Worker-Main-14/INFO]: Preparing spawn area: 10%
-[20:10:27] [Worker-Main-16/INFO]: Preparing spawn area: 15%
-[20:10:27] [Worker-Main-3/INFO]: Preparing spawn area: 20%
-[20:10:28] [Worker-Main-6/INFO]: Preparing spawn area: 24%
-[20:10:28] [Worker-Main-14/INFO]: Preparing spawn area: 31%
-[20:10:29] [Worker-Main-3/INFO]: Preparing spawn area: 36%
-[20:10:29] [Worker-Main-2/INFO]: Preparing spawn area: 42%
-[20:10:30] [Worker-Main-1/INFO]: Preparing spawn area: 48%
-[20:10:30] [Worker-Main-5/INFO]: Preparing spawn area: 54%
-[20:10:31] [Worker-Main-4/INFO]: Preparing spawn area: 59%
-[20:10:31] [Worker-Main-1/INFO]: Preparing spawn area: 62%
-[20:10:32] [Worker-Main-10/INFO]: Preparing spawn area: 69%
-[20:10:32] [Worker-Main-15/INFO]: Preparing spawn area: 75%
-[20:10:33] [Worker-Main-11/INFO]: Preparing spawn area: 83%
-[20:10:33] [Worker-Main-18/INFO]: Preparing spawn area: 88%
-[20:10:34] [Worker-Main-3/INFO]: Preparing spawn area: 91%
-[20:10:34] [Server thread/INFO]: Time elapsed: 10316 ms
-[20:10:34] [Server thread/INFO]: Done (12.047s)! For help, type "help"
-[20:10:36] [Server thread/INFO]: Saving the game (this may take a moment!)
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (cherry_grove): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
-[20:10:36] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
-[20:10:36] [Server thread/INFO]: Saved the game
-[20:10:39] [Server thread/INFO]: Stopping the server
-[20:10:39] [Server thread/INFO]: Stopping server
-[20:10:39] [Server thread/INFO]: Saving players
-[20:10:39] [Server thread/INFO]: Saving worlds
-[20:10:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/badlands
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_frozen_ocean
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/soul_sand_valley
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/swamp
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/flower_forest
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_lukewarm_ocean
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:rich
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/basalt_deltas
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/warm_ocean
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/cherry_grove
-[20:10:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/mushroom_fields
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (cherry_grove): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
-[20:10:40] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[15:49:33] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/piglin_head: Unknown item id 'minecraft:skull_pottery_sherd'
+[15:49:33] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/creeper_head: Unknown item id 'minecraft:skull_pottery_sherd'
+[15:49:33] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/dragon_head: Unknown item id 'minecraft:skull_pottery_sherd'
+[15:49:33] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/skeleton_skull: Unknown item id 'minecraft:skull_pottery_sherd'
+[15:49:33] [ServerMain/ERROR]: Parsing error loading custom advancement timo:tab_timo/576_hearts: Invalid nbt tag: Expected '{' at position 0: <--[HERE]
+[15:49:33] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/whiter_skeleton_skull: Unknown item id 'minecraft:skull_pottery_sherd'
+[15:49:33] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/zombie_head: Unknown item id 'minecraft:skull_pottery_sherd'
+[15:49:33] [ServerMain/ERROR]: Parsing error loading custom advancement timo:recipes/player_head: Unknown item id 'minecraft:skull_pottery_sherd'
+[15:49:33] [ServerMain/INFO]: Loaded 1579 advancements
+[15:49:33] [Server thread/INFO]: Starting minecraft server version 1.19.4
+[15:49:33] [Server thread/INFO]: Loading properties
+[15:49:33] [Server thread/INFO]: Default game type: SURVIVAL
+[15:49:33] [Server thread/INFO]: Generating keypair
+[15:49:34] [Server thread/INFO]: Starting Minecraft server on *:25549
+[15:49:34] [Server thread/INFO]: Using default channel type
+[15:49:34] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:49:34] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[15:49:34] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:49:34] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:49:34] [Server thread/INFO]: Preparing level "world"
+[15:49:35] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[15:49:36] [Worker-Main-11/INFO]: Preparing spawn area: 0%
+[15:49:36] [Worker-Main-18/INFO]: Preparing spawn area: 0%
+[15:49:37] [Worker-Main-13/INFO]: Preparing spawn area: 0%
+[15:49:37] [Worker-Main-16/INFO]: Preparing spawn area: 2%
+[15:49:37] [Worker-Main-13/INFO]: Preparing spawn area: 4%
+[15:49:38] [Worker-Main-4/INFO]: Preparing spawn area: 9%
+[15:49:38] [Worker-Main-1/INFO]: Preparing spawn area: 13%
+[15:49:39] [Worker-Main-17/INFO]: Preparing spawn area: 18%
+[15:49:39] [Worker-Main-10/INFO]: Preparing spawn area: 24%
+[15:49:40] [Worker-Main-7/INFO]: Preparing spawn area: 28%
+[15:49:40] [Worker-Main-4/INFO]: Preparing spawn area: 34%
+[15:49:41] [Worker-Main-13/INFO]: Preparing spawn area: 42%
+[15:49:41] [Worker-Main-11/INFO]: Preparing spawn area: 46%
+[15:49:42] [Worker-Main-9/INFO]: Preparing spawn area: 54%
+[15:49:43] [Worker-Main-17/INFO]: Preparing spawn area: 60%
+[15:49:43] [Worker-Main-6/INFO]: Preparing spawn area: 68%
+[15:49:43] [Worker-Main-19/INFO]: Preparing spawn area: 73%
+[15:49:44] [Worker-Main-3/INFO]: Preparing spawn area: 81%
+[15:49:44] [Worker-Main-12/INFO]: Preparing spawn area: 86%
+[15:49:45] [Worker-Main-13/INFO]: Preparing spawn area: 93%
+[15:49:45] [Server thread/INFO]: Time elapsed: 9863 ms
+[15:49:45] [Server thread/INFO]: Done (11.662s)! For help, type "help"
+[15:49:46] [Server thread/INFO]: Saving the game (this may take a moment!)
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (cherry_grove): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
+[15:49:47] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[15:49:47] [Server thread/INFO]: Saved the game
+[15:49:49] [Server thread/INFO]: Stopping the server
+[15:49:49] [Server thread/INFO]: Stopping server
+[15:49:49] [Server thread/INFO]: Saving players
+[15:49:49] [Server thread/INFO]: Saving worlds
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_lukewarm_ocean
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/badlands
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/soul_sand_valley
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/mushroom_fields
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/swamp
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/flower_forest
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:rich
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/cherry_grove
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/basalt_deltas
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/warm_ocean
+[15:49:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_frozen_ocean
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (cherry_grove): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
+[15:49:50] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

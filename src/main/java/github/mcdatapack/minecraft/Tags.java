@@ -99,7 +99,7 @@ public class Tags {
                 .add(_ -> "minecraft:windswept_hills")
                 .add(_ -> "minecraft:windswept_savanna")
                 .add(_ -> "minecraft:wooded_badlands");
-        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(CHERRY, PALE_OAK.sub(1)))
+        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(CHERRY, PALE_GARDEN.sub(1)))
                 .add(_ -> "minecraft:badlands")
                 .add(_ -> "minecraft:bamboo_jungle")
                 .add(_ -> "minecraft:beach")
@@ -142,7 +142,7 @@ public class Tags {
                 .add(_ -> "minecraft:windswept_hills")
                 .add(_ -> "minecraft:windswept_savanna")
                 .add(_ -> "minecraft:wooded_badlands");
-        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(PALE_OAK, SULFUR.sub(1)))
+        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(PALE_GARDEN, SULFUR.sub(1)))
                 .add(_ -> "minecraft:badlands")
                 .add(_ -> "minecraft:bamboo_jungle")
                 .add(_ -> "minecraft:beach")

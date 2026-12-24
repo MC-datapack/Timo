@@ -24,6 +24,7 @@ public class Main {
     public static final OverlayAccess.Overlay WOLF_VARIANTS = new OverlayAccess.DataPackVersionOverlay(34);
     public static final OverlayAccess.Overlay BREEZE_ROD = new OverlayAccess.DataPackVersionOverlay(35);
     public static final OverlayAccess.Overlay PALE_OAK = new OverlayAccess.DataPackVersionOverlay(56);
+    public static final OverlayAccess.Overlay PALE_GARDEN = new OverlayAccess.DataPackVersionOverlay(58);
     public static final OverlayAccess.Overlay PIG_VARIANTS = new OverlayAccess.DataPackVersionOverlay(62);
     public static final OverlayAccess.Overlay COW_VARIANTS = new OverlayAccess.DataPackVersionOverlay(65);
     public static final OverlayAccess.Overlay CHICKEN_VARIANTS = new OverlayAccess.DataPackVersionOverlay(66);
@@ -63,6 +64,7 @@ public class Main {
         generator.registerOverlay(new OverlayAccess.DataPackVersionOverlay(46));//enchanted chance number provider changes
         generator.registerOverlay(new OverlayAccess.DataPackVersionOverlay(51));//sheep color handle change
         generator.registerOverlay(PALE_OAK);
+        generator.registerOverlay(PALE_GARDEN);
         generator.registerOverlay(PIG_VARIANTS);
         generator.registerOverlay(COW_VARIANTS);
         generator.registerOverlay(CHICKEN_VARIANTS);

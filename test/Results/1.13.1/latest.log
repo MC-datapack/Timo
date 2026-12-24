@@ -1,25 +1,25 @@
-[20:03:06] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[20:03:06] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[20:03:06] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
-[20:03:06] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[20:03:06] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[20:03:06] [main/INFO]: Loaded 0 recipes
-[20:03:06] [main/INFO]: Loaded 0 advancements
-[20:03:06] [Server thread/INFO]: Starting minecraft server version 1.13.1
-[20:03:06] [Server thread/INFO]: Loading properties
-[20:03:06] [Server thread/INFO]: Default game type: SURVIVAL
-[20:03:06] [Server thread/INFO]: Generating keypair
-[20:03:06] [Server thread/INFO]: Starting Minecraft server on *:25574
-[20:03:06] [Server thread/INFO]: Using default channel type
-[20:03:06] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[20:03:06] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[20:03:06] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[20:03:06] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[20:03:06] [Server thread/INFO]: Preparing level "world"
-[20:03:06] [Server thread/INFO]: Found new data pack file/1.13, loading it automatically
-[20:03:06] [Server thread/INFO]: Found new data pack vanilla, loading it automatically
-[20:03:06] [Server thread/INFO]: Reloading ResourceManager: Default, 1.13
-[20:03:06] [Server thread/ERROR]: Couldn't read item tag list timo:illegal from timo:tags/items/illegal.json in data pack 1.13
+[15:42:26] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[15:42:26] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[15:42:26] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[15:42:26] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[15:42:26] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[15:42:26] [main/INFO]: Loaded 0 recipes
+[15:42:26] [main/INFO]: Loaded 0 advancements
+[15:42:26] [Server thread/INFO]: Starting minecraft server version 1.13.1
+[15:42:26] [Server thread/INFO]: Loading properties
+[15:42:26] [Server thread/INFO]: Default game type: SURVIVAL
+[15:42:26] [Server thread/INFO]: Generating keypair
+[15:42:26] [Server thread/INFO]: Starting Minecraft server on *:25574
+[15:42:26] [Server thread/INFO]: Using default channel type
+[15:42:26] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:42:26] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[15:42:26] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:42:26] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:42:26] [Server thread/INFO]: Preparing level "world"
+[15:42:26] [Server thread/INFO]: Found new data pack file/1.13, loading it automatically
+[15:42:26] [Server thread/INFO]: Found new data pack vanilla, loading it automatically
+[15:42:26] [Server thread/INFO]: Reloading ResourceManager: Default, 1.13
+[15:42:27] [Server thread/ERROR]: Couldn't read item tag list timo:illegal from timo:tags/items/illegal.json in data pack 1.13
 com.google.gson.JsonParseException: Unknown value 'minecraft:budding_amethyst'
 	at wz$a.a(SourceFile:149) ~[server.jar:?]
 	at xa.a(SourceFile:102) [server.jar:?]
@@ -32,7 +32,7 @@ com.google.gson.JsonParseException: Unknown value 'minecraft:budding_amethyst'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Couldn't read item tag list timo:spawn_eggs from timo:tags/items/spawn_eggs.json in data pack 1.13
+[15:42:27] [Server thread/ERROR]: Couldn't read item tag list timo:spawn_eggs from timo:tags/items/spawn_eggs.json in data pack 1.13
 com.google.gson.JsonParseException: Unknown value 'minecraft:cat_spawn_egg'
 	at wz$a.a(SourceFile:149) ~[server.jar:?]
 	at xa.a(SourceFile:102) [server.jar:?]
@@ -45,7 +45,7 @@ com.google.gson.JsonParseException: Unknown value 'minecraft:cat_spawn_egg'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:bedrock
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:bedrock
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -57,7 +57,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:black_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:black_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -69,7 +69,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:blaze_rods
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:blaze_rods
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -81,7 +81,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:blue_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:blue_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -93,7 +93,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:bone
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:bone
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -105,7 +105,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:bread
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:bread
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -117,7 +117,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:brown_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:brown_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -129,7 +129,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:brown_dye
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:brown_dye
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -141,7 +141,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:cactus
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:cactus
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -153,7 +153,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:chain
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:chain
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -165,7 +165,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:creeper_head
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:creeper_head
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -177,7 +177,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:cyan_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:cyan_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -189,7 +189,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:dragon_head
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:dragon_head
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -201,7 +201,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:dye
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:dye
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smelting'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -213,7 +213,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:enchanted_golden_apple
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:enchanted_golden_apple
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smelting'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -225,7 +225,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:gray_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:gray_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -237,7 +237,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:green_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:green_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -249,7 +249,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:green_dye
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:green_dye
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -261,7 +261,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:ice
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:ice
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -273,7 +273,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:ice_smelting
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:ice_smelting
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smelting'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -285,7 +285,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:light_blue_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:light_blue_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -297,7 +297,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:light_gray_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:light_gray_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -309,7 +309,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:lime_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:lime_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -321,7 +321,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:magenta_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:magenta_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -333,7 +333,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:orange_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:orange_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -345,7 +345,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:paper
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:paper
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -357,7 +357,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:piglin_head
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:piglin_head
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -369,7 +369,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:06] [Server thread/ERROR]: Parsing error loading recipe timo:pink_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:pink_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -381,7 +381,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:piston
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:piston
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -393,7 +393,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:player_head
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:player_head
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -405,7 +405,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:red_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:red_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -417,7 +417,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:sea_pickle
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:sea_pickle
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -429,7 +429,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:shulker
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:shulker
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -441,7 +441,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:skeleton_skull
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:skeleton_skull
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -453,7 +453,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/bat
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/bat
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -465,7 +465,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/blaze
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/blaze
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -477,7 +477,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/cat
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/cat
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -489,7 +489,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/cave_spider
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/cave_spider
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -501,7 +501,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/chicken
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/chicken
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -513,7 +513,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/cod
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/cod
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -525,7 +525,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/cow
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/cow
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -537,7 +537,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/creeper
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/creeper
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -549,7 +549,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/dolphin
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/dolphin
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -561,7 +561,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/donkey
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/donkey
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -573,7 +573,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/drowned
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/drowned
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -585,7 +585,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/elder_guardian
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/elder_guardian
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -597,7 +597,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/ender_dragon
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/ender_dragon
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -609,7 +609,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/enderman
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/enderman
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -621,7 +621,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/endermite
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/endermite
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -633,7 +633,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/evoker
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/evoker
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -645,7 +645,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/ghast
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/ghast
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -657,7 +657,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/guardian
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/guardian
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -669,7 +669,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/horse
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/horse
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -681,7 +681,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/husk
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/husk
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -693,7 +693,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/iron_golem
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/iron_golem
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -705,7 +705,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/llama
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/llama
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -717,7 +717,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/magma_cube
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/magma_cube
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -729,7 +729,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/mooshroom
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/mooshroom
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -741,7 +741,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/mule
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/mule
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -753,7 +753,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/ocelot
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/ocelot
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -765,7 +765,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/parrot
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/parrot
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -777,7 +777,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/phantom
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/phantom
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -789,7 +789,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/pig
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/pig
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -801,7 +801,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/polar_bear
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/polar_bear
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -813,7 +813,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/pufferfish
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/pufferfish
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -825,7 +825,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/rabbit
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/rabbit
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -837,7 +837,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/salmon
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/salmon
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -849,7 +849,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/sheep
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/sheep
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -861,7 +861,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/shulker
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/shulker
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -873,7 +873,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/silverfish
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/silverfish
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -885,7 +885,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/skeleton
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/skeleton
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -897,7 +897,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/skeleton_horse
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/skeleton_horse
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -909,7 +909,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/slime
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/slime
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -921,7 +921,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/snow_golem
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/snow_golem
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -933,7 +933,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/spider
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/spider
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -945,7 +945,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/squid
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/squid
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -957,7 +957,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/stray
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/stray
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -969,7 +969,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/tropcial_fish
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/tropcial_fish
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -981,7 +981,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/turtle
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/turtle
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -993,7 +993,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/vex
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/vex
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1005,7 +1005,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/villager
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/villager
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1017,7 +1017,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/vindicator
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/vindicator
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1029,7 +1029,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/witch
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/witch
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1041,7 +1041,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/wither
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/wither
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1053,7 +1053,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/wither_skeleton
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/wither_skeleton
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1065,7 +1065,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/wolf
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/wolf
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1077,7 +1077,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/zombie
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/zombie
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1089,7 +1089,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/zombie_horse
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/zombie_horse
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1101,7 +1101,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/zombie_villager
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/zombie_villager
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1113,7 +1113,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/zombified_piglin
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/zombified_piglin
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1125,7 +1125,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:terracotta
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:terracotta
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shaped'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1137,7 +1137,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/blue_ice
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/blue_ice
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1149,7 +1149,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_axe
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_axe
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1161,7 +1161,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_boots
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_boots
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1173,7 +1173,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_chestplate
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_chestplate
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1185,7 +1185,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_helmet
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_helmet
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1197,7 +1197,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_horse_armor
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_horse_armor
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1209,7 +1209,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_leggings
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_leggings
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1221,7 +1221,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_shovel
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_shovel
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1233,7 +1233,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_sword
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/diamond_sword
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1245,7 +1245,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_axe
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_axe
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1257,7 +1257,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_boots
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_boots
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1269,7 +1269,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_chestplate
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_chestplate
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1281,7 +1281,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_helmet
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_helmet
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1293,7 +1293,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_horse_armor
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_horse_armor
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1305,7 +1305,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_leggings
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_leggings
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1317,7 +1317,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_shovel
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_shovel
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1329,7 +1329,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_sword
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/golden_sword
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1341,7 +1341,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_axe
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_axe
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1353,7 +1353,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_boots
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_boots
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1365,7 +1365,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_chestplate
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_chestplate
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1377,7 +1377,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_helmet
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_helmet
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1389,7 +1389,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_horse_armor
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_horse_armor
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1401,7 +1401,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_leggings
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_leggings
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1413,7 +1413,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_shovel
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_shovel
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1425,7 +1425,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_sword
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/iron_sword
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1437,7 +1437,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/leather_boots
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/leather_boots
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1449,7 +1449,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/leather_chestplate
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/leather_chestplate
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1461,7 +1461,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/leather_helmet
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/leather_helmet
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1473,7 +1473,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/leather_horse_armor
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/leather_horse_armor
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1485,7 +1485,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/leather_leggings
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/leather_leggings
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1497,7 +1497,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/nether_wart
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/nether_wart
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1509,7 +1509,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/packed_ice
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/packed_ice
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1521,7 +1521,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/quartz
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/quartz
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1533,7 +1533,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/wool
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:unpack/wool
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1545,7 +1545,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:water_bucket
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:water_bucket
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1557,7 +1557,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:white_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:white_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1569,7 +1569,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:whiter_skeleton_skull
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:whiter_skeleton_skull
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1581,7 +1581,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:yellow_concrete_powder
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:yellow_concrete_powder
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:crafting_shapeless'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1593,7 +1593,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Parsing error loading recipe timo:zombie_head
+[15:42:27] [Server thread/ERROR]: Parsing error loading recipe timo:zombie_head
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at avm.a(SourceFile:47) ~[server.jar:?]
 	at avk.a(SourceFile:52) [server.jar:?]
@@ -1605,8 +1605,8 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/INFO]: Loaded 524 recipes
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:blocks/spawner from minecraft:loot_tables/blocks/spawner.json
+[15:42:27] [Server thread/INFO]: Loaded 524 recipes
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:blocks/spawner from minecraft:loot_tables/blocks/spawner.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -1643,7 +1643,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/abandoned_mineshaft from minecraft:loot_tables/chests/abandoned_mineshaft.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/abandoned_mineshaft from minecraft:loot_tables/chests/abandoned_mineshaft.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -1680,7 +1680,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/buried_treasure from minecraft:loot_tables/chests/buried_treasure.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/buried_treasure from minecraft:loot_tables/chests/buried_treasure.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -1717,7 +1717,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/desert_pyramid from minecraft:loot_tables/chests/desert_pyramid.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/desert_pyramid from minecraft:loot_tables/chests/desert_pyramid.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -1754,7 +1754,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/end_city_treasure from minecraft:loot_tables/chests/end_city_treasure.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/end_city_treasure from minecraft:loot_tables/chests/end_city_treasure.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -1791,7 +1791,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/igloo_chest from minecraft:loot_tables/chests/igloo_chest.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/igloo_chest from minecraft:loot_tables/chests/igloo_chest.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -1828,7 +1828,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/jungle_temple from minecraft:loot_tables/chests/jungle_temple.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/jungle_temple from minecraft:loot_tables/chests/jungle_temple.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -1865,7 +1865,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/jungle_temple_dispenser from minecraft:loot_tables/chests/jungle_temple_dispenser.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/jungle_temple_dispenser from minecraft:loot_tables/chests/jungle_temple_dispenser.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -1902,7 +1902,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/nether_bridge from minecraft:loot_tables/chests/nether_bridge.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/nether_bridge from minecraft:loot_tables/chests/nether_bridge.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -1939,7 +1939,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/shipwreck_map from minecraft:loot_tables/chests/shipwreck_map.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/shipwreck_map from minecraft:loot_tables/chests/shipwreck_map.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -1976,7 +1976,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/shipwreck_supply from minecraft:loot_tables/chests/shipwreck_supply.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/shipwreck_supply from minecraft:loot_tables/chests/shipwreck_supply.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2013,7 +2013,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/shipwreck_treasure from minecraft:loot_tables/chests/shipwreck_treasure.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/shipwreck_treasure from minecraft:loot_tables/chests/shipwreck_treasure.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2050,7 +2050,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/simple_dungeon from minecraft:loot_tables/chests/simple_dungeon.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/simple_dungeon from minecraft:loot_tables/chests/simple_dungeon.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2087,7 +2087,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/spawn_bonus_chest from minecraft:loot_tables/chests/spawn_bonus_chest.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/spawn_bonus_chest from minecraft:loot_tables/chests/spawn_bonus_chest.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2124,7 +2124,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/stronghold_corridor from minecraft:loot_tables/chests/stronghold_corridor.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/stronghold_corridor from minecraft:loot_tables/chests/stronghold_corridor.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2161,7 +2161,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/stronghold_crossing from minecraft:loot_tables/chests/stronghold_crossing.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/stronghold_crossing from minecraft:loot_tables/chests/stronghold_crossing.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2198,7 +2198,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/stronghold_library from minecraft:loot_tables/chests/stronghold_library.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/stronghold_library from minecraft:loot_tables/chests/stronghold_library.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2235,7 +2235,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/underwater_ruin_big from minecraft:loot_tables/chests/underwater_ruin_big.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/underwater_ruin_big from minecraft:loot_tables/chests/underwater_ruin_big.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2272,7 +2272,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/underwater_ruin_small from minecraft:loot_tables/chests/underwater_ruin_small.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/underwater_ruin_small from minecraft:loot_tables/chests/underwater_ruin_small.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2309,7 +2309,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/woodland_mansion from minecraft:loot_tables/chests/woodland_mansion.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/woodland_mansion from minecraft:loot_tables/chests/woodland_mansion.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2346,7 +2346,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/bat from minecraft:loot_tables/entities/bat.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/bat from minecraft:loot_tables/entities/bat.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2383,7 +2383,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/blaze from minecraft:loot_tables/entities/blaze.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/blaze from minecraft:loot_tables/entities/blaze.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2420,7 +2420,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cat from minecraft:loot_tables/entities/cat.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cat from minecraft:loot_tables/entities/cat.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...2}])
 	at xj.m(SourceFile:398) ~[server.jar:?]
 	at cdk$a.a(SourceFile:79) ~[server.jar:?]
@@ -2468,7 +2468,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cave_spider from minecraft:loot_tables/entities/cave_spider.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cave_spider from minecraft:loot_tables/entities/cave_spider.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2505,7 +2505,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/chicken from minecraft:loot_tables/entities/chicken.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/chicken from minecraft:loot_tables/entities/chicken.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2542,7 +2542,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cod from minecraft:loot_tables/entities/cod.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cod from minecraft:loot_tables/entities/cod.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2579,7 +2579,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cow from minecraft:loot_tables/entities/cow.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cow from minecraft:loot_tables/entities/cow.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2616,7 +2616,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/creeper from minecraft:loot_tables/entities/creeper.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/creeper from minecraft:loot_tables/entities/creeper.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2653,7 +2653,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/dolphin from minecraft:loot_tables/entities/dolphin.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/dolphin from minecraft:loot_tables/entities/dolphin.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2690,7 +2690,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/donkey from minecraft:loot_tables/entities/donkey.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/donkey from minecraft:loot_tables/entities/donkey.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2727,7 +2727,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/drowned from minecraft:loot_tables/entities/drowned.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/drowned from minecraft:loot_tables/entities/drowned.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2764,7 +2764,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/elder_guardian from minecraft:loot_tables/entities/elder_guardian.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/elder_guardian from minecraft:loot_tables/entities/elder_guardian.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2801,7 +2801,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/ender_dragon from minecraft:loot_tables/entities/ender_dragon.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/ender_dragon from minecraft:loot_tables/entities/ender_dragon.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2838,7 +2838,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/enderman from minecraft:loot_tables/entities/enderman.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/enderman from minecraft:loot_tables/entities/enderman.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2875,7 +2875,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/endermite from minecraft:loot_tables/entities/endermite.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/endermite from minecraft:loot_tables/entities/endermite.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2912,7 +2912,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/evoker from minecraft:loot_tables/entities/evoker.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/evoker from minecraft:loot_tables/entities/evoker.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2949,7 +2949,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/ghast from minecraft:loot_tables/entities/ghast.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/ghast from minecraft:loot_tables/entities/ghast.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -2986,7 +2986,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/horse from minecraft:loot_tables/entities/horse.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/horse from minecraft:loot_tables/entities/horse.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at xj.m(SourceFile:398) ~[server.jar:?]
 	at cdk$a.a(SourceFile:79) ~[server.jar:?]
@@ -3034,7 +3034,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/husk from minecraft:loot_tables/entities/husk.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/husk from minecraft:loot_tables/entities/husk.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3071,7 +3071,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/illusioner from minecraft:loot_tables/entities/illusioner.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/illusioner from minecraft:loot_tables/entities/illusioner.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3108,7 +3108,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/iron_golem from minecraft:loot_tables/entities/iron_golem.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/iron_golem from minecraft:loot_tables/entities/iron_golem.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3145,7 +3145,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/llama from minecraft:loot_tables/entities/llama.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/llama from minecraft:loot_tables/entities/llama.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...2}])
 	at xj.m(SourceFile:398) ~[server.jar:?]
 	at cdk$a.a(SourceFile:79) ~[server.jar:?]
@@ -3193,7 +3193,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/magma_cube from minecraft:loot_tables/entities/magma_cube.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/magma_cube from minecraft:loot_tables/entities/magma_cube.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3230,7 +3230,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/mule from minecraft:loot_tables/entities/mule.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/mule from minecraft:loot_tables/entities/mule.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3267,7 +3267,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/mushroom_cow from minecraft:loot_tables/entities/mushroom_cow.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/mushroom_cow from minecraft:loot_tables/entities/mushroom_cow.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:alternatives'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3304,7 +3304,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:alternat
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/ocelot from minecraft:loot_tables/entities/ocelot.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/ocelot from minecraft:loot_tables/entities/ocelot.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3341,7 +3341,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/parrot from minecraft:loot_tables/entities/parrot.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/parrot from minecraft:loot_tables/entities/parrot.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...2}])
 	at xj.m(SourceFile:398) ~[server.jar:?]
 	at cdk$a.a(SourceFile:79) ~[server.jar:?]
@@ -3389,7 +3389,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/phantom from minecraft:loot_tables/entities/phantom.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/phantom from minecraft:loot_tables/entities/phantom.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3426,7 +3426,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/pig from minecraft:loot_tables/entities/pig.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/pig from minecraft:loot_tables/entities/pig.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3463,7 +3463,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/polar_bear from minecraft:loot_tables/entities/polar_bear.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/polar_bear from minecraft:loot_tables/entities/polar_bear.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3500,7 +3500,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/pufferfish from minecraft:loot_tables/entities/pufferfish.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/pufferfish from minecraft:loot_tables/entities/pufferfish.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3537,7 +3537,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/rabbit from minecraft:loot_tables/entities/rabbit.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/rabbit from minecraft:loot_tables/entities/rabbit.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:alternatives'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3574,7 +3574,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:alternat
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/salmon from minecraft:loot_tables/entities/salmon.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/salmon from minecraft:loot_tables/entities/salmon.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3611,7 +3611,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/black from minecraft:loot_tables/entities/sheep/black.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/black from minecraft:loot_tables/entities/sheep/black.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3648,7 +3648,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/blue from minecraft:loot_tables/entities/sheep/blue.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/blue from minecraft:loot_tables/entities/sheep/blue.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3685,7 +3685,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/brown from minecraft:loot_tables/entities/sheep/brown.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/brown from minecraft:loot_tables/entities/sheep/brown.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3722,7 +3722,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/cyan from minecraft:loot_tables/entities/sheep/cyan.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/cyan from minecraft:loot_tables/entities/sheep/cyan.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3759,7 +3759,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/gray from minecraft:loot_tables/entities/sheep/gray.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/gray from minecraft:loot_tables/entities/sheep/gray.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3796,7 +3796,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/green from minecraft:loot_tables/entities/sheep/green.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/green from minecraft:loot_tables/entities/sheep/green.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3833,7 +3833,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/jeb_sheep from minecraft:loot_tables/entities/sheep/jeb_sheep.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/jeb_sheep from minecraft:loot_tables/entities/sheep/jeb_sheep.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3870,7 +3870,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/light_blue from minecraft:loot_tables/entities/sheep/light_blue.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/light_blue from minecraft:loot_tables/entities/sheep/light_blue.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3907,7 +3907,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/light_gray from minecraft:loot_tables/entities/sheep/light_gray.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/light_gray from minecraft:loot_tables/entities/sheep/light_gray.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3944,7 +3944,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/lime from minecraft:loot_tables/entities/sheep/lime.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/lime from minecraft:loot_tables/entities/sheep/lime.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -3981,7 +3981,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/magenta from minecraft:loot_tables/entities/sheep/magenta.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/magenta from minecraft:loot_tables/entities/sheep/magenta.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4018,7 +4018,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/orange from minecraft:loot_tables/entities/sheep/orange.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/orange from minecraft:loot_tables/entities/sheep/orange.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4055,7 +4055,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/pink from minecraft:loot_tables/entities/sheep/pink.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/pink from minecraft:loot_tables/entities/sheep/pink.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4092,7 +4092,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/purple from minecraft:loot_tables/entities/sheep/purple.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/purple from minecraft:loot_tables/entities/sheep/purple.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4129,7 +4129,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/red from minecraft:loot_tables/entities/sheep/red.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/red from minecraft:loot_tables/entities/sheep/red.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4166,7 +4166,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/white from minecraft:loot_tables/entities/sheep/white.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/white from minecraft:loot_tables/entities/sheep/white.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4203,7 +4203,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/yellow from minecraft:loot_tables/entities/sheep/yellow.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/yellow from minecraft:loot_tables/entities/sheep/yellow.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4240,7 +4240,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/shulker from minecraft:loot_tables/entities/shulker.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/shulker from minecraft:loot_tables/entities/shulker.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4277,7 +4277,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/silverfish from minecraft:loot_tables/entities/silverfish.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/silverfish from minecraft:loot_tables/entities/silverfish.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4314,7 +4314,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/skeleton_horse from minecraft:loot_tables/entities/skeleton_horse.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/skeleton_horse from minecraft:loot_tables/entities/skeleton_horse.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4351,7 +4351,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/slime from minecraft:loot_tables/entities/slime.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/slime from minecraft:loot_tables/entities/slime.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4388,7 +4388,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/snow_golem from minecraft:loot_tables/entities/snow_golem.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/snow_golem from minecraft:loot_tables/entities/snow_golem.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4425,7 +4425,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/spider from minecraft:loot_tables/entities/spider.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/spider from minecraft:loot_tables/entities/spider.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4462,7 +4462,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/squid from minecraft:loot_tables/entities/squid.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/squid from minecraft:loot_tables/entities/squid.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4499,7 +4499,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/stray from minecraft:loot_tables/entities/stray.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/stray from minecraft:loot_tables/entities/stray.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4536,7 +4536,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/tropical_fish from minecraft:loot_tables/entities/tropical_fish.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/tropical_fish from minecraft:loot_tables/entities/tropical_fish.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4573,7 +4573,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/turtle from minecraft:loot_tables/entities/turtle.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/turtle from minecraft:loot_tables/entities/turtle.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4610,7 +4610,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/vex from minecraft:loot_tables/entities/vex.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/vex from minecraft:loot_tables/entities/vex.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4647,7 +4647,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/villager from minecraft:loot_tables/entities/villager.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/villager from minecraft:loot_tables/entities/villager.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:alternatives'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4684,7 +4684,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:alternat
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/vindicator from minecraft:loot_tables/entities/vindicator.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/vindicator from minecraft:loot_tables/entities/vindicator.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4721,7 +4721,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/witch from minecraft:loot_tables/entities/witch.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/witch from minecraft:loot_tables/entities/witch.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4758,7 +4758,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/wither from minecraft:loot_tables/entities/wither.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/wither from minecraft:loot_tables/entities/wither.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4795,7 +4795,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/wolf from minecraft:loot_tables/entities/wolf.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/wolf from minecraft:loot_tables/entities/wolf.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:alternatives'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4832,7 +4832,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:alternat
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/zombie_horse from minecraft:loot_tables/entities/zombie_horse.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/zombie_horse from minecraft:loot_tables/entities/zombie_horse.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4869,7 +4869,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/zombie_pigman from minecraft:loot_tables/entities/zombie_pigman.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/zombie_pigman from minecraft:loot_tables/entities/zombie_pigman.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4906,7 +4906,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/zombie_villager from minecraft:loot_tables/entities/zombie_villager.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/zombie_villager from minecraft:loot_tables/entities/zombie_villager.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:alternatives'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4943,7 +4943,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:alternat
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:gameplay/fishing from minecraft:loot_tables/gameplay/fishing.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:gameplay/fishing from minecraft:loot_tables/gameplay/fishing.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:loot_table'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -4980,7 +4980,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:loot_tab
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:gameplay/fishing/fish from minecraft:loot_tables/gameplay/fishing/fish.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:gameplay/fishing/fish from minecraft:loot_tables/gameplay/fishing/fish.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -5017,7 +5017,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:gameplay/fishing/junk from minecraft:loot_tables/gameplay/fishing/junk.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:gameplay/fishing/junk from minecraft:loot_tables/gameplay/fishing/junk.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -5054,7 +5054,7 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/ERROR]: Couldn't read loot table minecraft:gameplay/fishing/treasure from minecraft:loot_tables/gameplay/fishing/treasure.json
+[15:42:27] [Server thread/ERROR]: Couldn't read loot table minecraft:gameplay/fishing/treasure from minecraft:loot_tables/gameplay/fishing/treasure.json
 com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at cco$a.a(SourceFile:59) ~[server.jar:?]
 	at cco$a.deserialize(SourceFile:37) ~[server.jar:?]
@@ -5091,102 +5091,102 @@ com.google.gson.JsonSyntaxException: Unknown loot entry type 'minecraft:item'
 	at so.d(SourceFile:251) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:566) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:03:07] [Server thread/INFO]: Loaded 7 custom command functions
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/creeper_head: Unknown item tag 'minecraft:skulls'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/dragon_head: Unknown item tag 'minecraft:skulls'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/piglin_head: Unknown item tag 'minecraft:skulls'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/player_head: Unknown item tag 'minecraft:skulls'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/skeleton_skull: Unknown item tag 'minecraft:skulls'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/llama: Unknown item tag 'minecraft:wool_carpets'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/shulker: Unknown item tag 'minecraft:skulls'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/wolf: Unknown item tag 'minecraft:wolf_food'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/terracotta: Unknown item tag 'minecraft:terracotta'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/whiter_skeleton_skull: Unknown item tag 'minecraft:skulls'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/zombie_head: Unknown item tag 'minecraft:skulls'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/illegal: Unknown item tag 'timo:illegal'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/illegal/spawn_egg: Unknown item tag 'timo:spawn_eggs'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.10: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.11: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.4: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.5: Unknown item tag 'minecraft:stone_buttons'
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.6: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.8: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/a1.0.13: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/a1.0.3: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/a1.0.8: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/b1.8: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/b1.9pre6: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/c0.0.24st: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/c0.0.27st: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:03:08] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/inf20100607: Expected item to be an item, was unknown string 'minecraft:oak_sign'
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre4: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre3, display=u@79f6c547, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={end=q@79135839}, requirements=[[end]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre3: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre2, display=u@1cecc063, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={potion=q@7fdd9157}, requirements=[[potion]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre2: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre, display=u@53235c6f, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={blaze_powder=q@40e72875, glass_bottle=q@71dde690, spider_eye=q@6b06c7b7, magma_cream=q@228f2e9c, fermented_spider_eye=q@5bd20e38}, requirements=[[blaze_powder], [glass_bottle], [spider_eye], [magma_cream], [fermented_spider_eye]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre: Task Advancement{parentId=timo:tab_timo/legacy/b1.8, display=u@3bdaba65, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={location=q@6f2d5b43}, requirements=[[location]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.11: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.8, display=u@185b4762, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={bricks=q@1da9f069, paper=q@67d907f5, bookshelf=q@7767779e, sugar_cane=q@35c54e47, book=q@67bdca2e, clay_ball=q@48f49f83, brick=q@463ca84, clay=q@1b4b0b39}, requirements=[[bricks], [paper], [bookshelf], [sugar_cane], [book], [clay_ball], [brick], [clay]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.5: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.4, display=u@7f0c0a51, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={ball=q@5d266483, block=q@430313ea}, requirements=[[ball], [block]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.6: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.5, display=u@154389e8, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={cactus=q@65680643, boat=q@44a74a0}, requirements=[[cactus], [boat]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.4: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.3, display=u@131c58e3, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={ice=q@987784c}, requirements=[[ice]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.14: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.13, display=u@274e2a82, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={jukebox=q@15b9733f, music_disc_13=q@59b6259d, furnace_minecart=q@2a7ed685, music_disc_cat=q@7c32e372, chest_minecart=q@224c5740}, requirements=[[jukebox], [music_disc_13], [furnace_minecart], [music_disc_cat], [chest_minecart]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.17: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.14, display=u@7e07feff, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={fence=q@2578d223}, requirements=[[fence]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.2.0: Task Advancement{parentId=timo:tab_timo/legacy/a1.1.1, display=u@1499beb3, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={nether=q@77938fc9, soul_sand=q@79b7cb7, glowstone_dust=q@10b3e981, cooked_cod=q@4986b102, cod=q@2280823c, netherrack=q@7e223c1f, clock=q@71d23dbb, glowstone=q@d208c22}, requirements=[[nether], [soul_sand], [glowstone_dust], [cooked_cod], [cod], [netherrack], [clock], [glowstone]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.1.0: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.17, display=u@47294957, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={compass=q@3fb5483d}, requirements=[[compass]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.1.1: Task Advancement{parentId=timo:tab_timo/legacy/a1.1.0, display=u@586760b7, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={fishing_rod=q@4d863f26}, requirements=[[fishing_rod]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/inf20100629: Task Advancement{parentId=timo:tab_timo/legacy/inf20100625-2, display=u@70846ae1, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={oak=q@c8704d8, cobble=q@1efef9d3}, requirements=[[oak], [cobble]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/inf20100611: Task Advancement{parentId=timo:tab_timo/legacy/inf20100607, display=u@2d9ddd15, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@4b3152c}, criteria={requirement=q@7be41ab4}, requirements=[[requirement]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/inf20100615: Task Advancement{parentId=timo:tab_timo/legacy/inf20100611, display=u@44d1ebc4, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={lava=q@1f3b6850, water=q@8293af8, empty=q@6c6627cd}, requirements=[[lava], [water], [empty]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/inf20100618: Task Advancement{parentId=timo:tab_timo/legacy/inf20100615, display=u@4bc13101, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={minecart=q@571a1410, rail=q@7284defb}, requirements=[[minecart], [rail]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/inf20100625-2: Task Advancement{parentId=timo:tab_timo/legacy/inf20100618, display=u@3365872e, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={spawner=q@34d03b8c}, requirements=[[spawner]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.7: Task Advancement{parentId=timo:tab_timo/legacy/1.6, display=u@4554cb26, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={dark_forest=q@706d945b, savanna=q@796f3a97}, requirements=[[dark_forest], [savanna]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/c0.0.26st: Task Advancement{parentId=timo:tab_timo/legacy/c0.0.24st, display=u@67422049, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={tnt=q@5c5dc4f9}, requirements=[[tnt]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.9: Task Advancement{parentId=timo:tab_timo/legacy/1.8, display=u@2adbde42, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={ender_dragon=q@1813adec, elytra=q@5e165776}, requirements=[[ender_dragon], [elytra]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/illegal/spawner: Task Advancement{parentId=timo:tab_timo/illegal, display=u@7042c2e0, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={item=q@23289ed4}, requirements=[[item]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/illegal/bedrock: Task Advancement{parentId=timo:tab_timo/illegal, display=u@dba2654, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={item=q@6a03c709}, requirements=[[item]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.13: Task Advancement{parentId=timo:tab_timo/legacy/1.12, display=u@54fd1a58, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={heart_of_the_sea=q@20b2a441}, requirements=[[heart_of_the_sea]]}
-[20:03:08] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.12: Task Advancement{parentId=timo:tab_timo/legacy/1.11, display=u@41f54412, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@31e83987}, criteria={concrete=q@74d070c1, concrete_powder=q@575fc3a0, glazed_terracotta=q@1f808039}, requirements=[[concrete], [concrete_powder], [glazed_terracotta]]}
-[20:03:08] [Server thread/INFO]: Loaded 724 advancements
-[20:03:09] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
-[20:03:10] [Server thread/INFO]: Preparing spawn area: 0%
-[20:03:10] [Server thread/INFO]: Preparing spawn area: 4%
-[20:03:11] [Server thread/INFO]: Preparing spawn area: 8%
-[20:03:11] [Server thread/INFO]: Preparing spawn area: 12%
-[20:03:11] [Server thread/INFO]: Preparing spawn area: 16%
-[20:03:11] [Server thread/INFO]: Preparing spawn area: 20%
-[20:03:11] [Server thread/INFO]: Preparing spawn area: 24%
-[20:03:12] [Server thread/INFO]: Preparing spawn area: 28%
-[20:03:12] [Server thread/INFO]: Preparing spawn area: 32%
-[20:03:12] [Server thread/INFO]: Preparing spawn area: 36%
-[20:03:12] [Server thread/INFO]: Preparing spawn area: 40%
-[20:03:12] [Server thread/INFO]: Preparing spawn area: 44%
-[20:03:12] [Server thread/INFO]: Preparing spawn area: 48%
-[20:03:13] [Server thread/INFO]: Preparing spawn area: 52%
-[20:03:13] [Server thread/INFO]: Preparing spawn area: 56%
-[20:03:13] [Server thread/INFO]: Preparing spawn area: 60%
-[20:03:13] [Server thread/INFO]: Preparing spawn area: 64%
-[20:03:13] [Server thread/INFO]: Preparing spawn area: 68%
-[20:03:14] [Server thread/INFO]: Preparing spawn area: 72%
-[20:03:14] [Server thread/INFO]: Preparing spawn area: 76%
-[20:03:14] [Server thread/INFO]: Preparing spawn area: 80%
-[20:03:14] [Server thread/INFO]: Preparing spawn area: 84%
-[20:03:14] [Server thread/INFO]: Preparing spawn area: 88%
-[20:03:15] [Server thread/INFO]: Preparing spawn area: 92%
-[20:03:15] [Server thread/INFO]: Preparing spawn area: 96%
-[20:03:15] [Server thread/INFO]: Preparing spawn area: 100%
-[20:03:15] [Server thread/INFO]: Time elapsed: 5755 ms
-[20:03:15] [Server thread/INFO]: Done (9.108s)! For help, type "help"
-[20:03:17] [Server thread/INFO]: Saving the game (this may take a moment!)
-[20:03:18] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[20:03:18] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[20:03:18] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[20:03:18] [Server thread/INFO]: Saved the game
-[20:03:20] [Server thread/INFO]: Stopping the server
-[20:03:20] [Server thread/INFO]: Stopping server
-[20:03:20] [Server thread/INFO]: Saving players
-[20:03:20] [Server thread/INFO]: Saving worlds
-[20:03:20] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:overworld
-[20:03:20] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:the_end
-[20:03:20] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:the_nether
-[20:03:20] [Server Shutdown Thread/INFO]: Stopping server
-[20:03:20] [Server Shutdown Thread/INFO]: Saving players
-[20:03:20] [Server Shutdown Thread/INFO]: Saving worlds
-[20:03:20] [Server Shutdown Thread/INFO]: Saving chunks for level 'world'/minecraft:overworld
+[15:42:27] [Server thread/INFO]: Loaded 7 custom command functions
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/creeper_head: Unknown item tag 'minecraft:skulls'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/dragon_head: Unknown item tag 'minecraft:skulls'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/piglin_head: Unknown item tag 'minecraft:skulls'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/player_head: Unknown item tag 'minecraft:skulls'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/skeleton_skull: Unknown item tag 'minecraft:skulls'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/llama: Unknown item tag 'minecraft:wool_carpets'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/shulker: Unknown item tag 'minecraft:skulls'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/wolf: Unknown item tag 'minecraft:wolf_food'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/terracotta: Unknown item tag 'minecraft:terracotta'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/whiter_skeleton_skull: Unknown item tag 'minecraft:skulls'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/zombie_head: Unknown item tag 'minecraft:skulls'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/illegal: Unknown item tag 'timo:illegal'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/illegal/spawn_egg: Unknown item tag 'timo:spawn_eggs'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.10: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.11: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.4: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.5: Unknown item tag 'minecraft:stone_buttons'
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.6: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.8: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/a1.0.13: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/a1.0.3: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/a1.0.8: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/b1.8: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/b1.9pre6: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/c0.0.24st: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/c0.0.27st: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:42:28] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/inf20100607: Expected item to be an item, was unknown string 'minecraft:oak_sign'
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre4: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre3, display=u@2d9a2985, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={end=q@47bdfadc}, requirements=[[end]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre3: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre2, display=u@2779d8aa, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={potion=q@f3aad83}, requirements=[[potion]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre2: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre, display=u@4cfb017b, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={blaze_powder=q@1677ebd2, glass_bottle=q@30759d7a, spider_eye=q@64006bd9, magma_cream=q@70644efb, fermented_spider_eye=q@5964025e}, requirements=[[blaze_powder], [glass_bottle], [spider_eye], [magma_cream], [fermented_spider_eye]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre: Task Advancement{parentId=timo:tab_timo/legacy/b1.8, display=u@244011e7, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={location=q@2471d091}, requirements=[[location]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.11: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.8, display=u@1fa2e413, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={bricks=q@357d5a2e, paper=q@4c5acf47, bookshelf=q@3fcd074d, sugar_cane=q@37c7fedb, book=q@68346e27, clay_ball=q@728ea491, brick=q@252e32e2, clay=q@2d9721ba}, requirements=[[bricks], [paper], [bookshelf], [sugar_cane], [book], [clay_ball], [brick], [clay]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.5: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.4, display=u@2f181070, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={ball=q@1a863567, block=q@1562a03d}, requirements=[[ball], [block]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.6: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.5, display=u@ed1fa7b, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={cactus=q@4369188b, boat=q@417f5036}, requirements=[[cactus], [boat]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.4: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.3, display=u@6833b55b, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={ice=q@2ac0ed78}, requirements=[[ice]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.14: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.13, display=u@63006efa, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={jukebox=q@4e06e4cf, music_disc_13=q@24a9d6a4, furnace_minecart=q@56777eb0, music_disc_cat=q@3660ad3a, chest_minecart=q@4fb907a5}, requirements=[[jukebox], [music_disc_13], [furnace_minecart], [music_disc_cat], [chest_minecart]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.17: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.14, display=u@461c6d8d, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={fence=q@70996b3e}, requirements=[[fence]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.2.0: Task Advancement{parentId=timo:tab_timo/legacy/a1.1.1, display=u@46ecee0c, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={nether=q@7d17bd74, soul_sand=q@b95a7a1, glowstone_dust=q@24bc3faf, cooked_cod=q@50129ba, cod=q@453dc873, netherrack=q@6333d7da, clock=q@26b7dd54, glowstone=q@2af77cc1}, requirements=[[nether], [soul_sand], [glowstone_dust], [cooked_cod], [cod], [netherrack], [clock], [glowstone]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.1.0: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.17, display=u@66376cd5, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={compass=q@201a84aa}, requirements=[[compass]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.1.1: Task Advancement{parentId=timo:tab_timo/legacy/a1.1.0, display=u@1ecc179e, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={fishing_rod=q@6a07ef39}, requirements=[[fishing_rod]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/inf20100629: Task Advancement{parentId=timo:tab_timo/legacy/inf20100625-2, display=u@13ef0f6e, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={oak=q@46c4440d, cobble=q@65fbb508}, requirements=[[oak], [cobble]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/inf20100611: Task Advancement{parentId=timo:tab_timo/legacy/inf20100607, display=u@33c2a186, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@6e3138f}, criteria={requirement=q@27f5a78a}, requirements=[[requirement]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/inf20100615: Task Advancement{parentId=timo:tab_timo/legacy/inf20100611, display=u@5ca603a2, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={lava=q@5665364b, water=q@48b0cba7, empty=q@32f50240}, requirements=[[lava], [water], [empty]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/inf20100618: Task Advancement{parentId=timo:tab_timo/legacy/inf20100615, display=u@3ed8f15d, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={minecart=q@4f51e0a6, rail=q@687e3d2b}, requirements=[[minecart], [rail]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/inf20100625-2: Task Advancement{parentId=timo:tab_timo/legacy/inf20100618, display=u@1a2d3e09, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={spawner=q@400aec44}, requirements=[[spawner]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.7: Task Advancement{parentId=timo:tab_timo/legacy/1.6, display=u@57b4a49d, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={dark_forest=q@404b0ae3, savanna=q@514ae82e}, requirements=[[dark_forest], [savanna]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/c0.0.26st: Task Advancement{parentId=timo:tab_timo/legacy/c0.0.24st, display=u@4914e65c, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={tnt=q@11b08b93}, requirements=[[tnt]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.9: Task Advancement{parentId=timo:tab_timo/legacy/1.8, display=u@47e40966, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={ender_dragon=q@521dfe1a, elytra=q@74ce0543}, requirements=[[ender_dragon], [elytra]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/illegal/spawner: Task Advancement{parentId=timo:tab_timo/illegal, display=u@62b21fa1, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={item=q@b8cdf4b}, requirements=[[item]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/illegal/bedrock: Task Advancement{parentId=timo:tab_timo/illegal, display=u@4218f21e, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={item=q@2f030b91}, requirements=[[item]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.13: Task Advancement{parentId=timo:tab_timo/legacy/1.12, display=u@49d10a3a, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={heart_of_the_sea=q@7eb9cf12}, requirements=[[heart_of_the_sea]]}
+[15:42:28] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.12: Task Advancement{parentId=timo:tab_timo/legacy/1.11, display=u@4ee6f674, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=br$a@7f919c94}, criteria={concrete=q@7e1761e5, concrete_powder=q@2b160b59, glazed_terracotta=q@19686f66}, requirements=[[concrete], [concrete_powder], [glazed_terracotta]]}
+[15:42:28] [Server thread/INFO]: Loaded 724 advancements
+[15:42:29] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[15:42:30] [Server thread/INFO]: Preparing spawn area: 0%
+[15:42:30] [Server thread/INFO]: Preparing spawn area: 4%
+[15:42:31] [Server thread/INFO]: Preparing spawn area: 8%
+[15:42:31] [Server thread/INFO]: Preparing spawn area: 12%
+[15:42:31] [Server thread/INFO]: Preparing spawn area: 16%
+[15:42:31] [Server thread/INFO]: Preparing spawn area: 20%
+[15:42:31] [Server thread/INFO]: Preparing spawn area: 24%
+[15:42:32] [Server thread/INFO]: Preparing spawn area: 28%
+[15:42:32] [Server thread/INFO]: Preparing spawn area: 32%
+[15:42:32] [Server thread/INFO]: Preparing spawn area: 36%
+[15:42:32] [Server thread/INFO]: Preparing spawn area: 40%
+[15:42:32] [Server thread/INFO]: Preparing spawn area: 44%
+[15:42:32] [Server thread/INFO]: Preparing spawn area: 48%
+[15:42:33] [Server thread/INFO]: Preparing spawn area: 52%
+[15:42:33] [Server thread/INFO]: Preparing spawn area: 56%
+[15:42:33] [Server thread/INFO]: Preparing spawn area: 60%
+[15:42:33] [Server thread/INFO]: Preparing spawn area: 64%
+[15:42:33] [Server thread/INFO]: Preparing spawn area: 68%
+[15:42:34] [Server thread/INFO]: Preparing spawn area: 72%
+[15:42:34] [Server thread/INFO]: Preparing spawn area: 76%
+[15:42:34] [Server thread/INFO]: Preparing spawn area: 80%
+[15:42:34] [Server thread/INFO]: Preparing spawn area: 84%
+[15:42:34] [Server thread/INFO]: Preparing spawn area: 88%
+[15:42:35] [Server thread/INFO]: Preparing spawn area: 92%
+[15:42:35] [Server thread/INFO]: Preparing spawn area: 96%
+[15:42:35] [Server thread/INFO]: Preparing spawn area: 100%
+[15:42:35] [Server thread/INFO]: Time elapsed: 6095 ms
+[15:42:35] [Server thread/INFO]: Done (8.730s)! For help, type "help"
+[15:42:35] [Server thread/INFO]: Saving the game (this may take a moment!)
+[15:42:37] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15:42:37] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:42:37] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:42:37] [Server thread/INFO]: Saved the game
+[15:42:38] [Server thread/INFO]: Stopping the server
+[15:42:38] [Server thread/INFO]: Stopping server
+[15:42:38] [Server thread/INFO]: Saving players
+[15:42:38] [Server thread/INFO]: Saving worlds
+[15:42:38] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:overworld
+[15:42:38] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:the_end
+[15:42:38] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:the_nether
+[15:42:39] [Server Shutdown Thread/INFO]: Stopping server
+[15:42:39] [Server Shutdown Thread/INFO]: Saving players
+[15:42:39] [Server Shutdown Thread/INFO]: Saving worlds
+[15:42:39] [Server Shutdown Thread/INFO]: Saving chunks for level 'world'/minecraft:overworld

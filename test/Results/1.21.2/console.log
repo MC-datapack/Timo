@@ -52,9 +52,9 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/M:/Datapacks/Timo-dev/test/_temp/1.21.2/libraries/org/joml/joml/1.10.5/joml-1.10.5.jar)
 WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-[20:15:11] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
-[20:15:11] [ServerMain/INFO]: Found new data pack file/1.20, loading it automatically
-[20:15:12] [ServerMain/ERROR]: Registry loading errors:
+[15:54:10] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[15:54:10] [ServerMain/INFO]: Found new data pack file/1.20, loading it automatically
+[15:54:11] [ServerMain/ERROR]: Registry loading errors:
 > Errors in registry minecraft:root:
 >> Errors in element minecraft:worldgen/biome:
 java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/biome]: [minecraft:pale_garden]
@@ -70,31 +70,8 @@ java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraf
 	at net.minecraft.server.Main.main(SourceFile:182)
 	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54)
 	at java.base/java.lang.Thread.run(Thread.java:1474)
-> Errors in registry minecraft:worldgen/biome:
->> Errors in element minecraft:pale_garden:
-java.lang.IllegalStateException: Failed to parse minecraft:worldgen/biome/pale_garden.json from pack file/1.20
-	at alu.a(SourceFile:296)
-	at alu$a.a(SourceFile:108)
-	at alu.a(SourceFile:166)
-	at alu.a(SourceFile:185)
-	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
-	at alu.a(SourceFile:185)
-	at alu.a(SourceFile:166)
-	at amx.a(SourceFile:41)
-	at net.minecraft.server.Main.a(SourceFile:184)
-	at ae.a(SourceFile:1073)
-	at ae.c(SourceFile:1067)
-	at net.minecraft.server.Main.main(SourceFile:182)
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54)
-	at java.base/java.lang.Thread.run(Thread.java:1474)
-Caused by: java.lang.IllegalStateException: Failed to get element ResourceKey[minecraft:sound_event / minecraft:]
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287)
-	at com.mojang.serialization.DataResult.getOrThrow(DataResult.java:81)
-	at alu.a(SourceFile:276)
-	at alu.a(SourceFile:294)
-	... 13 more
 
-[20:15:12] [ServerMain/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
+[15:54:11] [ServerMain/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
 java.util.concurrent.ExecutionException: z: Registry Loading
 	at java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345) ~[?:?]
 	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440) ~[?:?]

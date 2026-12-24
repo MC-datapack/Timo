@@ -1,23 +1,23 @@
-[20:04:15] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[20:04:15] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[20:04:15] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
-[20:04:15] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[20:04:15] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[20:04:15] [Server thread/INFO]: Starting minecraft server version 1.14.1
-[20:04:15] [Server thread/INFO]: Loading properties
-[20:04:15] [Server thread/INFO]: Default game type: SURVIVAL
-[20:04:15] [Server thread/INFO]: Generating keypair
-[20:04:15] [Server thread/INFO]: Starting Minecraft server on *:25571
-[20:04:15] [Server thread/INFO]: Using default channel type
-[20:04:15] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[20:04:15] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[20:04:15] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[20:04:15] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[20:04:15] [Server thread/INFO]: Preparing level "world"
-[20:04:15] [Server thread/INFO]: Found new data pack file/1.14, loading it automatically
-[20:04:15] [Server thread/INFO]: Found new data pack vanilla, loading it automatically
-[20:04:15] [Server thread/INFO]: Reloading ResourceManager: Default, 1.14
-[20:04:15] [Server-Worker-4/ERROR]: Couldn't read item tag list timo:illegal from timo:tags/items/illegal.json in data pack 1.14
+[15:43:31] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[15:43:31] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[15:43:31] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[15:43:31] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[15:43:31] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[15:43:31] [Server thread/INFO]: Starting minecraft server version 1.14.1
+[15:43:31] [Server thread/INFO]: Loading properties
+[15:43:31] [Server thread/INFO]: Default game type: SURVIVAL
+[15:43:31] [Server thread/INFO]: Generating keypair
+[15:43:32] [Server thread/INFO]: Starting Minecraft server on *:25571
+[15:43:32] [Server thread/INFO]: Using default channel type
+[15:43:32] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:43:32] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[15:43:32] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:43:32] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:43:32] [Server thread/INFO]: Preparing level "world"
+[15:43:32] [Server thread/INFO]: Found new data pack file/1.14, loading it automatically
+[15:43:32] [Server thread/INFO]: Found new data pack vanilla, loading it automatically
+[15:43:32] [Server thread/INFO]: Reloading ResourceManager: Default, 1.14
+[15:43:32] [Server-Worker-5/ERROR]: Couldn't read item tag list timo:illegal from timo:tags/items/illegal.json in data pack 1.14
 com.google.gson.JsonParseException: Unknown value 'minecraft:budding_amethyst'
 	at zb$a.c(SourceFile:145) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -29,7 +29,7 @@ com.google.gson.JsonParseException: Unknown value 'minecraft:budding_amethyst'
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:04:15] [Server-Worker-4/ERROR]: Couldn't read item tag list timo:spawn_eggs from timo:tags/items/spawn_eggs.json in data pack 1.14
+[15:43:32] [Server-Worker-5/ERROR]: Couldn't read item tag list timo:spawn_eggs from timo:tags/items/spawn_eggs.json in data pack 1.14
 com.google.gson.JsonParseException: Unknown value 'minecraft:ender_dragon_spawn_egg'
 	at zb$a.c(SourceFile:145) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -41,7 +41,7 @@ com.google.gson.JsonParseException: Unknown value 'minecraft:ender_dragon_spawn_
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) [?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) [?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:bedrock
+[15:43:32] [Server thread/ERROR]: Parsing error loading recipe timo:bedrock
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:netherite_block'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -70,7 +70,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:netherite_block'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:chain
+[15:43:32] [Server thread/ERROR]: Parsing error loading recipe timo:chain
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:chain'
 	at ben.c(SourceFile:233) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -96,7 +96,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:chain'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:cobble
+[15:43:32] [Server thread/ERROR]: Parsing error loading recipe timo:cobble
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:deepslate'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -134,7 +134,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:deepslate'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:creeper_head
+[15:43:32] [Server thread/ERROR]: Parsing error loading recipe timo:creeper_head
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at bek.a(SourceFile:138) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -157,7 +157,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:dragon_head
+[15:43:32] [Server thread/ERROR]: Parsing error loading recipe timo:dragon_head
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at bek.a(SourceFile:138) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -180,7 +180,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:piglin_head
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:piglin_head
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at bek.a(SourceFile:138) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -203,7 +203,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:player_head
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:player_head
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at bek.a(SourceFile:138) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -226,7 +226,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:skeleton_skull
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:skeleton_skull
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at bek.a(SourceFile:138) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -249,7 +249,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/bat
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/bat
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:deepslate'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -278,7 +278,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:deepslate'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/drowned
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/drowned
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:copper_ingot'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -307,7 +307,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:copper_ingot'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/ender_dragon
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/ender_dragon
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:ender_dragon_spawn_egg'
 	at ben.c(SourceFile:233) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -333,7 +333,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:ender_dragon_spawn_
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/fox
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/fox
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:glow_berries'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -373,7 +373,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:glow_berries'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/iron_golem
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/iron_golem
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:iron_golem_spawn_egg'
 	at ben.c(SourceFile:233) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -399,7 +399,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:iron_golem_spawn_eg
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/llama
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/llama
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wool_carpets'
 	at beg.a(SourceFile:168) ~[server.jar:?]
 	at beg.a(SourceFile:144) ~[server.jar:?]
@@ -426,7 +426,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wool_carpets'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/shulker
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/shulker
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at beg.a(SourceFile:168) ~[server.jar:?]
 	at beg.a(SourceFile:144) ~[server.jar:?]
@@ -452,7 +452,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:skulls'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/snow_golem
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/snow_golem
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:snow_golem_spawn_egg'
 	at ben.c(SourceFile:233) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -478,7 +478,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:snow_golem_spawn_eg
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/stray
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/stray
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:powder_snow_bucket'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -506,7 +506,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:powder_snow_bucket'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/trader_llama
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/trader_llama
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wool_carpets'
 	at beg.a(SourceFile:168) ~[server.jar:?]
 	at beg.a(SourceFile:144) ~[server.jar:?]
@@ -532,7 +532,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wool_carpets'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/wandering_trader
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/wandering_trader
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wool_carpets'
 	at beg.a(SourceFile:168) ~[server.jar:?]
 	at beg.a(SourceFile:144) ~[server.jar:?]
@@ -558,7 +558,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wool_carpets'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/wither
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/wither
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:soul_soil'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -598,7 +598,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:soul_soil'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/wolf
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/wolf
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wolf_food'
 	at beg.a(SourceFile:168) ~[server.jar:?]
 	at beg.a(SourceFile:144) ~[server.jar:?]
@@ -625,7 +625,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:wolf_food'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/zombified_piglin
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:spawn_eggs/zombified_piglin
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:piglin_spawn_egg'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -664,7 +664,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:piglin_spawn_egg'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:16] [Server thread/ERROR]: Parsing error loading recipe timo:terracotta
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:terracotta
 com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:terracotta'
 	at beg.a(SourceFile:168) ~[server.jar:?]
 	at beg.a(SourceFile:144) ~[server.jar:?]
@@ -691,7 +691,7 @@ com.google.gson.JsonSyntaxException: Unknown item tag 'minecraft:terracotta'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/ERROR]: Parsing error loading recipe timo:whiter_skeleton_skull
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:whiter_skeleton_skull
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at bek.a(SourceFile:138) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -714,7 +714,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_door
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_door
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -741,7 +741,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_fence
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_fence
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -768,7 +768,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_fence_gate
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_fence_gate
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -795,7 +795,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_hanging_sign
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_hanging_sign
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -822,7 +822,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_sign
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_sign
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -849,7 +849,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_slab
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_slab
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -876,7 +876,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_stairs
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_stairs
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -903,7 +903,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_trapdoor
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:woodcutter/mangrove_trapdoor
 com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at beg.a(SourceFile:162) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -930,7 +930,7 @@ com.google.gson.JsonSyntaxException: Unknown item 'minecraft:mangrove_planks'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/ERROR]: Parsing error loading recipe timo:zombie_head
+[15:43:33] [Server thread/ERROR]: Parsing error loading recipe timo:zombie_head
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecraft:smithing'
 	at bek.a(SourceFile:138) ~[server.jar:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -953,8 +953,8 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'minecra
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/INFO]: Loaded 6 recipes
-[20:04:17] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/buried_treasure from minecraft:loot_tables/chests/buried_treasure.json
+[15:43:33] [Server thread/INFO]: Loaded 6 recipes
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/buried_treasure from minecraft:loot_tables/chests/buried_treasure.json
 com.google.gson.JsonSyntaxException: Unknown function 'minecraft:set_potion'
 	at cpy$a.a(SourceFile:90) ~[server.jar:?]
 	at cpy$a.deserialize(SourceFile:80) ~[server.jar:?]
@@ -1012,7 +1012,7 @@ com.google.gson.JsonSyntaxException: Unknown function 'minecraft:set_potion'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/jungle_temple_dispenser from minecraft:loot_tables/chests/jungle_temple_dispenser.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/jungle_temple_dispenser from minecraft:loot_tables/chests/jungle_temple_dispenser.json
 com.google.gson.JsonSyntaxException: Unknown function 'minecraft:set_potion'
 	at cpy$a.a(SourceFile:90) ~[server.jar:?]
 	at cpy$a.deserialize(SourceFile:80) ~[server.jar:?]
@@ -1070,7 +1070,7 @@ com.google.gson.JsonSyntaxException: Unknown function 'minecraft:set_potion'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:17] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/nether_bridge from minecraft:loot_tables/chests/nether_bridge.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:chests/nether_bridge from minecraft:loot_tables/chests/nether_bridge.json
 com.google.gson.JsonSyntaxException: Unknown function 'minecraft:set_potion'
 	at cpy$a.a(SourceFile:90) ~[server.jar:?]
 	at cpy$a.deserialize(SourceFile:80) ~[server.jar:?]
@@ -1128,7 +1128,7 @@ com.google.gson.JsonSyntaxException: Unknown function 'minecraft:set_potion'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/bat from minecraft:loot_tables/entities/bat.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/bat from minecraft:loot_tables/entities/bat.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...2}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1175,7 +1175,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/blaze from minecraft:loot_tables/entities/blaze.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/blaze from minecraft:loot_tables/entities/blaze.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...4}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1222,7 +1222,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cat from minecraft:loot_tables/entities/cat.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cat from minecraft:loot_tables/entities/cat.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...2}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1279,7 +1279,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cave_spider from minecraft:loot_tables/entities/cave_spider.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cave_spider from minecraft:loot_tables/entities/cave_spider.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1326,7 +1326,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/chicken from minecraft:loot_tables/entities/chicken.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/chicken from minecraft:loot_tables/entities/chicken.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1373,7 +1373,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cod from minecraft:loot_tables/entities/cod.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cod from minecraft:loot_tables/entities/cod.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1420,7 +1420,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cow from minecraft:loot_tables/entities/cow.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/cow from minecraft:loot_tables/entities/cow.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1467,7 +1467,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/creeper from minecraft:loot_tables/entities/creeper.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/creeper from minecraft:loot_tables/entities/creeper.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1514,7 +1514,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/dolphin from minecraft:loot_tables/entities/dolphin.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/dolphin from minecraft:loot_tables/entities/dolphin.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1561,7 +1561,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/donkey from minecraft:loot_tables/entities/donkey.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/donkey from minecraft:loot_tables/entities/donkey.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...9}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1608,7 +1608,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/drowned from minecraft:loot_tables/entities/drowned.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/drowned from minecraft:loot_tables/entities/drowned.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...2}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1655,7 +1655,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/enderman from minecraft:loot_tables/entities/enderman.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/enderman from minecraft:loot_tables/entities/enderman.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...4}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1702,7 +1702,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/endermite from minecraft:loot_tables/entities/endermite.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/endermite from minecraft:loot_tables/entities/endermite.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1749,7 +1749,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/evoker from minecraft:loot_tables/entities/evoker.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/evoker from minecraft:loot_tables/entities/evoker.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1796,7 +1796,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/fox from minecraft:loot_tables/entities/fox.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/fox from minecraft:loot_tables/entities/fox.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1865,7 +1865,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/ghast from minecraft:loot_tables/entities/ghast.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/ghast from minecraft:loot_tables/entities/ghast.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...5}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1912,7 +1912,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/horse from minecraft:loot_tables/entities/horse.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/horse from minecraft:loot_tables/entities/horse.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -1969,7 +1969,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/husk from minecraft:loot_tables/entities/husk.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/husk from minecraft:loot_tables/entities/husk.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2016,7 +2016,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/illusioner from minecraft:loot_tables/entities/illusioner.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/illusioner from minecraft:loot_tables/entities/illusioner.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...2}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2063,7 +2063,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/iron_golem from minecraft:loot_tables/entities/iron_golem.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/iron_golem from minecraft:loot_tables/entities/iron_golem.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...5}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2110,7 +2110,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/llama from minecraft:loot_tables/entities/llama.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/llama from minecraft:loot_tables/entities/llama.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...2}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2167,7 +2167,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/magma_cube from minecraft:loot_tables/entities/magma_cube.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/magma_cube from minecraft:loot_tables/entities/magma_cube.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2214,7 +2214,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/mooshroom from minecraft:loot_tables/entities/mooshroom.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/mooshroom from minecraft:loot_tables/entities/mooshroom.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2283,7 +2283,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/mule from minecraft:loot_tables/entities/mule.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/mule from minecraft:loot_tables/entities/mule.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...5}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2330,7 +2330,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/ocelot from minecraft:loot_tables/entities/ocelot.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/ocelot from minecraft:loot_tables/entities/ocelot.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...2}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2377,7 +2377,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/panda from minecraft:loot_tables/entities/panda.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/panda from minecraft:loot_tables/entities/panda.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...4}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2434,7 +2434,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/parrot from minecraft:loot_tables/entities/parrot.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/parrot from minecraft:loot_tables/entities/parrot.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...2}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2491,7 +2491,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/phantom from minecraft:loot_tables/entities/phantom.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/phantom from minecraft:loot_tables/entities/phantom.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2538,7 +2538,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/pig from minecraft:loot_tables/entities/pig.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/pig from minecraft:loot_tables/entities/pig.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2585,7 +2585,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/pillager from minecraft:loot_tables/entities/pillager.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/pillager from minecraft:loot_tables/entities/pillager.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...5}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2632,7 +2632,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/polar_bear from minecraft:loot_tables/entities/polar_bear.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/polar_bear from minecraft:loot_tables/entities/polar_bear.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...5}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2679,7 +2679,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/pufferfish from minecraft:loot_tables/entities/pufferfish.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/pufferfish from minecraft:loot_tables/entities/pufferfish.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2726,7 +2726,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/rabbit from minecraft:loot_tables/entities/rabbit.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/rabbit from minecraft:loot_tables/entities/rabbit.json
 com.google.gson.JsonSyntaxException: Unknown condition 'minecraft:alternatives'
 	at crb$a.a(SourceFile:81) ~[server.jar:?]
 	at crb$a.deserialize(SourceFile:71) ~[server.jar:?]
@@ -2794,7 +2794,7 @@ com.google.gson.JsonSyntaxException: Unknown condition 'minecraft:alternatives'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/ravager from minecraft:loot_tables/entities/ravager.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/ravager from minecraft:loot_tables/entities/ravager.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...2}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2841,7 +2841,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/salmon from minecraft:loot_tables/entities/salmon.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/salmon from minecraft:loot_tables/entities/salmon.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2888,7 +2888,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/black from minecraft:loot_tables/entities/sheep/black.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/black from minecraft:loot_tables/entities/sheep/black.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2935,7 +2935,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/blue from minecraft:loot_tables/entities/sheep/blue.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/blue from minecraft:loot_tables/entities/sheep/blue.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -2982,7 +2982,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/brown from minecraft:loot_tables/entities/sheep/brown.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/brown from minecraft:loot_tables/entities/sheep/brown.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3029,7 +3029,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/cyan from minecraft:loot_tables/entities/sheep/cyan.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/cyan from minecraft:loot_tables/entities/sheep/cyan.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3076,7 +3076,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/gray from minecraft:loot_tables/entities/sheep/gray.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/gray from minecraft:loot_tables/entities/sheep/gray.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3123,7 +3123,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/green from minecraft:loot_tables/entities/sheep/green.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/green from minecraft:loot_tables/entities/sheep/green.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3170,7 +3170,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/jeb_sheep from minecraft:loot_tables/entities/sheep/jeb_sheep.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/jeb_sheep from minecraft:loot_tables/entities/sheep/jeb_sheep.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...]}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3217,7 +3217,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/light_blue from minecraft:loot_tables/entities/sheep/light_blue.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/light_blue from minecraft:loot_tables/entities/sheep/light_blue.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3264,7 +3264,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/light_gray from minecraft:loot_tables/entities/sheep/light_gray.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/light_gray from minecraft:loot_tables/entities/sheep/light_gray.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3311,7 +3311,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/lime from minecraft:loot_tables/entities/sheep/lime.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/lime from minecraft:loot_tables/entities/sheep/lime.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3358,7 +3358,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/magenta from minecraft:loot_tables/entities/sheep/magenta.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/magenta from minecraft:loot_tables/entities/sheep/magenta.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3405,7 +3405,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/orange from minecraft:loot_tables/entities/sheep/orange.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/orange from minecraft:loot_tables/entities/sheep/orange.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3452,7 +3452,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/pink from minecraft:loot_tables/entities/sheep/pink.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/pink from minecraft:loot_tables/entities/sheep/pink.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3499,7 +3499,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/purple from minecraft:loot_tables/entities/sheep/purple.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/purple from minecraft:loot_tables/entities/sheep/purple.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3546,7 +3546,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/red from minecraft:loot_tables/entities/sheep/red.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/red from minecraft:loot_tables/entities/sheep/red.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3593,7 +3593,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/white from minecraft:loot_tables/entities/sheep/white.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/white from minecraft:loot_tables/entities/sheep/white.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3640,7 +3640,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/yellow from minecraft:loot_tables/entities/sheep/yellow.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/sheep/yellow from minecraft:loot_tables/entities/sheep/yellow.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...}}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3687,7 +3687,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/shulker from minecraft:loot_tables/entities/shulker.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/shulker from minecraft:loot_tables/entities/shulker.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3734,7 +3734,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/silverfish from minecraft:loot_tables/entities/silverfish.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/silverfish from minecraft:loot_tables/entities/silverfish.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3781,7 +3781,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/skeleton_horse from minecraft:loot_tables/entities/skeleton_horse.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/skeleton_horse from minecraft:loot_tables/entities/skeleton_horse.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...5}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3828,7 +3828,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/slime from minecraft:loot_tables/entities/slime.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/slime from minecraft:loot_tables/entities/slime.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3875,7 +3875,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/snow_golem from minecraft:loot_tables/entities/snow_golem.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/snow_golem from minecraft:loot_tables/entities/snow_golem.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3922,7 +3922,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/spider from minecraft:loot_tables/entities/spider.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/spider from minecraft:loot_tables/entities/spider.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -3969,7 +3969,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/squid from minecraft:loot_tables/entities/squid.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/squid from minecraft:loot_tables/entities/squid.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -4016,7 +4016,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/stray from minecraft:loot_tables/entities/stray.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/stray from minecraft:loot_tables/entities/stray.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...5}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -4063,7 +4063,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/trader_llama from minecraft:loot_tables/entities/trader_llama.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/trader_llama from minecraft:loot_tables/entities/trader_llama.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...2}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -4120,7 +4120,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/tropical_fish from minecraft:loot_tables/entities/tropical_fish.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/tropical_fish from minecraft:loot_tables/entities/tropical_fish.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -4167,7 +4167,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/turtle from minecraft:loot_tables/entities/turtle.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/turtle from minecraft:loot_tables/entities/turtle.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -4214,7 +4214,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/vex from minecraft:loot_tables/entities/vex.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/vex from minecraft:loot_tables/entities/vex.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -4261,7 +4261,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/vindicator from minecraft:loot_tables/entities/vindicator.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/vindicator from minecraft:loot_tables/entities/vindicator.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...5}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -4308,7 +4308,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/witch from minecraft:loot_tables/entities/witch.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/witch from minecraft:loot_tables/entities/witch.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...1}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -4355,7 +4355,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/wither from minecraft:loot_tables/entities/wither.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:entities/wither from minecraft:loot_tables/entities/wither.json
 com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was an array ([{"c...5}])
 	at zm.m(SourceFile:394) ~[server.jar:?]
 	at crb$a.a(SourceFile:74) ~[server.jar:?]
@@ -4402,7 +4402,7 @@ com.google.gson.JsonSyntaxException: Expected condition to be a JsonObject, was 
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/ERROR]: Couldn't read loot table minecraft:gameplay/fishing/junk from minecraft:loot_tables/gameplay/fishing/junk.json
+[15:43:34] [Server thread/ERROR]: Couldn't read loot table minecraft:gameplay/fishing/junk from minecraft:loot_tables/gameplay/fishing/junk.json
 com.google.gson.JsonSyntaxException: Unknown function 'minecraft:set_potion'
 	at cpy$a.a(SourceFile:90) ~[server.jar:?]
 	at cpy$a.deserialize(SourceFile:80) ~[server.jar:?]
@@ -4460,96 +4460,94 @@ com.google.gson.JsonSyntaxException: Unknown function 'minecraft:set_potion'
 	at ug.d(SourceFile:218) [server.jar:?]
 	at net.minecraft.server.MinecraftServer.run(SourceFile:605) [server.jar:?]
 	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[20:04:18] [Server thread/WARN]: Found validation problem in {minecraft:chests/village/village_fisher}.pools[0].entries[0]->{minecraft:gameplay/fishing}.pools[0].entries[0]: Unknown loot table called minecraft:gameplay/fishing/junk
-[20:04:18] [Server thread/WARN]: Found validation problem in {minecraft:gameplay/fishing}.pools[0].entries[0]: Unknown loot table called minecraft:gameplay/fishing/junk
-[20:04:18] [Server thread/INFO]: Loaded 7 custom command functions
-[20:04:18] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/creeper_head: Unknown item tag 'minecraft:skulls'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/dragon_head: Unknown item tag 'minecraft:skulls'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/piglin_head: Unknown item tag 'minecraft:skulls'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/player_head: Unknown item tag 'minecraft:skulls'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/skeleton_skull: Unknown item tag 'minecraft:skulls'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/llama: Unknown item tag 'minecraft:wool_carpets'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/shulker: Unknown item tag 'minecraft:skulls'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/trader_llama: Unknown item tag 'minecraft:wool_carpets'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/wandering_trader: Unknown item tag 'minecraft:wool_carpets'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/wolf: Unknown item tag 'minecraft:wolf_food'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/terracotta: Unknown item tag 'minecraft:terracotta'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/whiter_skeleton_skull: Unknown item tag 'minecraft:skulls'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/zombie_head: Unknown item tag 'minecraft:skulls'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.10: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.11: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.4: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.5: Unknown item tag 'minecraft:stone_buttons'
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.6: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.8: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/a1.0.13: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/a1.0.3: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/a1.0.8: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/b1.8: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/b1.9pre6: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/c0.0.24st: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:04:19] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/c0.0.27st: Expected entity to be a JsonObject, was an array ([{"c...}}])
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre: Task Advancement{parentId=timo:tab_timo/legacy/b1.8, display=z@12aa9a20, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={location=v@50561a41}, requirements=[[location]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.5: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.4, display=z@3e58a61d, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={ball=v@5ebc3785, block=v@179d8598}, requirements=[[ball], [block]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.6: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.5, display=z@482ebb39, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={cactus=v@7cabf478, boat=v@2a1a936b}, requirements=[[cactus], [boat]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.4: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.3, display=z@5b3dc69e, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={ice=v@7905b8af}, requirements=[[ice]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.2.0: Task Advancement{parentId=timo:tab_timo/legacy/a1.1.1, display=z@360c6524, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={nether=v@6218738a, soul_sand=v@6f86ae1f, glowstone_dust=v@6ee0de1f, cooked_cod=v@3b10b3a2, cod=v@1a350369, netherrack=v@4099a066, clock=v@28e19e4c, glowstone=v@1652b551}, requirements=[[nether], [soul_sand], [glowstone_dust], [cooked_cod], [cod], [netherrack], [clock], [glowstone]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.7: Task Advancement{parentId=timo:tab_timo/legacy/1.6, display=z@477ce850, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={dark_forest=v@23156a15, savanna=v@66a28224}, requirements=[[dark_forest], [savanna]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.9: Task Advancement{parentId=timo:tab_timo/legacy/1.8, display=z@5671dc17, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={ender_dragon=v@42619676, elytra=v@4000a46}, requirements=[[ender_dragon], [elytra]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.14: Task Advancement{parentId=timo:tab_timo/legacy/1.13, display=z@34597777, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={raid=v@426c215f}, requirements=[[raid]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.13: Task Advancement{parentId=timo:tab_timo/legacy/1.12, display=z@1418b642, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={heart_of_the_sea=v@37dd1b47}, requirements=[[heart_of_the_sea]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.12: Task Advancement{parentId=timo:tab_timo/legacy/1.11, display=z@56cc591e, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={concrete=v@91467a3, concrete_powder=v@444e9b33, glazed_terracotta=v@796c3903}, requirements=[[concrete], [concrete_powder], [glazed_terracotta]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre4: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre3, display=z@666d09da, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={end=v@7f8cd9cd}, requirements=[[end]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre3: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre2, display=z@d9f9433, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={potion=v@14c466fc}, requirements=[[potion]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre2: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre, display=z@1eebd277, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={blaze_powder=v@292fb4d0, glass_bottle=v@75650b13, spider_eye=v@3d64d19e, magma_cream=v@7ddcd42f, fermented_spider_eye=v@29816670}, requirements=[[blaze_powder], [glass_bottle], [spider_eye], [magma_cream], [fermented_spider_eye]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.11: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.8, display=z@1398a09, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={bricks=v@734b56e8, paper=v@515a67c6, bookshelf=v@5ecbb593, sugar_cane=v@136f1581, book=v@3a3aed12, clay_ball=v@385cd9c4, brick=v@3b389471, clay=v@50104d8a}, requirements=[[bricks], [paper], [bookshelf], [sugar_cane], [book], [clay_ball], [brick], [clay]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.14: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.13, display=z@70d2e122, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={jukebox=v@200170ca, music_disc_13=v@6ee62ce5, furnace_minecart=v@1d23477c, music_disc_cat=v@7a9f7e0b, chest_minecart=v@5133c6b2}, requirements=[[jukebox], [music_disc_13], [furnace_minecart], [music_disc_cat], [chest_minecart]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.17: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.14, display=z@50cadcf0, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={fence=v@388321a8}, requirements=[[fence]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.1.0: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.17, display=z@194f4204, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={compass=v@3860bee4}, requirements=[[compass]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.1.1: Task Advancement{parentId=timo:tab_timo/legacy/a1.1.0, display=z@6db0deae, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={fishing_rod=v@501ada62}, requirements=[[fishing_rod]]}
-[20:04:19] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/c0.0.26st: Task Advancement{parentId=timo:tab_timo/legacy/c0.0.24st, display=z@4213e811, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@2b87da69}, criteria={tnt=v@445ce3fb}, requirements=[[tnt]]}
-[20:04:19] [Server thread/INFO]: Loaded 1067 advancements
-[20:04:20] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
-[20:04:20] [Server-Worker-2/INFO]: Preparing spawn area: 0%
-[20:04:20] [Server-Worker-4/INFO]: Preparing spawn area: 1%
-[20:04:21] [Server-Worker-2/INFO]: Preparing spawn area: 5%
-[20:04:21] [Server-Worker-3/INFO]: Preparing spawn area: 9%
-[20:04:22] [Server-Worker-1/INFO]: Preparing spawn area: 11%
-[20:04:22] [Server-Worker-2/INFO]: Preparing spawn area: 19%
-[20:04:23] [Server-Worker-1/INFO]: Preparing spawn area: 23%
-[20:04:23] [Server-Worker-1/INFO]: Preparing spawn area: 25%
-[20:04:24] [Server-Worker-3/INFO]: Preparing spawn area: 29%
-[20:04:24] [Server-Worker-7/INFO]: Preparing spawn area: 34%
-[20:04:25] [Server-Worker-5/INFO]: Preparing spawn area: 38%
-[20:04:26] [Server-Worker-1/INFO]: Preparing spawn area: 43%
-[20:04:26] [Server-Worker-1/INFO]: Preparing spawn area: 48%
-[20:04:26] [Server-Worker-5/INFO]: Preparing spawn area: 54%
-[20:04:27] [Server-Worker-7/INFO]: Preparing spawn area: 59%
-[20:04:28] [Server-Worker-2/INFO]: Preparing spawn area: 64%
-[20:04:28] [Server-Worker-3/INFO]: Preparing spawn area: 68%
-[20:04:29] [Server-Worker-7/INFO]: Preparing spawn area: 73%
-[20:04:29] [Server-Worker-1/INFO]: Preparing spawn area: 75%
-[20:04:30] [Server-Worker-5/INFO]: Preparing spawn area: 83%
-[20:04:30] [Server-Worker-2/INFO]: Preparing spawn area: 86%
-[20:04:31] [Server-Worker-4/INFO]: Preparing spawn area: 88%
-[20:04:31] [Server-Worker-7/INFO]: Preparing spawn area: 95%
-[20:04:31] [Server thread/INFO]: Time elapsed: 11142 ms
-[20:04:31] [Server thread/INFO]: Done (15.857s)! For help, type "help"
-[20:04:32] [Server thread/INFO]: Saving the game (this may take a moment!)
-[20:04:33] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[20:04:33] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[20:04:33] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[20:04:33] [Server thread/INFO]: Saved the game
-[20:04:35] [Server thread/INFO]: Stopping the server
-[20:04:35] [Server thread/INFO]: Stopping server
-[20:04:35] [Server thread/INFO]: Saving players
-[20:04:35] [Server thread/INFO]: Saving worlds
-[20:04:35] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:overworld
-[20:04:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[20:04:35] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:the_nether
-[20:04:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[20:04:35] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:the_end
-[20:04:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[20:04:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[20:04:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[20:04:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:43:34] [Server thread/WARN]: Found validation problem in {minecraft:chests/village/village_fisher}.pools[0].entries[0]->{minecraft:gameplay/fishing}.pools[0].entries[0]: Unknown loot table called minecraft:gameplay/fishing/junk
+[15:43:34] [Server thread/WARN]: Found validation problem in {minecraft:gameplay/fishing}.pools[0].entries[0]: Unknown loot table called minecraft:gameplay/fishing/junk
+[15:43:34] [Server thread/INFO]: Loaded 7 custom command functions
+[15:43:34] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/creeper_head: Unknown item tag 'minecraft:skulls'
+[15:43:34] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/dragon_head: Unknown item tag 'minecraft:skulls'
+[15:43:34] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/piglin_head: Unknown item tag 'minecraft:skulls'
+[15:43:34] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/player_head: Unknown item tag 'minecraft:skulls'
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/skeleton_skull: Unknown item tag 'minecraft:skulls'
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/llama: Unknown item tag 'minecraft:wool_carpets'
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/shulker: Unknown item tag 'minecraft:skulls'
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/trader_llama: Unknown item tag 'minecraft:wool_carpets'
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/wandering_trader: Unknown item tag 'minecraft:wool_carpets'
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/spawn_eggs/wolf: Unknown item tag 'minecraft:wolf_food'
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/terracotta: Unknown item tag 'minecraft:terracotta'
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/whiter_skeleton_skull: Unknown item tag 'minecraft:skulls'
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:recipes/zombie_head: Unknown item tag 'minecraft:skulls'
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.10: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.11: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.4: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.5: Unknown item tag 'minecraft:stone_buttons'
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.6: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/1.8: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/a1.0.13: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/a1.0.3: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/a1.0.8: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/b1.8: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/b1.9pre6: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/c0.0.24st: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:43:35] [Server thread/ERROR]: Parsing error loading custom advancement timo:tab_timo/legacy/c0.0.27st: Expected entity to be a JsonObject, was an array ([{"c...}}])
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre: Task Advancement{parentId=timo:tab_timo/legacy/b1.8, display=z@3f1a5f43, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={location=v@498c652e}, requirements=[[location]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.5: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.4, display=z@1e581646, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={ball=v@3457a5b6, block=v@7f3a1220}, requirements=[[ball], [block]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.6: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.5, display=z@4cb851f8, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={cactus=v@22485acb, boat=v@34a39d7b}, requirements=[[cactus], [boat]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.4: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.3, display=z@7619a358, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={ice=v@32159b3b}, requirements=[[ice]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.2.0: Task Advancement{parentId=timo:tab_timo/legacy/a1.1.1, display=z@1d9f9ae0, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={nether=v@3cd162b, soul_sand=v@3095844c, glowstone_dust=v@295bc357, cooked_cod=v@48f20406, cod=v@23653f7d, netherrack=v@3f4e78b9, clock=v@4878457c, glowstone=v@1072aa41}, requirements=[[nether], [soul_sand], [glowstone_dust], [cooked_cod], [cod], [netherrack], [clock], [glowstone]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.7: Task Advancement{parentId=timo:tab_timo/legacy/1.6, display=z@7c782f02, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={dark_forest=v@640f263d, savanna=v@34753814}, requirements=[[dark_forest], [savanna]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.9: Task Advancement{parentId=timo:tab_timo/legacy/1.8, display=z@1d6034f2, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={ender_dragon=v@ba8c8e1, elytra=v@4950c19f}, requirements=[[ender_dragon], [elytra]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.14: Task Advancement{parentId=timo:tab_timo/legacy/1.13, display=z@1779cb34, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={raid=v@12f6b5a}, requirements=[[raid]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.13: Task Advancement{parentId=timo:tab_timo/legacy/1.12, display=z@44402fc, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={heart_of_the_sea=v@7e4bdc95}, requirements=[[heart_of_the_sea]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/1.12: Task Advancement{parentId=timo:tab_timo/legacy/1.11, display=z@f2c508c, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={concrete=v@2f238a88, concrete_powder=v@3e371a6b, glazed_terracotta=v@4a3fcdf8}, requirements=[[concrete], [concrete_powder], [glazed_terracotta]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre4: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre3, display=z@5357d43e, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={end=v@30a7d8ff}, requirements=[[end]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre3: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre2, display=z@4b33b6a5, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={potion=v@45ddff1c}, requirements=[[potion]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre2: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre, display=z@28c7b9de, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={blaze_powder=v@2c896c5, glass_bottle=v@54f3ed0c, spider_eye=v@17d607b3, magma_cream=v@24a45de, fermented_spider_eye=v@44f295ec}, requirements=[[blaze_powder], [glass_bottle], [spider_eye], [magma_cream], [fermented_spider_eye]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.11: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.8, display=z@45d09ecf, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={bricks=v@51795e4f, paper=v@6d410e9b, bookshelf=v@b9815c4, sugar_cane=v@4affd49e, book=v@516f70a8, clay_ball=v@34bf99c8, brick=v@7f428cae, clay=v@4badfcfc}, requirements=[[bricks], [paper], [bookshelf], [sugar_cane], [book], [clay_ball], [brick], [clay]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.14: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.13, display=z@3f34fef8, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={jukebox=v@146c5f93, music_disc_13=v@11144b1b, furnace_minecart=v@278c60bf, music_disc_cat=v@3fd79988, chest_minecart=v@4931d926}, requirements=[[jukebox], [music_disc_13], [furnace_minecart], [music_disc_cat], [chest_minecart]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.0.17: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.14, display=z@356dcd91, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={fence=v@690565bd}, requirements=[[fence]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.1.0: Task Advancement{parentId=timo:tab_timo/legacy/a1.0.17, display=z@411c83c7, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={compass=v@3f62ed4}, requirements=[[compass]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/a1.1.1: Task Advancement{parentId=timo:tab_timo/legacy/a1.1.0, display=z@32aecdd5, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={fishing_rod=v@1cd5da}, requirements=[[fishing_rod]]}
+[15:43:35] [Server thread/ERROR]: Couldn't load advancement timo:tab_timo/legacy/c0.0.26st: Task Advancement{parentId=timo:tab_timo/legacy/c0.0.24st, display=z@2fc6594d, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=ca$a@59d6666e}, criteria={tnt=v@4912fb6a}, requirements=[[tnt]]}
+[15:43:35] [Server thread/INFO]: Loaded 1067 advancements
+[15:43:35] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[15:43:35] [Server-Worker-3/INFO]: Preparing spawn area: 0%
+[15:43:36] [Server-Worker-6/INFO]: Preparing spawn area: 1%
+[15:43:36] [Server-Worker-4/INFO]: Preparing spawn area: 5%
+[15:43:37] [Server-Worker-6/INFO]: Preparing spawn area: 10%
+[15:43:37] [Server-Worker-6/INFO]: Preparing spawn area: 11%
+[15:43:38] [Server-Worker-2/INFO]: Preparing spawn area: 17%
+[15:43:38] [Server-Worker-4/INFO]: Preparing spawn area: 24%
+[15:43:39] [Server-Worker-2/INFO]: Preparing spawn area: 26%
+[15:43:39] [Server-Worker-2/INFO]: Preparing spawn area: 32%
+[15:43:40] [Server-Worker-7/INFO]: Preparing spawn area: 37%
+[15:43:41] [Server-Worker-3/INFO]: Preparing spawn area: 40%
+[15:43:41] [Server-Worker-6/INFO]: Preparing spawn area: 48%
+[15:43:42] [Server-Worker-3/INFO]: Preparing spawn area: 52%
+[15:43:42] [Server-Worker-4/INFO]: Preparing spawn area: 57%
+[15:43:42] [Server-Worker-2/INFO]: Preparing spawn area: 66%
+[15:43:43] [Server-Worker-4/INFO]: Preparing spawn area: 71%
+[15:43:43] [Server-Worker-5/INFO]: Preparing spawn area: 75%
+[15:43:44] [Server-Worker-1/INFO]: Preparing spawn area: 81%
+[15:43:45] [Server-Worker-6/INFO]: Preparing spawn area: 86%
+[15:43:46] [Server-Worker-6/INFO]: Preparing spawn area: 90%
+[15:43:46] [Server-Worker-6/INFO]: Preparing spawn area: 90%
+[15:43:46] [Server thread/INFO]: Time elapsed: 10212 ms
+[15:43:46] [Server thread/INFO]: Done (13.823s)! For help, type "help"
+[15:43:46] [Server thread/INFO]: Saving the game (this may take a moment!)
+[15:43:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15:43:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:43:47] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:43:47] [Server thread/INFO]: Saved the game
+[15:43:49] [Server thread/INFO]: Stopping the server
+[15:43:49] [Server thread/INFO]: Stopping server
+[15:43:49] [Server thread/INFO]: Saving players
+[15:43:49] [Server thread/INFO]: Saving worlds
+[15:43:49] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:overworld
+[15:43:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15:43:50] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:the_nether
+[15:43:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:43:50] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:the_end
+[15:43:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:43:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15:43:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:43:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
