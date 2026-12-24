@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": {
+    "tag": "minecraft:skulls"
+  },
+  "addition": {
+    "item": "minecraft:end_stone"
+  },
+  "template": {
+    "item": "minecraft:skull_pottery_sherd"
+  },
+  "result": {
+    "id": "minecraft:dragon_head"
+  }
+}

@@ -488,22 +488,23 @@ public class Functions {
                         new FunctionGenerator.TellrawCommand.Text()
                                 .text("For completing Loot Master you obtained the loot of the Redstone Chamber secret")
                 ));
-        List<String> mobHeads = List.copyOf(MOB_HEAD_TEXTURES.values());
-        FunctionGenerator placeMobHeads = generator.function("timo", "place_mob_heads");
-        for (int i = 0; i < mobHeads.size(); i++) {
-            final int j = i;
-            placeMobHeads.addCommand(new FunctionGenerator.SetBlockCommand(
-                    "~" + j, "~", "~", PLAYER_HEAD,
-                    Map.of(v -> v < 33 ? "SkullOwner" : "profile",
-                            v -> v < 33 ? "{Properties:{textures:[{Value:\"" + mobHeads.get(j) + "\"}]}}" :
-                                    "{properties:[{name:\"textures\",value:\"" + mobHeads.get(j) + "\"}]}")
-            ));
-            placeMobHeads.addCommand(new FunctionGenerator.SetBlockCommand(
-                    "~" + j, "~1", "~", PLAYER_WALL_HEAD,
-                    Map.of(v -> v < 33 ? "SkullOwner" : "profile",
-                            v -> v < 33 ? "{Properties:{textures:[{Value:\"" + mobHeads.get(j) + "\"}]}}" :
-                                    "{properties:[{name:\"textures\",value:\"" + mobHeads.get(j) + "\"}]}")
-            ));
-        }
+        //TODO: for testing
+        //List<String> mobHeads = List.copyOf(MOB_HEAD_TEXTURES.values());
+        //FunctionGenerator placeMobHeads = generator.function("timo", "place_mob_heads");
+        //for (int i = 0; i < mobHeads.size(); i++) {
+        //    final int j = i;
+        //    placeMobHeads.addCommand(new FunctionGenerator.SetBlockCommand(
+        //            "~" + j, "~", "~", PLAYER_HEAD,
+        //            Map.of(v -> v < 33 ? "SkullOwner" : "profile",
+        //                    v -> v < 33 ? "{Properties:{textures:[{Value:\"" + mobHeads.get(j) + "\"}]}}" :
+        //                            "{properties:[{name:\"textures\",value:\"" + mobHeads.get(j) + "\"}]}")
+        //    ));
+        //    placeMobHeads.addCommand(new FunctionGenerator.SetBlockCommand(
+        //            "~" + j, "~1", "~", PLAYER_WALL_HEAD,
+        //            Map.of(v -> v < 33 ? "SkullOwner" : "profile",
+        //                    v -> v < 33 ? "{Properties:{textures:[{Value:\"" + mobHeads.get(j) + "\"}]}}" :
+        //                            "{properties:[{name:\"textures\",value:\"" + mobHeads.get(j) + "\"}]}")
+        //    ));
+        //}
     }
 }

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    [
+      {
+        "item": "minecraft:diamond_pickaxe"
+      },
+      {
+        "item": "minecraft:diamond_axe"
+      }
+    ]
+  ],
+  "result": {
+    "item": "minecraft:diamond",
+    "count": 3
+  }
+}
