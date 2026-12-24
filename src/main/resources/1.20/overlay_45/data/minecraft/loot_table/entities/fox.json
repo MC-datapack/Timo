@@ -12,25 +12,20 @@
               "name": "minecraft:player_head",
               "conditions": [
                 {
-                  "condition": "minecraft:all_of",
-                  "terms": [
-                    {
-                      "condition": "minecraft:random_chance_with_enchanted_bonus",
-                      "enchantment": "minecraft:looting",
-                      "chance": {
-                        "type": "minecraft:linear",
-                        "base": 0.1,
-                        "per_level_above_first": 0.004
-                      }
-                    },
-                    {
-                      "condition": "minecraft:entity_properties",
-                      "entity": "this",
-                      "predicate": {
-                        "nbt": "{Type:\"red\"}"
-                      }
-                    }
-                  ]
+                  "condition": "minecraft:random_chance_with_enchanted_bonus",
+                  "enchantment": "minecraft:looting",
+                  "chance": {
+                    "type": "minecraft:linear",
+                    "base": 0.1,
+                    "per_level_above_first": 0.004
+                  }
+                },
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "nbt": "{Type:\"red\"}"
+                  }
                 }
               ],
               "functions": [
@@ -56,25 +51,20 @@
               "name": "minecraft:player_head",
               "conditions": [
                 {
-                  "condition": "minecraft:all_of",
-                  "terms": [
-                    {
-                      "condition": "minecraft:random_chance_with_enchanted_bonus",
-                      "enchantment": "minecraft:looting",
-                      "chance": {
-                        "type": "minecraft:linear",
-                        "base": 0.2,
-                        "per_level_above_first": 0.004
-                      }
-                    },
-                    {
-                      "condition": "minecraft:entity_properties",
-                      "entity": "this",
-                      "predicate": {
-                        "nbt": "{Type:\"snow\"}"
-                      }
-                    }
-                  ]
+                  "condition": "minecraft:random_chance_with_enchanted_bonus",
+                  "enchantment": "minecraft:looting",
+                  "chance": {
+                    "type": "minecraft:linear",
+                    "base": 0.2,
+                    "per_level_above_first": 0.004
+                  }
+                },
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "nbt": "{Type:\"snow\"}"
+                  }
                 }
               ],
               "functions": [

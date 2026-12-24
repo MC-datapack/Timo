@@ -1280,9 +1280,13 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         default JsonElement getJsonOuter(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             if (version.getDataPackVersion() < 111) {
-                JsonArray array = new JsonArray();
-                array.add(getJson(generator, version));
-                return array;
+                if (this instanceof AllOf) {
+                    return getJson(generator, version);
+                } else {
+                    JsonArray array = new JsonArray();
+                    array.add(getJson(generator, version));
+                    return array;
+                }
             }
             return getJson(generator, version);
         }
@@ -1293,7 +1297,9 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
     public record AllOf(EntityCondition... conditions) implements EntityCondition {
         @Override
         public JsonElement getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
-            if (version.index() < 15) {
+            if (version.index() < 111) {
+                if (Arrays.stream(conditions).anyMatch(c -> c instanceof AllOf))
+                    throw new IllegalArgumentException();
                 JsonArray terms = new JsonArray();
                 Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
                 return terms;

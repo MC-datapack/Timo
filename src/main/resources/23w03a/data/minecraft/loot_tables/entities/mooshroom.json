@@ -11,20 +11,18 @@
               "type": "minecraft:item",
               "name": "minecraft:player_head",
               "conditions": [
-                [
-                  {
-                    "condition": "minecraft:random_chance_with_looting",
-                    "chance": 0.01,
-                    "looting_multiplier": 0.001
-                  },
-                  {
-                    "condition": "minecraft:entity_properties",
-                    "entity": "this",
-                    "predicate": {
-                      "nbt": "{Type:\"red\"}"
-                    }
+                {
+                  "condition": "minecraft:random_chance_with_looting",
+                  "chance": 0.01,
+                  "looting_multiplier": 0.001
+                },
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "nbt": "{Type:\"red\"}"
                   }
-                ]
+                }
               ],
               "functions": [
                 {
@@ -37,20 +35,18 @@
               "type": "minecraft:item",
               "name": "minecraft:player_head",
               "conditions": [
-                [
-                  {
-                    "condition": "minecraft:random_chance_with_looting",
-                    "chance": 0.01,
-                    "looting_multiplier": 0.001
-                  },
-                  {
-                    "condition": "minecraft:entity_properties",
-                    "entity": "this",
-                    "predicate": {
-                      "nbt": "{Type:\"brown\"}"
-                    }
+                {
+                  "condition": "minecraft:random_chance_with_looting",
+                  "chance": 0.01,
+                  "looting_multiplier": 0.001
+                },
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "nbt": "{Type:\"brown\"}"
                   }
-                ]
+                }
               ],
               "functions": [
                 {

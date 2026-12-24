@@ -12,26 +12,21 @@
               "name": "minecraft:player_head",
               "conditions": [
                 {
-                  "condition": "minecraft:all_of",
-                  "terms": [
-                    {
-                      "condition": "minecraft:entity_properties",
-                      "entity": "this",
-                      "predicate": {
-                        "nbt": "{Variant:0}"
-                      }
-                    },
-                    {
-                      "condition": "minecraft:random_chance_with_enchanted_bonus",
-                      "enchantment": "minecraft:looting",
-                      "unenchanted_chance": 0.2,
-                      "enchanted_chance": {
-                        "type": "minecraft:linear",
-                        "base": 0.21000001,
-                        "per_level_above_first": 0.01
-                      }
-                    }
-                  ]
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "nbt": "{Variant:0}"
+                  }
+                },
+                {
+                  "condition": "minecraft:random_chance_with_enchanted_bonus",
+                  "enchantment": "minecraft:looting",
+                  "unenchanted_chance": 0.2,
+                  "enchanted_chance": {
+                    "type": "minecraft:linear",
+                    "base": 0.21000001,
+                    "per_level_above_first": 0.01
+                  }
                 }
               ],
               "functions": [
@@ -57,26 +52,21 @@
               "name": "minecraft:player_head",
               "conditions": [
                 {
-                  "condition": "minecraft:all_of",
-                  "terms": [
-                    {
-                      "condition": "minecraft:entity_properties",
-                      "entity": "this",
-                      "predicate": {
-                        "nbt": "{Variant:1}"
-                      }
-                    },
-                    {
-                      "condition": "minecraft:random_chance_with_enchanted_bonus",
-                      "enchantment": "minecraft:looting",
-                      "unenchanted_chance": 0.2,
-                      "enchanted_chance": {
-                        "type": "minecraft:linear",
-                        "base": 0.21000001,
-                        "per_level_above_first": 0.01
-                      }
-                    }
-                  ]
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "nbt": "{Variant:1}"
+                  }
+                },
+                {
+                  "condition": "minecraft:random_chance_with_enchanted_bonus",
+                  "enchantment": "minecraft:looting",
+                  "unenchanted_chance": 0.2,
+                  "enchanted_chance": {
+                    "type": "minecraft:linear",
+                    "base": 0.21000001,
+                    "per_level_above_first": 0.01
+                  }
                 }
               ],
               "functions": [
@@ -102,26 +92,21 @@
               "name": "minecraft:player_head",
               "conditions": [
                 {
-                  "condition": "minecraft:all_of",
-                  "terms": [
-                    {
-                      "condition": "minecraft:entity_properties",
-                      "entity": "this",
-                      "predicate": {
-                        "nbt": "{Variant:2}"
-                      }
-                    },
-                    {
-                      "condition": "minecraft:random_chance_with_enchanted_bonus",
-                      "enchantment": "minecraft:looting",
-                      "unenchanted_chance": 0.2,
-                      "enchanted_chance": {
-                        "type": "minecraft:linear",
-                        "base": 0.21000001,
-                        "per_level_above_first": 0.01
-                      }
-                    }
-                  ]
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "nbt": "{Variant:2}"
+                  }
+                },
+                {
+                  "condition": "minecraft:random_chance_with_enchanted_bonus",
+                  "enchantment": "minecraft:looting",
+                  "unenchanted_chance": 0.2,
+                  "enchanted_chance": {
+                    "type": "minecraft:linear",
+                    "base": 0.21000001,
+                    "per_level_above_first": 0.01
+                  }
                 }
               ],
               "functions": [
@@ -147,26 +132,21 @@
               "name": "minecraft:player_head",
               "conditions": [
                 {
-                  "condition": "minecraft:all_of",
-                  "terms": [
-                    {
-                      "condition": "minecraft:entity_properties",
-                      "entity": "this",
-                      "predicate": {
-                        "nbt": "{Variant:3}"
-                      }
-                    },
-                    {
-                      "condition": "minecraft:random_chance_with_enchanted_bonus",
-                      "enchantment": "minecraft:looting",
-                      "unenchanted_chance": 0.2,
-                      "enchanted_chance": {
-                        "type": "minecraft:linear",
-                        "base": 0.21000001,
-                        "per_level_above_first": 0.01
-                      }
-                    }
-                  ]
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "nbt": "{Variant:3}"
+                  }
+                },
+                {
+                  "condition": "minecraft:random_chance_with_enchanted_bonus",
+                  "enchantment": "minecraft:looting",
+                  "unenchanted_chance": 0.2,
+                  "enchanted_chance": {
+                    "type": "minecraft:linear",
+                    "base": 0.21000001,
+                    "per_level_above_first": 0.01
+                  }
                 }
               ],
               "functions": [

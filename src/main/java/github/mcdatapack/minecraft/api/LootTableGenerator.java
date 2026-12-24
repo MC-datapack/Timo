@@ -96,9 +96,13 @@ public class LootTableGenerator extends Generator.TypedGenerator {
             object.add("entries", entries);
             if (condition.isPresent()) {
                 if (version.getDataPackVersion() < 111) {
-                    JsonArray array = new JsonArray();
-                    array.add(condition.get().getJson(generator, version));
-                    object.add("conditions", array);
+                    if (condition.get() instanceof AllOfLootCondition) {
+                        object.add("conditions", condition.get().getJson(generator, version));
+                    } else {
+                        JsonArray array = new JsonArray();
+                        array.add(condition.get().getJson(generator, version));
+                        object.add("conditions", array);
+                    }
                 } else {
                     object.add("condition", condition.get().getJson(generator, version));
                 }
@@ -127,9 +131,13 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         default void addDefaultEntries(JsonObject object, LootTableGenerator generator, OverlayAccess.Overlay version) {
             if (condition().isPresent()) {
                 if (version.getDataPackVersion() < 111) {
-                    JsonArray array = new JsonArray();
-                    array.add(condition().get().getJson(generator, version));
-                    object.add("conditions", array);
+                    if (condition().get() instanceof AllOfLootCondition) {
+                        object.add("conditions", condition().get().getJson(generator, version));
+                    } else {
+                        JsonArray array = new JsonArray();
+                        array.add(condition().get().getJson(generator, version));
+                        object.add("conditions", array);
+                    }
                 } else
                     object.add("condition", condition().get().getJson(generator, version));
             }
@@ -272,7 +280,9 @@ public class LootTableGenerator extends Generator.TypedGenerator {
     public record AllOfLootCondition(LootCondition... conditions) implements LootCondition {
         @Override
         public JsonElement getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
-            if (version.index() < 15) {
+            if (version.index() < 111) {
+                if (Arrays.stream(conditions).anyMatch(c -> c instanceof AllOfLootCondition))
+                    throw new IllegalArgumentException();
                 JsonArray terms = new JsonArray();
                 Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
                 return terms;

@@ -16,35 +16,33 @@
         }
       ],
       "conditions": [
-        [
-          {
-            "condition": "minecraft:killed_by_player"
-          },
-          {
-            "condition": "minecraft:random_chance_with_looting",
-            "chance": 0.1,
-            "looting_multiplier": 0.05
-          },
-          {
-            "condition": "minecraft:alternatives",
-            "terms": [
-              {
-                "condition": "minecraft:entity_properties",
-                "entity": "this",
-                "predicate": {
-                  "nbt": "{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"
-                }
-              },
-              {
-                "condition": "minecraft:entity_properties",
-                "entity": "this",
-                "predicate": {
-                  "nbt": "{CustomName:\"\\\"jeb_\\\"\"}"
-                }
+        {
+          "condition": "minecraft:killed_by_player"
+        },
+        {
+          "condition": "minecraft:random_chance_with_looting",
+          "chance": 0.1,
+          "looting_multiplier": 0.05
+        },
+        {
+          "condition": "minecraft:alternatives",
+          "terms": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "nbt": "{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"
               }
-            ]
-          }
-        ]
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "nbt": "{CustomName:\"\\\"jeb_\\\"\"}"
+              }
+            }
+          ]
+        }
       ]
     }
   ]

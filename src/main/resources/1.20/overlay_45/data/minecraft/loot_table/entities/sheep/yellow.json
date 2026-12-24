@@ -28,43 +28,38 @@
       ],
       "conditions": [
         {
-          "condition": "minecraft:all_of",
-          "terms": [
-            {
-              "condition": "minecraft:killed_by_player"
-            },
-            {
-              "condition": "minecraft:random_chance_with_enchanted_bonus",
-              "enchantment": "minecraft:looting",
-              "chance": {
-                "type": "minecraft:linear",
-                "base": 0.0175,
-                "per_level_above_first": 0.0025
+          "condition": "minecraft:killed_by_player"
+        },
+        {
+          "condition": "minecraft:random_chance_with_enchanted_bonus",
+          "enchantment": "minecraft:looting",
+          "chance": {
+            "type": "minecraft:linear",
+            "base": 0.0175,
+            "per_level_above_first": 0.0025
+          }
+        },
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:any_of",
+            "terms": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "nbt": "{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "nbt": "{CustomName:\"\\\"jeb_\\\"\"}"
+                }
               }
-            },
-            {
-              "condition": "minecraft:inverted",
-              "term": {
-                "condition": "minecraft:any_of",
-                "terms": [
-                  {
-                    "condition": "minecraft:entity_properties",
-                    "entity": "this",
-                    "predicate": {
-                      "nbt": "{CustomName:\"{\\\"text\\\":\\\"jeb_\\\"}\"}"
-                    }
-                  },
-                  {
-                    "condition": "minecraft:entity_properties",
-                    "entity": "this",
-                    "predicate": {
-                      "nbt": "{CustomName:\"\\\"jeb_\\\"\"}"
-                    }
-                  }
-                ]
-              }
-            }
-          ]
+            ]
+          }
         }
       ]
     },
