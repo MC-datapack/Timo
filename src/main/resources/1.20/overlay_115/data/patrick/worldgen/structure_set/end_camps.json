@@ -1,0 +1,17 @@
+{
+  "structures": [
+    {
+      "structure": "patrick:camps/end",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 914680821,
+    "frequency_reduction_method": "default",
+    "frequency": 1.0,
+    "spread_type": "linear",
+    "spacing": 34,
+    "separation": 12
+  }
+}

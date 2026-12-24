@@ -7,7 +7,7 @@
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "location": "patrick:airplane/middle",
-        "processors": "minecraft:empty"
+        "processors": "patrick:airplane"
       }
     }
   ]

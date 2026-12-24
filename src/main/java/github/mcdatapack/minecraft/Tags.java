@@ -1810,5 +1810,15 @@ public class Tags {
         generator.tag(TagGenerator.TagType.ENCHANTMENT, "minecraft", "all", Generator.Range.from(OverlayAccess.Overlay.byIndex(42)))
                 .addTag(_ -> "non_treasure")
                 .addTag(_ -> "treasure");
+        generator.structureTag("patrick", "on_end_city_maps", Generator.Range.from(CAMPS))
+                .add(_ -> "end_city");
+        generator.structureTag("patrick", "on_shulker_dungeon_maps", Generator.Range.from(CAMPS))
+                .add(_ -> "patrick:dungeons/shulker");
+        generator.structureTag("patrick", "on_fortress_maps", Generator.Range.from(CAMPS))
+                .add(_ -> "fortress");
+        generator.structureTag("patrick", "on_bastion_maps", Generator.Range.from(CAMPS))
+                .add(_ -> "bastion_remnant");
+        generator.structureTag("patrick", "on_wither_skeleton_dungeon_maps", Generator.Range.from(CAMPS))
+                .add(_ -> "patrick:dungeons/wither_skeleton");
     }
 }

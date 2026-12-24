@@ -6,8 +6,143 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "patrick:dungeons/shulker/start",
-        "processors": "minecraft:empty"
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/white"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/gray"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/light_gray"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/black"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/brown"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/red"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/orange"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/magenta"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/purple"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/pink"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/lime"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/green"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/cyan"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/blue"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/light_blue"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:dungeons/shulker",
+        "processors": "patrick:shulker/yellow"
       }
     }
   ]

@@ -1,0 +1,131 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 50,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/house_1",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 50,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/house_2",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 25,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/fletcher",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 25,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/shepherd",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 25,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/butcher",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 25,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/cartographer",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/armorer",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 20,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/fisher",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/mason",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/tannery",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/temple",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/toolsmith",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/weaponsmith",
+        "processors": "patrick:swamp/houses"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "patrick:swamp/houses/library",
+        "processors": "patrick:swamp/houses"
+      }
+    }
+  ]
+}

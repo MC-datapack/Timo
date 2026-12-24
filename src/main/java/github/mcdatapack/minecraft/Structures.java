@@ -29,7 +29,7 @@ public class Structures {
                 .startHeight(new JigsawStructureGenerator.AbsoluteHeight(-3))
                 .maxDistanceFromCenter(48)
                 .useExpansionHack()
-                .projectStartToHeightmap(Heightmap.WORLD_SURFACE);
+                .projectStartToHeightmap(Heightmap.WORLD_SURFACE_WG);
         generator.jigsawStructure("patrick", "portal", Generator.Range.from(STRUCTURE))
                 .generatesIn(_ -> "#minecraft:all_biomes_without_ocean")
                 .step(DecorationStep.SURFACE_STRUCTURES)
@@ -69,7 +69,8 @@ public class Structures {
                 .size(7)
                 .startHeight(new JigsawStructureGenerator.AbsoluteHeight(0))
                 .maxDistanceFromCenter(116)
-                .projectStartToHeightmap(Heightmap.WORLD_SURFACE);
+                .projectStartToHeightmap(Heightmap.WORLD_SURFACE_WG)
+                .useExpansionHack();
         generator.jigsawStructure("patrick", "village_ship", Generator.Range.from(STRUCTURE))
                 .generatesIn(_ -> "#minecraft:ocean")
                 .step(DecorationStep.SURFACE_STRUCTURES)
@@ -79,7 +80,7 @@ public class Structures {
                 .startHeight(new JigsawStructureGenerator.AbsoluteHeight(-3))
                 .maxDistanceFromCenter(48)
                 .useExpansionHack()
-                .projectStartToHeightmap(Heightmap.WORLD_SURFACE);
+                .projectStartToHeightmap(Heightmap.WORLD_SURFACE_WG);
         generator.jigsawStructure("patrick", "dungeons/shulker", Generator.Range.from(STRUCTURE))
                 .generatesIn(_ -> "#minecraft:end")
                 .step(DecorationStep.SURFACE_STRUCTURES)
@@ -102,5 +103,57 @@ public class Structures {
                         new JigsawStructureGenerator.AbsoluteHeight(95)
                 ))
                 .maxDistanceFromCenter(116);
+        generator.jigsawStructure("patrick", "village_swamp", Generator.Range.from(STRUCTURE))
+                .generatesIn(_ -> "swamp")
+                .step(DecorationStep.SURFACE_STRUCTURES)
+                .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
+                .startPool(_ -> "patrick:village_swamp")
+                .size(7)
+                .startHeight(new JigsawStructureGenerator.AbsoluteHeight(0))
+                .maxDistanceFromCenter(116)
+                .projectStartToHeightmap(Heightmap.WORLD_SURFACE_WG)
+                .useExpansionHack();
+        generator.jigsawStructure("patrick", "camps/crimson", Generator.Range.from(CAMPS))
+                .generatesIn(_ -> "minecraft:crimson_forest")
+                .step(DecorationStep.SURFACE_STRUCTURES)
+                .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
+                .startPool(_ -> "patrick:camps/crimson")
+                .size(1)
+                .startHeight(new JigsawStructureGenerator.UniformHeight(
+                        new JigsawStructureGenerator.AbsoluteHeight(40),
+                        new JigsawStructureGenerator.AbsoluteHeight(70)
+                ))
+                .maxDistanceFromCenter(116);
+        generator.jigsawStructure("patrick", "camps/warped", Generator.Range.from(CAMPS))
+                .generatesIn(_ -> "minecraft:warped_forest")
+                .step(DecorationStep.SURFACE_STRUCTURES)
+                .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
+                .startPool(_ -> "patrick:camps/warped")
+                .size(1)
+                .startHeight(new JigsawStructureGenerator.UniformHeight(
+                        new JigsawStructureGenerator.AbsoluteHeight(40),
+                        new JigsawStructureGenerator.AbsoluteHeight(70)
+                ))
+                .maxDistanceFromCenter(116);
+        generator.jigsawStructure("patrick", "camps/soul_sand_valley", Generator.Range.from(CAMPS))
+                .generatesIn(_ -> "minecraft:soul_sand_valley")
+                .step(DecorationStep.SURFACE_STRUCTURES)
+                .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
+                .startPool(_ -> "patrick:camps/soul")
+                .size(1)
+                .startHeight(new JigsawStructureGenerator.UniformHeight(
+                        new JigsawStructureGenerator.AbsoluteHeight(40),
+                        new JigsawStructureGenerator.AbsoluteHeight(70)
+                ))
+                .maxDistanceFromCenter(116);
+        generator.jigsawStructure("patrick", "camps/end", Generator.Range.from(CAMPS))
+                .generatesIn(_ -> "minecraft:end_highlands")
+                .step(DecorationStep.SURFACE_STRUCTURES)
+                .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
+                .startPool(_ -> "patrick:camps/end")
+                .size(1)
+                .startHeight(new JigsawStructureGenerator.AbsoluteHeight(0))
+                .maxDistanceFromCenter(116)
+                .projectStartToHeightmap(Heightmap.WORLD_SURFACE_WG);
     }
 }

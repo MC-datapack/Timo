@@ -2,6 +2,8 @@ package github.mcdatapack.minecraft;
 
 import github.mcdatapack.minecraft.api.Generator;
 
+import static github.mcdatapack.minecraft.Main.CAMPS;
+
 public class NbtFileCopiers {
     public static void copyNbtFiles(Generator generator) {
         generator.nbt("patrick", "portal")
@@ -34,8 +36,10 @@ public class NbtFileCopiers {
                 .nbtFile("nbt_source_files/cherry/cartographer.nbt");
         generator.nbt("patrick", "cherry/center")
                 .nbtFile("nbt_source_files/cherry/center.nbt");
-        generator.nbt("patrick", "cherry/curve")
-                .nbtFile("nbt_source_files/cherry/curve.nbt");
+        generator.nbt("patrick", "cherry/curve_1")
+                .nbtFile("nbt_source_files/cherry/curve_1.nbt");
+        generator.nbt("patrick", "cherry/curve_2")
+                .nbtFile("nbt_source_files/cherry/curve_2.nbt");
         generator.nbt("patrick", "cherry/farm")
                 .nbtFile("nbt_source_files/cherry/farm.nbt");
         generator.nbt("patrick", "cherry/fisher")
@@ -49,9 +53,11 @@ public class NbtFileCopiers {
         generator.nbt("patrick", "cherry/mason")
                 .nbtFile("nbt_source_files/cherry/mason.nbt");
         generator.nbt("patrick", "cherry/shepherd")
-                .nbtFile("nbt_source_files/cherry/sheperd.nbt");
-        generator.nbt("patrick", "cherry/street")
-                .nbtFile("nbt_source_files/cherry/street.nbt");
+                .nbtFile("nbt_source_files/cherry/shepherd.nbt");
+        generator.nbt("patrick", "cherry/straight_1")
+                .nbtFile("nbt_source_files/cherry/straight_1.nbt");
+        generator.nbt("patrick", "cherry/straight_2")
+                .nbtFile("nbt_source_files/cherry/straight_2.nbt");
         generator.nbt("patrick", "cherry/tannery")
                 .nbtFile("nbt_source_files/cherry/tannery.nbt");
         generator.nbt("patrick", "cherry/temple")
@@ -60,46 +66,14 @@ public class NbtFileCopiers {
                 .nbtFile("nbt_source_files/cherry/toolsmith.nbt");
         generator.nbt("patrick", "cherry/weaponsmith")
                 .nbtFile("nbt_source_files/cherry/weaponsmith.nbt");
+        generator.nbt("patrick", "cherry/lamp")
+                .nbtFile("nbt_source_files/cherry/lamp.nbt");
+        generator.nbt("patrick", "cherry/bench")
+                .nbtFile("nbt_source_files/cherry/bench.nbt");
         generator.nbt("patrick", "dungeons/wither_skeleton")
                 .nbtFile("nbt_source_files/dungeons/wither_skeleton.nbt");
-        generator.nbt("patrick", "dungeons/shulker/black")
-                .nbtFile("nbt_source_files/dungeons/shulker/black.nbt");
-        generator.nbt("patrick", "dungeons/shulker/black")
-                .nbtFile("nbt_source_files/dungeons/shulker/black.nbt");
-        generator.nbt("patrick", "dungeons/shulker/blue")
-                .nbtFile("nbt_source_files/dungeons/shulker/blue.nbt");
-        generator.nbt("patrick", "dungeons/shulker/brown")
-                .nbtFile("nbt_source_files/dungeons/shulker/brown.nbt");
-        generator.nbt("patrick", "dungeons/shulker/cyan")
-                .nbtFile("nbt_source_files/dungeons/shulker/cyan.nbt");
-        generator.nbt("patrick", "dungeons/shulker/default")
-                .nbtFile("nbt_source_files/dungeons/shulker/default.nbt");
-        generator.nbt("patrick", "dungeons/shulker/gray")
-                .nbtFile("nbt_source_files/dungeons/shulker/gray.nbt");
-        generator.nbt("patrick", "dungeons/shulker/green")
-                .nbtFile("nbt_source_files/dungeons/shulker/green.nbt");
-        generator.nbt("patrick", "dungeons/shulker/light_blue")
-                .nbtFile("nbt_source_files/dungeons/shulker/light_blue.nbt");
-        generator.nbt("patrick", "dungeons/shulker/light_gray")
-                .nbtFile("nbt_source_files/dungeons/shulker/light_gray.nbt");
-        generator.nbt("patrick", "dungeons/shulker/lime")
-                .nbtFile("nbt_source_files/dungeons/shulker/lime.nbt");
-        generator.nbt("patrick", "dungeons/shulker/magenta")
-                .nbtFile("nbt_source_files/dungeons/shulker/magenta.nbt");
-        generator.nbt("patrick", "dungeons/shulker/orange")
-                .nbtFile("nbt_source_files/dungeons/shulker/orange.nbt");
-        generator.nbt("patrick", "dungeons/shulker/pink")
-                .nbtFile("nbt_source_files/dungeons/shulker/pink.nbt");
-        generator.nbt("patrick", "dungeons/shulker/purple")
-                .nbtFile("nbt_source_files/dungeons/shulker/purple.nbt");
-        generator.nbt("patrick", "dungeons/shulker/red")
-                .nbtFile("nbt_source_files/dungeons/shulker/red.nbt");
-        generator.nbt("patrick", "dungeons/shulker/start")
-                .nbtFile("nbt_source_files/dungeons/shulker/start.nbt");
-        generator.nbt("patrick", "dungeons/shulker/white")
-                .nbtFile("nbt_source_files/dungeons/shulker/white.nbt");
-        generator.nbt("patrick", "dungeons/shulker/yellow")
-                .nbtFile("nbt_source_files/dungeons/shulker/yellow.nbt");
+        generator.nbt("patrick", "dungeons/shulker")
+                .nbtFile("nbt_source_files/dungeons/shulker.nbt");
         generator.nbt("patrick", "redstone_chamber/redstone_chamber_1")
                 .nbtFile("nbt_source_files/redstone_chamber/redstone_chaber_1.nbt");
         generator.nbt("patrick", "redstone_chamber/redstone_chamber_2")
@@ -114,5 +88,71 @@ public class NbtFileCopiers {
                 .nbtFile("nbt_source_files/redstone_chamber/redstone_chamber_6.nbt");
         generator.nbt("patrick", "redstone_chamber/redstone_chamber_7")
                 .nbtFile("nbt_source_files/redstone_chamber/redstone_chamber_7.nbt");
+        generator.nbt("patrick", "swamp/decor/lamp")
+                .nbtFile("nbt_source_files/swamp/decor/lamp.nbt");
+        generator.nbt("patrick", "swamp/decor/mushroom_brown")
+                .nbtFile("nbt_source_files/swamp/decor/mushroom_brown.nbt");
+        generator.nbt("patrick", "swamp/decor/mushroom_red")
+                .nbtFile("nbt_source_files/swamp/decor/mushroom_red.nbt");
+        generator.nbt("patrick", "swamp/houses/armorer")
+                .nbtFile("nbt_source_files/swamp/houses/armorer.nbt");
+        generator.nbt("patrick", "swamp/houses/butcher")
+                .nbtFile("nbt_source_files/swamp/houses/butcher.nbt");
+        generator.nbt("patrick", "swamp/houses/cartographer")
+                .nbtFile("nbt_source_files/swamp/houses/cartographer.nbt");
+        generator.nbt("patrick", "swamp/houses/fisher")
+                .nbtFile("nbt_source_files/swamp/houses/fisher.nbt");
+        generator.nbt("patrick", "swamp/houses/fletcher")
+                .nbtFile("nbt_source_files/swamp/houses/fletcher.nbt");
+        generator.nbt("patrick", "swamp/houses/house_1")
+                .nbtFile("nbt_source_files/swamp/houses/house_1.nbt");
+        generator.nbt("patrick", "swamp/houses/house_2")
+                .nbtFile("nbt_source_files/swamp/houses/house_2.nbt");
+        generator.nbt("patrick", "swamp/houses/library")
+                .nbtFile("nbt_source_files/swamp/houses/library.nbt");
+        generator.nbt("patrick", "swamp/houses/mason")
+                .nbtFile("nbt_source_files/swamp/houses/mason.nbt");
+        generator.nbt("patrick", "swamp/houses/shepherd")
+                .nbtFile("nbt_source_files/swamp/houses/shepherd.nbt");
+        generator.nbt("patrick", "swamp/houses/tannery")
+                .nbtFile("nbt_source_files/swamp/houses/tannery.nbt");
+        generator.nbt("patrick", "swamp/houses/temple")
+                .nbtFile("nbt_source_files/swamp/houses/temple.nbt");
+        generator.nbt("patrick", "swamp/houses/toolsmith")
+                .nbtFile("nbt_source_files/swamp/houses/toolsmith.nbt");
+        generator.nbt("patrick", "swamp/houses/weaponsmith")
+                .nbtFile("nbt_source_files/swamp/houses/weaponsmith.nbt");
+        generator.nbt("patrick", "swamp/streets/3_crossing")
+                .nbtFile("nbt_source_files/swamp/streets/3_crossing.nbt");
+        generator.nbt("patrick", "swamp/streets/4_crossing")
+                .nbtFile("nbt_source_files/swamp/streets/4_crossing.nbt");
+        generator.nbt("patrick", "swamp/streets/curve_1")
+                .nbtFile("nbt_source_files/swamp/streets/curve_1.nbt");
+        generator.nbt("patrick", "swamp/streets/curve_2")
+                .nbtFile("nbt_source_files/swamp/streets/curve_2.nbt");
+        generator.nbt("patrick", "swamp/streets/straight_1")
+                .nbtFile("nbt_source_files/swamp/streets/straight_1.nbt");
+        generator.nbt("patrick", "swamp/streets/straight_2")
+                .nbtFile("nbt_source_files/swamp/streets/straight_2.nbt");
+        generator.nbt("patrick", "swamp/center")
+                .nbtFile("nbt_source_files/swamp/center.nbt");
+        generator.nbt("patrick", "swamp/farm")
+                .nbtFile("nbt_source_files/swamp/farm.nbt");
+        generator.nbt("patrick", "camps/crimson_1", Generator.Range.from(CAMPS))
+                .nbtFile("nbt_source_files/camps/crimson_1.nbt");
+        generator.nbt("patrick", "camps/crimson_2", Generator.Range.from(CAMPS))
+                .nbtFile("nbt_source_files/camps/crimson_2.nbt");
+        generator.nbt("patrick", "camps/warped_1", Generator.Range.from(CAMPS))
+                .nbtFile("nbt_source_files/camps/warped_1.nbt");
+        generator.nbt("patrick", "camps/warped_2", Generator.Range.from(CAMPS))
+                .nbtFile("nbt_source_files/camps/warped_2.nbt");
+        generator.nbt("patrick", "camps/soul_1", Generator.Range.from(CAMPS))
+                .nbtFile("nbt_source_files/camps/soul_1.nbt");
+        generator.nbt("patrick", "camps/soul_2", Generator.Range.from(CAMPS))
+                .nbtFile("nbt_source_files/camps/soul_2.nbt");
+        generator.nbt("patrick", "camps/end_1", Generator.Range.from(CAMPS))
+                .nbtFile("nbt_source_files/camps/end_1.nbt");
+        generator.nbt("patrick", "camps/end_2", Generator.Range.from(CAMPS))
+                .nbtFile("nbt_source_files/camps/end_2.nbt");
     }
 }

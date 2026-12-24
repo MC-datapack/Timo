@@ -5,7 +5,7 @@
       "rules": [
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -15,7 +15,7 @@
             "probability": 0.2
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:white_shulker_box",
@@ -26,7 +26,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -36,7 +36,7 @@
             "probability": 0.2
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:white_shulker_box",
@@ -47,7 +47,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -57,7 +57,7 @@
             "probability": 0.2
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:white_shulker_box",
@@ -68,7 +68,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -78,7 +78,7 @@
             "probability": 0.2
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:white_shulker_box",
@@ -89,7 +89,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -99,7 +99,7 @@
             "probability": 0.2
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:white_shulker_box",
@@ -110,7 +110,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -120,7 +120,7 @@
             "probability": 0.2
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:white_shulker_box",
@@ -136,7 +136,7 @@
       "rules": [
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -146,7 +146,7 @@
             "probability": 0.25
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:light_gray_shulker_box",
@@ -157,7 +157,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -167,7 +167,7 @@
             "probability": 0.25
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:light_gray_shulker_box",
@@ -178,7 +178,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -188,7 +188,7 @@
             "probability": 0.25
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:light_gray_shulker_box",
@@ -199,7 +199,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -209,7 +209,7 @@
             "probability": 0.25
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:light_gray_shulker_box",
@@ -220,7 +220,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -230,7 +230,7 @@
             "probability": 0.25
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:light_gray_shulker_box",
@@ -241,7 +241,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -251,7 +251,7 @@
             "probability": 0.25
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:light_gray_shulker_box",
@@ -267,7 +267,7 @@
       "rules": [
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -277,7 +277,7 @@
             "probability": 0.3333
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:gray_shulker_box",
@@ -288,7 +288,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -298,7 +298,7 @@
             "probability": 0.3333
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:gray_shulker_box",
@@ -309,7 +309,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -319,7 +319,7 @@
             "probability": 0.3333
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:gray_shulker_box",
@@ -330,7 +330,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -340,7 +340,7 @@
             "probability": 0.3333
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:gray_shulker_box",
@@ -351,7 +351,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -361,7 +361,7 @@
             "probability": 0.3333
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:gray_shulker_box",
@@ -372,7 +372,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -382,7 +382,7 @@
             "probability": 0.3333
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:gray_shulker_box",
@@ -398,7 +398,7 @@
       "rules": [
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -408,7 +408,7 @@
             "probability": 0.5
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:brown_shulker_box",
@@ -419,7 +419,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -429,7 +429,7 @@
             "probability": 0.5
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:brown_shulker_box",
@@ -440,7 +440,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -450,7 +450,7 @@
             "probability": 0.5
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:brown_shulker_box",
@@ -461,7 +461,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -471,7 +471,7 @@
             "probability": 0.5
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:brown_shulker_box",
@@ -482,7 +482,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -492,7 +492,7 @@
             "probability": 0.5
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:brown_shulker_box",
@@ -503,7 +503,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "random_block_state_match",
+            "predicate_type": "minecraft:random_blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -513,7 +513,7 @@
             "probability": 0.5
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:brown_shulker_box",
@@ -529,7 +529,7 @@
       "rules": [
         {
           "input_predicate": {
-            "predicate_type": "block_state_match",
+            "predicate_type": "minecraft:blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -538,7 +538,7 @@
             }
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:black_shulker_box",
@@ -549,7 +549,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "block_state_match",
+            "predicate_type": "minecraft:blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -558,7 +558,7 @@
             }
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:black_shulker_box",
@@ -569,7 +569,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "block_state_match",
+            "predicate_type": "minecraft:blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -578,7 +578,7 @@
             }
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:black_shulker_box",
@@ -589,7 +589,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "block_state_match",
+            "predicate_type": "minecraft:blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -598,7 +598,7 @@
             }
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:black_shulker_box",
@@ -609,7 +609,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "block_state_match",
+            "predicate_type": "minecraft:blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -618,7 +618,7 @@
             }
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:black_shulker_box",
@@ -629,7 +629,7 @@
         },
         {
           "input_predicate": {
-            "predicate_type": "block_state_match",
+            "predicate_type": "minecraft:blockstate_match",
             "block_state": {
               "Name": "minecraft:shulker_box",
               "Properties": {
@@ -638,7 +638,7 @@
             }
           },
           "location_predicate": {
-            "predicate_type": "always_true"
+            "predicate_type": "minecraft:always_true"
           },
           "output_state": {
             "Name": "minecraft:black_shulker_box",

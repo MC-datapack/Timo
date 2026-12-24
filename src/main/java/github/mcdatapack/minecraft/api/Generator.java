@@ -14,7 +14,7 @@ public class Generator implements OverlayAccess {
 
     private final Overlay minVersion, maxVersion;
     private final File resourceDict;
-    private final Set<NbtFileCopier> nbtFileCopiers = new HashSet<>();
+    private final Set<Pair<Range, NbtFileCopier>> nbtFileCopiers = new HashSet<>();
     final Set<Pair<Range, TypedGenerator>> generators = new LinkedHashSet<>();
     private final List<Overlay> overlayVersions = new ArrayList<>();
 
@@ -49,7 +49,13 @@ public class Generator implements OverlayAccess {
 
     public NbtFileCopier nbt(String namespace, String name) {
         NbtFileCopier generator = new NbtFileCopier(this, name, namespace);
-        nbtFileCopiers.add(generator);
+        nbtFileCopiers.add(Pair.of(Range.create(), generator));
+        return generator;
+    }
+
+    public NbtFileCopier nbt(String namespace, String name, Range range) {
+        NbtFileCopier generator = new NbtFileCopier(this, name, namespace);
+        nbtFileCopiers.add(Pair.of(range, generator));
         return generator;
     }
 
@@ -367,9 +373,14 @@ public class Generator implements OverlayAccess {
                 }
             }
 
-            for (NbtFileCopier copier : nbtFileCopiers) {
-                if ((overlay.getDataPackVersion() >= 10 && overlay.getDataPackVersion() <= 15) || overlay.getDataPackVersion() == 45)
-                    copier.copy(overlay);
+            for (Pair<Range, NbtFileCopier> copier : nbtFileCopiers) {
+                if (copier.first().from().isEmpty() && copier.first().to().isEmpty()) {
+                    if ((overlay.getDataPackVersion() >= 10 && overlay.getDataPackVersion() <= 15) || overlay.getDataPackVersion() == 45)
+                        copier.second().copy(overlay);
+                } else {
+                    if ((overlay == copier.first().from().get()) || (copier.first().from().get().index() < 45 && overlay.getDataPackVersion() == 45))
+                        copier.second().copy(overlay);
+                }
             }
         }
 

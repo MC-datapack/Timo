@@ -45,5 +45,22 @@ public class StructureSets {
                 .salt(687978964)
                 .spacing(40)
                 .separation(32);
+        generator.structureSet("patrick", "village_swamp", Generator.Range.from(STRUCTURE))
+                .addStructure(1, _ -> "patrick:village_swamp")
+                .salt(991434783)
+                .spacing(25)
+                .separation(15);
+        generator.structureSet("patrick", "nether_camps", Generator.Range.from(CAMPS))
+                .addStructure(1, _ -> "patrick:camps/warped")
+                .addStructure(1, _ -> "patrick:camps/crimson")
+                .addStructure(1, _ -> "patrick:camps/soul_sand_valley")
+                .salt(496418629)
+                .spacing(34)
+                .separation(12);
+        generator.structureSet("patrick", "end_camps", Generator.Range.from(CAMPS))
+                .addStructure(1, _ -> "patrick:camps/end")
+                .salt(914680821)
+                .spacing(34)
+                .separation(12);
     }
 }

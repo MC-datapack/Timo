@@ -20,6 +20,7 @@ public class Main {
     public static final OverlayAccess.Overlay BREEZE = new OverlayAccess.DataPackVersionOverlay(24);
     public static final OverlayAccess.Overlay ARMADILLO = new OverlayAccess.DataPackVersionOverlay(27);
     public static final OverlayAccess.Overlay BOGGED = new OverlayAccess.DataPackVersionOverlay(32);
+    public static final OverlayAccess.Overlay TRICKY_TRIALS = new OverlayAccess.DataPackVersionOverlay(42);
     public static final OverlayAccess.Overlay WOLF_VARIANTS = new OverlayAccess.DataPackVersionOverlay(34);
     public static final OverlayAccess.Overlay BREEZE_ROD = new OverlayAccess.DataPackVersionOverlay(35);
     public static final OverlayAccess.Overlay PALE_OAK = new OverlayAccess.DataPackVersionOverlay(56);
@@ -28,11 +29,13 @@ public class Main {
     public static final OverlayAccess.Overlay CHICKEN_VARIANTS = new OverlayAccess.DataPackVersionOverlay(66);
     public static final OverlayAccess.Overlay HAPPY_GHAST = new OverlayAccess.DataPackVersionOverlay(72);
     public static final OverlayAccess.Overlay SHELF = new OverlayAccess.DataPackVersionOverlay(82);
+    public static final OverlayAccess.Overlay COPPER_TORCH = new OverlayAccess.DataPackVersionOverlay(83);
     public static final OverlayAccess.Overlay SPEAR = new OverlayAccess.DataPackVersionOverlay(89);
     public static final OverlayAccess.Overlay PARCHED = new OverlayAccess.DataPackVersionOverlay(92);
     public static final OverlayAccess.Overlay FLOWER_FEATURE_REMOVED = new OverlayAccess.DataPackVersionOverlay(101);
     public static final OverlayAccess.Overlay SULFUR = new OverlayAccess.DataPackVersionOverlay(102);
     public static final OverlayAccess.Overlay POPLAR = new OverlayAccess.DataPackVersionOverlay(108);
+    public static final OverlayAccess.Overlay CAMPS = new OverlayAccess.DataPackVersionOverlay(115);
     public static final OverlayAccess.Overlay FROSTBITE = new OverlayAccess.DataPackVersionOverlay(123);
     public static final OverlayAccess.Overlay SOULSHALE = new OverlayAccess.DataPackVersionOverlay(126);
 
@@ -56,6 +59,7 @@ public class Main {
         generator.registerOverlay(BOGGED);
         generator.registerOverlay(WOLF_VARIANTS);
         generator.registerOverlay(BREEZE_ROD);
+        generator.registerOverlay(TRICKY_TRIALS);
         generator.registerOverlay(new OverlayAccess.DataPackVersionOverlay(46));//enchanted chance number provider changes
         generator.registerOverlay(new OverlayAccess.DataPackVersionOverlay(51));//sheep color handle change
         generator.registerOverlay(PALE_OAK);
@@ -64,6 +68,7 @@ public class Main {
         generator.registerOverlay(CHICKEN_VARIANTS);
         generator.registerOverlay(HAPPY_GHAST);
         generator.registerOverlay(SHELF);
+        generator.registerOverlay(COPPER_TORCH);
         generator.registerOverlay(new OverlayAccess.DataPackVersionOverlay(83));//id change of Iron Chain
         generator.registerOverlay(SPEAR);
         generator.registerOverlay(PARCHED);
@@ -71,6 +76,7 @@ public class Main {
         generator.registerOverlay(new OverlayAccess.DataPackVersionOverlay(103));
         generator.registerOverlay(SULFUR);
         generator.registerOverlay(POPLAR);
+        generator.registerOverlay(CAMPS);
         generator.registerOverlay(FROSTBITE);
         generator.registerOverlay(SOULSHALE);
         Recipes.generateRecipes(generator);

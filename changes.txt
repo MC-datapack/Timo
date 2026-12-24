@@ -4,3 +4,7 @@
 - cherry village farms now don't have the same crop in two rows next to each other
 - made the small cherry house consistent with all other houses
 - improved the redstone door in the airplane
+- added the swamp village (1.19+)
+- added abandoned camps in 3 nether biomes (crimson forest, warped forest, soul sand valley) and in the end (26.3+)
+- improved all trial chamber loot tables (1.21+)
+- improved all abandoned camp loot tables (26.3+)

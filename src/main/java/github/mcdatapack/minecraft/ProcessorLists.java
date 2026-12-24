@@ -10,97 +10,97 @@ import static github.mcdatapack.minecraft.Main.*;
 
 public class ProcessorLists {
     public static void generateProcessorLists(Generator generator) {
-        generator.processorList("patrick", "dungeons/shulker/white", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/white", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.white())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/orange", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/orange", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.orange())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/magenta", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/magenta", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.magenta())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/light_blue", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/light_blue", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.lightBlue())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/yellow", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/yellow", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.yellow())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/lime", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/lime", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.lime())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/pink", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/pink", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.pink())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/gray", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/gray", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.gray())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/light_gray", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/light_gray", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.lightGray())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/cyan", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/cyan", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.cyan())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/purple", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/purple", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.purple())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/blue", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/blue", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.blue())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/brown", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/brown", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.brown())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/green", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/green", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.green())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/red", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/red", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
                                 .block(DYED_SHULKER_BOX.red())
                 ));
-        generator.processorList("patrick", "dungeons/shulker/black", Generator.Range.from(STRUCTURE))
+        generator.processorList("patrick", "shulker/black", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.BlockMatch(SHULKER_BOX))
@@ -294,7 +294,7 @@ public class ProcessorLists {
                                 .block(DYED_SHULKER_BOX.black())
                                 .addBlockProperty(_ -> "facing", _ -> "down")
                 ));
-        generator.processorList("patrick", "swamp/mossify")
+        generator.processorList("patrick", "swamp/houses", Generator.Range.from(STRUCTURE))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.RandomBlockMatch(
@@ -4693,8 +4693,12 @@ public class ProcessorLists {
                                 .addBlockProperty(_ -> "north", _ -> "tall")
                                 .addBlockProperty(_ -> "west", _ -> "tall")
                                 .addBlockProperty(_ -> "up", _ -> "tall")
-                ));
-        generator.processorList("patrick", "swamp/glass")
+                ))
+                .addProcessor(new ProcessorListGenerator.RuleProcessor(
+                        new ProcessorListGenerator.RuleProcessor.Rule()
+                                .inputPredicate(new ProcessorListGenerator.RandomBlockMatch(STAINED_GLASS.green(), 0.35f))
+                                .block(STAINED_GLASS.brown())
+                ))
                 .addProcessor(new ProcessorListGenerator.RuleProcessor(
                         new ProcessorListGenerator.RuleProcessor.Rule()
                                 .inputPredicate(new ProcessorListGenerator.RandomBlockStateMatch(
@@ -4920,6 +4924,20 @@ public class ProcessorLists {
                                 .addBlockProperty(_ -> "west", _ -> "true")
                                 .addBlockProperty(_ -> "north", _ -> "true")
                                 .addBlockProperty(_ -> "south", _ -> "true")
+                ));
+        generator.processorList("patrick", "cherry/streets", Generator.Range.from(CHERRY))
+                .addProcessor(new ProcessorListGenerator.RuleProcessor(
+                        new ProcessorListGenerator.RuleProcessor.Rule()
+                                .locationPredicate(new ProcessorListGenerator.BlockMatch(WATER))
+                                .inputPredicate(new ProcessorListGenerator.BlockMatch(DIRT_PATH))
+                                .block(CHERRY_PLANKS)
+                ));
+        generator.processorList("patrick", "swamp/streets", Generator.Range.from(STRUCTURE))
+                .addProcessor(new ProcessorListGenerator.RuleProcessor(
+                        new ProcessorListGenerator.RuleProcessor.Rule()
+                                .locationPredicate(new ProcessorListGenerator.BlockMatch(WATER))
+                                .inputPredicate(new ProcessorListGenerator.BlockMatch(DIRT_PATH))
+                                .block(OAK_PLANKS)
                 ));
     }
 }

@@ -6,8 +6,17 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "terrain_matching",
-        "location": "patrick:cherry/street",
-        "processors": "minecraft:empty"
+        "location": "patrick:cherry/straight_1",
+        "processors": "patrick:cherry/streets"
+      }
+    },
+    {
+      "weight": 55,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "patrick:cherry/straight_2",
+        "processors": "patrick:cherry/streets"
       }
     },
     {
@@ -15,26 +24,35 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "terrain_matching",
-        "location": "patrick:cherry/curve",
-        "processors": "minecraft:empty"
+        "location": "patrick:cherry/curve_1",
+        "processors": "patrick:cherry/streets"
       }
     },
     {
-      "weight": 20,
+      "weight": 30,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "patrick:cherry/curve_2",
+        "processors": "patrick:cherry/streets"
+      }
+    },
+    {
+      "weight": 40,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "terrain_matching",
         "location": "patrick:cherry/3_crossing",
-        "processors": "minecraft:empty"
+        "processors": "patrick:cherry/streets"
       }
     },
     {
-      "weight": 15,
+      "weight": 30,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "terrain_matching",
         "location": "patrick:cherry/4_crossing",
-        "processors": "minecraft:empty"
+        "processors": "patrick:cherry/streets"
       }
     }
   ]

@@ -581,6 +581,10 @@ public class LootTableGenerator extends Generator.TypedGenerator {
     }
 
     public record EnchantWithLevels(NumberProvider<Integer> levels, boolean treasure, LootCondition... condition) implements LootFunction {
+        public EnchantWithLevels(NumberProvider<Integer> levels, LootCondition... condition) {
+            this(levels, true, condition);
+        }
+
         @Override
         public void registerOverlayVersion(OverlayAccess access) {
             LootFunction.super.registerOverlayVersion(access);
@@ -597,6 +601,25 @@ public class LootTableGenerator extends Generator.TypedGenerator {
             else if (!treasure && version.getDataPackVersion() >= 42)
                 object.addProperty("options", "#minecraft:all");
             addDefaultFields(object, generator, version);
+            return object;
+        }
+    }
+
+    public record ExplorationMapDiscard(LootCondition... condition) implements LootFunction {
+        @Override
+        public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
+            if (version.getDataPackVersion() < 115)
+                throw new IllegalArgumentException("Exploration map discard only seems to be used in 26.3+");
+            JsonObject object = new JsonObject();
+            object.addProperty("type", generator.identifier("filtered"));
+            JsonObject itemFilter = new JsonObject();
+            JsonObject predicates = new JsonObject();
+            predicates.add(generator.identifier("map_id"), new JsonObject());
+            itemFilter.add("predicates", predicates);
+            object.add("item_filter", itemFilter);
+            JsonObject onFail = new JsonObject();
+            onFail.addProperty("type", generator.identifier("discard"));
+            object.add("on_fail", onFail);
             return object;
         }
     }
@@ -621,7 +644,8 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         }
 
         public enum Decoration {
-            MANSION, MONUMENT, RED_X;
+            MANSION, MONUMENT, RED_X, ABANDONED_CAMP, ANCIENT_CITY, TRIAL_CHAMBERS, MINESHAFT, DESERT_PYRAMID, JUNGLE_TEMPLE, OCEAN_RUIN_WARM,
+            BANNER_MAGENTA, BANNER_YELLOW;
 
             public String getName() {
                 return name().toLowerCase();
@@ -789,6 +813,10 @@ public class LootTableGenerator extends Generator.TypedGenerator {
     }
 
     public record SetCount(NumberProvider<Integer> count, boolean add, LootCondition... condition) implements LootFunction {
+        public SetCount(NumberProvider<Integer> count, LootCondition... condition) {
+            this(count, false, condition);
+        }
+
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
@@ -862,8 +890,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
             return object;
         }
 
-        public record EnchantmentEntry(Items.VersionId enchantment, NumberProvider<Integer> level) {
-        }
+        public record EnchantmentEntry(Items.VersionId enchantment, NumberProvider<Integer> level) {}
     }
 
     public record SetInstrument(Items.VersionId tag, LootCondition... condition) implements LootFunction {
@@ -923,8 +950,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         }
     }
 
-    public record SetTranslatedName(Items.VersionId translationKey,
-                                    LootCondition... condition) implements LootFunction {
+    public record SetTranslatedName(Items.VersionId translationKey, LootCondition... condition) implements LootFunction {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
@@ -932,6 +958,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
             JsonObject name = new JsonObject();
             name.addProperty("translate", translationKey.id(version));
             object.add("name", name);
+            object.addProperty("target", "item_name");
             addDefaultFields(object, generator, version);
             return object;
         }

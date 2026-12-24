@@ -5,11 +5,13 @@ import com.google.gson.JsonObject;
 import github.mcdatapack.minecraft.Items;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 import java.util.Optional;
 
 public final class LocationPredicate {
     private Optional<Items.VersionId> biome = Optional.empty();
+    private Optional<Items.VersionId[]> biomes = Optional.empty();
     private Optional<Items.VersionId> dimension = Optional.empty();
     private Optional<Items.VersionId> fluid = Optional.empty();
     private Optional<Items.VersionId> fluidTag = Optional.empty();
@@ -24,6 +26,11 @@ public final class LocationPredicate {
 
     public LocationPredicate biome(Items.VersionId biome) {
         this.biome = Optional.of(biome);
+        return this;
+    }
+
+    public LocationPredicate biomes(Items.VersionId... biomes) {
+        this.biomes = Optional.of(biomes);
         return this;
     }
 
@@ -90,6 +97,13 @@ public final class LocationPredicate {
         JsonObject object = new JsonObject();
         if (biome.isPresent())
             object.addProperty(version.getDataPackVersion() < 33 ? "biome" : "biomes", generator.identifier(biome.get(), version));
+        if (biomes.isPresent()) {
+            if (version.getDataPackVersion() < 33)
+                throw new IllegalArgumentException("Use single biome conditions in versions before 1.20.5");
+            JsonArray array = new JsonArray();
+            Arrays.stream(biomes.get()).map(biome -> generator.identifier(biome, version)).forEach(array::add);
+            object.add("biomes", array);
+        }
         if (dimension.isPresent())
             object.addProperty("dimension", generator.identifier(dimension.get(), version));
         if (fluid.isPresent()) {
