@@ -445,6 +445,5 @@ def main():
     log("All tests completed.")
 
     shutil.rmtree(TEMP, ignore_errors=True)
-
 if __name__ == "__main__":
     main()

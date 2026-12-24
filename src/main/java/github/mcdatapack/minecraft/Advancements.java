@@ -4460,7 +4460,18 @@ public class Advancements {
                 .criterion("loot", new AdvancementGenerator.PlayerGeneratesContainerLoot(
                         Optional.of(_ -> "chests/shipwreck_supply")
                 ));
-        generator.advancement("timo", "tab_timo/loot/shipwreck/treasure", Generator.Range.from(NETHER))
+        generator.advancement("timo", "tab_timo/loot/shipwreck/treasure", new Generator.Range(NETHER, SNIFFER.sub(1)))
+                .display(new AdvancementGenerator.Display()
+                        .icon(new AdvancementGenerator.Display.Icon(
+                                CHEST, false
+                        ))
+                        .title("I need Iron")
+                        .description("Loot a Treasure Chest in a Shipwreck"))
+                .parent(_ -> "timo:tab_timo/loot")
+                .criterion("loot", new AdvancementGenerator.PlayerGeneratesContainerLoot(
+                        Optional.of(_ -> "chests/shipwreck_treasure")
+                ));
+        generator.advancement("timo", "tab_timo/loot/shipwreck/treasure", Generator.Range.from(SNIFFER))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 COAST_ARMOR_TRIM_SMITHING_TEMPLATE, false

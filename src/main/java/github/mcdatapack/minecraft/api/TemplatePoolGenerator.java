@@ -33,6 +33,7 @@ public class TemplatePoolGenerator extends Generator.TypedGenerator {
     @Override
     protected JsonObject createJson(OverlayAccess.Overlay version) {
         JsonObject object = new JsonObject();
+        object.addProperty("name", namespace + ":" + fileName);
         object.addProperty("fallback", identifier(fallback, version));
         JsonArray elements = new JsonArray();
         for (Pair<Integer, SingePoolElement> pair : this.elements) {

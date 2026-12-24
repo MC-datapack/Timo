@@ -302,7 +302,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type",
-                    generator.identifier(v -> v < 15 ? "alternatives" : "any_of", version));
+                    generator.identifier(v -> v < 15 ? "alternative" : "any_of", version));
             JsonArray terms = new JsonArray();
             Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
             object.add("terms", terms);

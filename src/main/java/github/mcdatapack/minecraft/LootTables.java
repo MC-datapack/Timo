@@ -9518,7 +9518,92 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("patrick", "chests/village_ship", Generator.Range.from(STRUCTURE))
+        generator.lootTable("patrick", "chests/village_ship", new Generator.Range(STRUCTURE, ARMOR_TRIM.sub(1)))
+                .type(LootTableGenerator.LootContext.CHEST)
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f))),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                SALMON_SPAWN_EGG, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f))),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                COD_SPAWN_EGG, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                SPRUCE_LOG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                SPRUCE_PLANKS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f))),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CHARCOAL, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                FISHING_ROD, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                COOKED_COD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                COOKED_SALMON, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f))),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                EMERALD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.empty()
+                        )
+                ));
+        generator.lootTable("patrick", "chests/village_ship", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),

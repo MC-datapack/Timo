@@ -1,7 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "#minecraft:all_biomes_without_ocean",
-    "#minecraft:ocean"
-  ]
-}

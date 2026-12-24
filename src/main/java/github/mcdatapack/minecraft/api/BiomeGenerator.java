@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.OptionalInt;
 
 public class BiomeGenerator extends Generator.TypedGenerator {
+    private Category category;
     private double temperature, downfall;
     private boolean hasPrecipitation;
     private Effects effects;
@@ -23,6 +24,11 @@ public class BiomeGenerator extends Generator.TypedGenerator {
         generator.registerOverlay(49);
         generator.registerOverlay(90);
         generator.registerOverlay(111);
+    }
+
+    public BiomeGenerator category(Category category) {
+        this.category = category;
+        return this;
     }
 
     public BiomeGenerator temperature(double temperature) {
@@ -66,6 +72,8 @@ public class BiomeGenerator extends Generator.TypedGenerator {
             throw new IllegalArgumentException("Biomes require 1.16.2");
         JsonObject object = new JsonObject();
         if (version.getDataPackVersion() < 11) {
+            if (version.getDataPackVersion() <= 9)
+                object.addProperty("category", category.getName());
             object.addProperty("temperature", temperature);
             object.addProperty("downfall", downfall);
             object.addProperty("precipitation", hasPrecipitation ? (temperature < 0 ? "snow" : "rain") : "none");
@@ -627,15 +635,20 @@ public class BiomeGenerator extends Generator.TypedGenerator {
         return object;
     }
 
-    public record Spawner(Items.VersionId type, int weight, int minCount, int maxCount) {
-    }
+    public record Spawner(Items.VersionId type, int weight, int minCount, int maxCount) {}
 
     public record Spawners(Spawner[] creature, Spawner[] monster, Spawner[] ambient, Spawner[] axolotl,
                            Spawner[] undergroundWaterCreature, Spawner[] waterCreature,
-                           Spawner[] waterAmbient, Spawner[] misc) {
-    }
+                           Spawner[] waterAmbient, Spawner[] misc) {}
 
     public record Effects(int skyColor, int fogColor, int waterColor, int waterFogColor, int grassColor,
-                          int foliageColor, String ambientSound, OptionalInt dryFoliageColor) {
+                          int foliageColor, String ambientSound, OptionalInt dryFoliageColor) {}
+
+    public enum Category {
+        BEACH, DESERT, EXTREME_HILLS, FOREST, ICY, JUNGLE, MESA, MUSHROOM, MOUNTAIN, NETHER, NONE, OCEAN, PLAINS, RIVER, SAVANNA, SWAMP, TAIGA, THE_END, UNDERGROUND;
+
+        public String getName() {
+            return name().toLowerCase();
+        }
     }
 }

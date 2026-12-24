@@ -24,6 +24,7 @@ public class Biomes {
                 ));
 
         generator.biome("timo", "rich", Generator.Range.from(DIMENSIONS))
+                .category(BiomeGenerator.Category.PLAINS)
                 .temperature(.8)
                 .downfall(.4)
                 .hasPrecipitation(false)
@@ -78,6 +79,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:torchflower_patch")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
         generator.biome("timo", "acacia_forest", Generator.Range.from(DIMENSIONS))
+                .category(BiomeGenerator.Category.SAVANNA)
                 .temperature(1.2)
                 .downfall(.4)
                 .hasPrecipitation(false)
@@ -133,6 +135,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/acacia")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
         generator.biome("timo", "birch_forest", Generator.Range.from(DIMENSIONS))
+                .category(BiomeGenerator.Category.FOREST)
                 .temperature(.8)
                 .downfall(.4)
                 .hasPrecipitation(false)
@@ -188,6 +191,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/birch")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
         generator.biome("timo", "cherry_forest", Generator.Range.from(CHERRY))
+                .category(BiomeGenerator.Category.FOREST)
                 .temperature(.8)
                 .downfall(.4)
                 .hasPrecipitation(false)
@@ -243,6 +247,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/cherry")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
         generator.biome("timo", "oak_forest", Generator.Range.from(DIMENSIONS))
+                .category(BiomeGenerator.Category.FOREST)
                 .temperature(.8)
                 .downfall(.4)
                 .hasPrecipitation(false)
@@ -300,6 +305,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/dark_oak")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
         generator.biome("timo", "spruce_forest", Generator.Range.from(DIMENSIONS))
+                .category(BiomeGenerator.Category.FOREST)
                 .temperature(.5)
                 .downfall(.4)
                 .hasPrecipitation(false)

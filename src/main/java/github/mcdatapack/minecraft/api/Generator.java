@@ -87,12 +87,12 @@ public class Generator implements OverlayAccess {
         return campfireCooking(namespace, name, Range.create());
     }
 
-    public RecipeGenerator.SmithingTransform smithing_transform(String namespace, String name) {
-        return smithing_transform(namespace, name, Range.create());
+    public RecipeGenerator.SmithingTransform smithingTransform(String namespace, String name) {
+        return smithingTransform(namespace, name, Range.create());
     }
 
-    public RecipeGenerator.SmithingTrim smithing_trim(String namespace, String name) {
-        return smithing_trim(namespace, name, Range.create());
+    public RecipeGenerator.SmithingTrim smithingTrim(String namespace, String name) {
+        return smithingTrim(namespace, name, Range.create());
     }
 
 
@@ -138,13 +138,13 @@ public class Generator implements OverlayAccess {
         return generator;
     }
 
-    public RecipeGenerator.SmithingTransform smithing_transform(String namespace, String name, Range range) {
+    public RecipeGenerator.SmithingTransform smithingTransform(String namespace, String name, Range range) {
         RecipeGenerator.SmithingTransform generator = new RecipeGenerator.SmithingTransform(this, name, namespace, range);
         generators.add(Pair.of(range, generator));
         return generator;
     }
 
-    public RecipeGenerator.SmithingTrim smithing_trim(String namespace, String name, Range range) {
+    public RecipeGenerator.SmithingTrim smithingTrim(String namespace, String name, Range range) {
         RecipeGenerator.SmithingTrim generator = new RecipeGenerator.SmithingTrim(this, name, namespace, range);
         generators.add(Pair.of(range, generator));
         return generator;

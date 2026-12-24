@@ -52,52 +52,79 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/M:/Datapacks/Timo-dev/test/_temp/1.21.2/libraries/org/joml/joml/1.10.5/joml-1.10.5.jar)
 WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-[15:54:10] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
-[15:54:10] [ServerMain/INFO]: Found new data pack file/1.20, loading it automatically
-[15:54:11] [ServerMain/ERROR]: Registry loading errors:
-> Errors in registry minecraft:root:
->> Errors in element minecraft:worldgen/biome:
-java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/biome]: [minecraft:pale_garden]
-	at jy.n(SourceFile:306)
-	at alu.b(SourceFile:190)
-	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
-	at alu.a(SourceFile:187)
-	at alu.a(SourceFile:166)
-	at amx.a(SourceFile:41)
-	at net.minecraft.server.Main.a(SourceFile:184)
-	at ae.a(SourceFile:1073)
-	at ae.c(SourceFile:1067)
-	at net.minecraft.server.Main.main(SourceFile:182)
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54)
-	at java.base/java.lang.Thread.run(Thread.java:1474)
-
-[15:54:11] [ServerMain/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
-java.util.concurrent.ExecutionException: z: Registry Loading
-	at java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2094) ~[?:?]
-	at net.minecraft.server.Main.main(SourceFile:229) [server-1.21.2.jar:?]
-	at net.minecraft.bundler.Main.lambda$run$0(Main.java:54) [server.jar:?]
-	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
-Caused by: z: Registry Loading
-	at alu.c(SourceFile:269) ~[server-1.21.2.jar:?]
-	at alu.a(SourceFile:234) ~[server-1.21.2.jar:?]
-	at alu.a(SourceFile:201) ~[server-1.21.2.jar:?]
-	at alu.a(SourceFile:166) ~[server-1.21.2.jar:?]
-	at amx.a(SourceFile:41) ~[server-1.21.2.jar:?]
-	at net.minecraft.server.Main.a(SourceFile:184) ~[server-1.21.2.jar:?]
-	at ae.a(SourceFile:1073) ~[server-1.21.2.jar:?]
-	at ae.c(SourceFile:1067) ~[server-1.21.2.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) ~[server-1.21.2.jar:?]
-	... 2 more
-Caused by: java.lang.IllegalStateException: Failed to load registries due to errors
-	at alu.c(SourceFile:253) ~[server-1.21.2.jar:?]
-	at alu.a(SourceFile:234) ~[server-1.21.2.jar:?]
-	at alu.a(SourceFile:201) ~[server-1.21.2.jar:?]
-	at alu.a(SourceFile:166) ~[server-1.21.2.jar:?]
-	at amx.a(SourceFile:41) ~[server-1.21.2.jar:?]
-	at net.minecraft.server.Main.a(SourceFile:184) ~[server-1.21.2.jar:?]
-	at ae.a(SourceFile:1073) ~[server-1.21.2.jar:?]
-	at ae.c(SourceFile:1067) ~[server-1.21.2.jar:?]
-	at net.minecraft.server.Main.main(SourceFile:182) ~[server-1.21.2.jar:?]
-	... 2 more
+[21:53:55] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[21:53:55] [ServerMain/INFO]: Found new data pack file/1.20, loading it automatically
+[21:53:56] [ServerMain/INFO]: No existing world data, creating new world
+[21:53:56] [Worker-Main-3/ERROR]: Couldn't parse data file 'minecraft:chests/trial_chambers/corridor' from 'minecraft:loot_table/chests/trial_chambers/corridor.json': DataResult.Error['Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: minecraft:copper_torch': ewt@60c82f53]
+[21:53:56] [Worker-Main-3/ERROR]: Couldn't parse data file 'minecraft:chests/trial_chambers/intersection' from 'minecraft:loot_table/chests/trial_chambers/intersection.json': DataResult.Error['Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: minecraft:diamond_spear': ewt@1316bd3f]
+[21:53:56] [Worker-Main-3/ERROR]: Couldn't parse data file 'minecraft:chests/trial_chambers/intersection_barrel' from 'minecraft:loot_table/chests/trial_chambers/intersection_barrel.json': DataResult.Error['Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: minecraft:netherite_spear; Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: minecraft:diamond_spear': ewt@189f4f23]
+[21:53:57] [ServerMain/INFO]: Loaded 1671 recipes
+[21:53:57] [ServerMain/INFO]: Loaded 1918 advancements
+[21:53:57] [Server thread/INFO]: Starting minecraft server version 1.21.2
+[21:53:57] [Server thread/INFO]: Loading properties
+[21:53:57] [Server thread/INFO]: Default game type: SURVIVAL
+[21:53:57] [Server thread/INFO]: Generating keypair
+[21:53:57] [Server thread/INFO]: Starting Minecraft server on *:25539
+[21:53:57] [Server thread/INFO]: Using default channel type
+[21:53:57] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[21:53:57] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[21:53:57] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[21:53:57] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[21:53:57] [Server thread/INFO]: Preparing level "world"
+[21:53:59] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[21:53:59] [Worker-Main-12/INFO]: Preparing spawn area: 2%
+[21:53:59] [Worker-Main-11/INFO]: Preparing spawn area: 2%
+[21:54:00] [Worker-Main-17/INFO]: Preparing spawn area: 18%
+[21:54:00] [Worker-Main-14/INFO]: Preparing spawn area: 51%
+[21:54:01] [Server thread/INFO]: Time elapsed: 1618 ms
+[21:54:01] [Server thread/INFO]: Done (3.501s)! For help, type "help"
+[21:54:02] [Server thread/INFO]: Saving the game (this may take a moment!)
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (cherry_grove): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
+[21:54:02] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[21:54:02] [Server thread/INFO]: Saved the game
+[21:54:05] [Server thread/INFO]: Stopping the server
+[21:54:05] [Server thread/INFO]: Stopping server
+[21:54:05] [Server thread/INFO]: Saving players
+[21:54:05] [Server thread/INFO]: Saving worlds
+[21:54:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/mushroom_fields
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/basalt_deltas
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:rich
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/flower_forest
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/cherry_grove
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/warm_ocean
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_frozen_ocean
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/badlands
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_lukewarm_ocean
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/soul_sand_valley
+[21:54:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/swamp
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (cherry_grove): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
+[21:54:06] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
