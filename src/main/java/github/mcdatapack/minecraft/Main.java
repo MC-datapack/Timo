@@ -12,6 +12,7 @@ public class Main {
     public static final OverlayAccess.Overlay DIMENSIONS = new OverlayAccess.MinecraftVersionOverlay("1.16.2");
     public static final OverlayAccess.Overlay DEEPSLATE = new OverlayAccess.MinecraftVersionOverlay("1.17");
     public static final OverlayAccess.Overlay FEATURES = new OverlayAccess.MinecraftVersionOverlay("1.18");
+    public static final OverlayAccess.Overlay TAGS = new OverlayAccess.MinecraftVersionOverlay("1.18.2");
     public static final OverlayAccess.Overlay STRUCTURE = new OverlayAccess.MinecraftVersionOverlay("1.19");
     public static final OverlayAccess.Overlay ARMOR_TRIM = new OverlayAccess.MinecraftVersionOverlay("23w03a");
     public static final OverlayAccess.Overlay CHERRY = new OverlayAccess.MinecraftVersionOverlay("1.19.4");
@@ -48,7 +49,7 @@ public class Main {
         generator.registerOverlay(DIMENSIONS);
         generator.registerOverlay(DEEPSLATE);
         generator.registerOverlay(FEATURES);
-        generator.registerOverlay(new OverlayAccess.MinecraftVersionOverlay("1.18.2"));
+        generator.registerOverlay(TAGS);
         generator.registerOverlay(STRUCTURE);
         generator.registerOverlay(ARMOR_TRIM);
         generator.registerOverlay(CHERRY);

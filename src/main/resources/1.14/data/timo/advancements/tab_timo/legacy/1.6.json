@@ -15,15 +15,9 @@
     "horse": {
       "trigger": "minecraft:tame_animal",
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:horse"
-            }
-          }
-        ]
+        "entity": {
+          "type": "minecraft:horse"
+        }
       }
     }
   }

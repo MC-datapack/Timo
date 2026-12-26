@@ -1,23 +1,23 @@
 {
-  "type": "minecraft:chest",
+  "type": "chest",
   "pools": [
     {
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:end_portal_frame",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.03125
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 12
               },
@@ -31,13 +31,13 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:end_stone",
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 16
               },
@@ -51,17 +51,17 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:iron_boots",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30,
               "treasure": true
             }
@@ -73,17 +73,17 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:iron_leggings",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30,
               "treasure": true
             }
@@ -95,17 +95,17 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:iron_chestplate",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30,
               "treasure": true
             }
@@ -117,30 +117,30 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:carved_pumpkin"
         }
       ]
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 3
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:iron_sword",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30,
               "treasure": true
             }
@@ -150,23 +150,23 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 3
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:iron_pickaxe",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30,
               "treasure": true
             }
@@ -178,19 +178,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:ender_pearl",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 8
               },
@@ -204,19 +204,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:ender_eye",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 12
               },

@@ -229,6 +229,8 @@ def selectDatapack(version):
             folder = "1.19.4"
         elif release >= (1, 19, 0):
             folder = "1.19"
+        elif release >= (1, 18, 2):
+            folder = "1.18.2"
         elif release >= (1, 18, 0):
             folder = "1.18"
         elif release >= (1, 17, 0):

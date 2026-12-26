@@ -1,23 +1,23 @@
 {
-  "type": "minecraft:chest",
+  "type": "chest",
   "pools": [
     {
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:experience_bottle",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 16
               },
@@ -31,13 +31,13 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:firework_rocket",
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 16
               },
@@ -51,13 +51,13 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:paper",
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 16
               },
@@ -71,19 +71,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:bookshelf",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 16
               },
@@ -97,19 +97,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:oak_log",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 8
               },
@@ -123,13 +123,13 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:oak_planks",
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 16
               },
@@ -143,11 +143,11 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:compass",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ]
@@ -158,13 +158,13 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:book",
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 20
               },
@@ -176,25 +176,25 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 4
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:book",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 24,
                 "max": 36
               },

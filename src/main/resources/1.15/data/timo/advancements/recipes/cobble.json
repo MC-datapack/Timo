@@ -27,36 +27,6 @@
           },
           {
             "items": [
-              "minecraft:deepslate"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:tuff"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:cobbled_deepslate"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:netherrack"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:basalt"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:blackstone"
-            ]
-          },
-          {
-            "items": [
               "minecraft:end_stone"
             ]
           }

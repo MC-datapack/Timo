@@ -55,7 +55,7 @@ public class DimensionGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("fixed"));
+            object.addProperty("type", generator.identifier("fixed", version));
             object.addProperty("biome", generator.identifier(biome, version));
             return object;
         }
@@ -80,7 +80,7 @@ public class DimensionGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("multi_noise"));
+            object.addProperty("type", generator.identifier("multi_noise", version));
             JsonArray biomes = new JsonArray();
             for (Pair<Items.VersionId, NoiseConfig> pair : this.biomes) {
                 JsonObject entry = new JsonObject();

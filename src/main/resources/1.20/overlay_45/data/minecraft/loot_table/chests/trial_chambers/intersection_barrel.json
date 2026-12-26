@@ -235,20 +235,11 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:diamond_spear",
-          "weight": 10
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:netherite_pickaxe"
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:netherite_axe"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:netherite_spear"
         }
       ],
       "functions": [

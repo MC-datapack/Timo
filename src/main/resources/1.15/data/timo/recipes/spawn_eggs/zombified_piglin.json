@@ -3,10 +3,10 @@
   "ingredients": [
     [
       {
-        "item": "minecraft:piglin_spawn_egg"
+        "item": "minecraft:gold_block"
       },
       {
-        "item": "minecraft:piglin_brute_spawn_egg"
+        "item": "minecraft:zombie_spawn_egg"
       }
     ]
   ],

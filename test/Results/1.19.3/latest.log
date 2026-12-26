@@ -1,90 +1,87 @@
-[21:48:40] [ServerMain/INFO]: Building unoptimized datafixer
-[21:48:41] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[21:48:41] [ServerMain/INFO]: Found new data pack file/1.19, loading it automatically
-[21:48:42] [Worker-Main-4/ERROR]: Couldn't load tag minecraft:village as it is missing following references: patrick:village_cherry (from file/1.19)
-[21:48:42] [ServerMain/INFO]: Loaded 7 recipes
-[21:48:42] [ServerMain/ERROR]: Couldn't load advancement timo:tab_timo/legacy/b1.9pre6: Task Advancement{parentId=timo:tab_timo/legacy/b1.9pre5, display=al@76236f55, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=dj$a@244ddf2}, criteria={ender_dragon=ah@4cb71185}, requirements=[[ender_dragon]]}
-[21:48:42] [ServerMain/INFO]: Loaded 1550 advancements
-[21:48:42] [Server thread/INFO]: Starting minecraft server version 1.19.3
-[21:48:42] [Server thread/INFO]: Loading properties
-[21:48:42] [Server thread/INFO]: Default game type: SURVIVAL
-[21:48:42] [Server thread/INFO]: Generating keypair
-[21:48:42] [Server thread/INFO]: Starting Minecraft server on *:25550
-[21:48:42] [Server thread/INFO]: Using default channel type
-[21:48:42] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[21:48:42] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[21:48:42] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[21:48:42] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[21:48:42] [Server thread/INFO]: Preparing level "world"
-[21:48:44] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
-[21:48:45] [Worker-Main-2/INFO]: Preparing spawn area: 0%
-[21:48:45] [Worker-Main-19/INFO]: Preparing spawn area: 0%
-[21:48:45] [Worker-Main-3/INFO]: Preparing spawn area: 0%
-[21:48:46] [Worker-Main-2/INFO]: Preparing spawn area: 2%
-[21:48:46] [Worker-Main-18/INFO]: Preparing spawn area: 6%
-[21:48:47] [Worker-Main-14/INFO]: Preparing spawn area: 9%
-[21:48:47] [Worker-Main-19/INFO]: Preparing spawn area: 15%
-[21:48:48] [Worker-Main-6/INFO]: Preparing spawn area: 18%
-[21:48:48] [Worker-Main-18/INFO]: Preparing spawn area: 23%
-[21:48:49] [Worker-Main-14/INFO]: Preparing spawn area: 27%
-[21:48:49] [Worker-Main-14/INFO]: Preparing spawn area: 33%
-[21:48:50] [Worker-Main-9/INFO]: Preparing spawn area: 38%
-[21:48:50] [Worker-Main-17/INFO]: Preparing spawn area: 44%
-[21:48:51] [Worker-Main-16/INFO]: Preparing spawn area: 48%
-[21:48:51] [Worker-Main-1/INFO]: Preparing spawn area: 54%
-[21:48:52] [Worker-Main-1/INFO]: Preparing spawn area: 59%
-[21:48:52] [Worker-Main-14/INFO]: Preparing spawn area: 65%
-[21:48:53] [Worker-Main-10/INFO]: Preparing spawn area: 70%
-[21:48:53] [Worker-Main-12/INFO]: Preparing spawn area: 75%
-[21:48:54] [Worker-Main-7/INFO]: Preparing spawn area: 81%
-[21:48:54] [Worker-Main-7/INFO]: Preparing spawn area: 87%
-[21:48:55] [Worker-Main-6/INFO]: Preparing spawn area: 92%
-[21:48:55] [Server thread/INFO]: Time elapsed: 10982 ms
-[21:48:55] [Server thread/INFO]: Done (12.860s)! For help, type "help"
-[21:48:56] [Server thread/INFO]: Saving the game (this may take a moment!)
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[21:48:57] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
-[21:48:57] [Server thread/INFO]: Saved the game
-[21:48:59] [Server thread/INFO]: Stopping the server
-[21:48:59] [Server thread/INFO]: Stopping server
-[21:48:59] [Server thread/INFO]: Saving players
-[21:48:59] [Server thread/INFO]: Saving worlds
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:rich
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_frozen_ocean
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/soul_sand_valley
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/swamp
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_lukewarm_ocean
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/mushroom_fields
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/badlands
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/warm_ocean
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/flower_forest
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/basalt_deltas
-[21:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[21:49:00] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[03:13:41] [ServerMain/INFO]: Building unoptimized datafixer
+[03:13:42] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[03:13:42] [ServerMain/INFO]: Found new data pack file/1.19, loading it automatically
+[03:13:43] [ServerMain/INFO]: Loaded 7 recipes
+[03:13:43] [ServerMain/INFO]: Loaded 1547 advancements
+[03:13:43] [Server thread/INFO]: Starting minecraft server version 1.19.3
+[03:13:43] [Server thread/INFO]: Loading properties
+[03:13:43] [Server thread/INFO]: Default game type: SURVIVAL
+[03:13:43] [Server thread/INFO]: Generating keypair
+[03:13:43] [Server thread/INFO]: Starting Minecraft server on *:25550
+[03:13:43] [Server thread/INFO]: Using default channel type
+[03:13:44] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[03:13:44] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[03:13:44] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[03:13:44] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[03:13:44] [Server thread/INFO]: Preparing level "world"
+[03:13:46] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[03:13:46] [Worker-Main-5/INFO]: Preparing spawn area: 0%
+[03:13:46] [Worker-Main-8/INFO]: Preparing spawn area: 0%
+[03:13:47] [Worker-Main-5/INFO]: Preparing spawn area: 0%
+[03:13:47] [Worker-Main-12/INFO]: Preparing spawn area: 3%
+[03:13:48] [Worker-Main-9/INFO]: Preparing spawn area: 5%
+[03:13:48] [Worker-Main-3/INFO]: Preparing spawn area: 10%
+[03:13:49] [Worker-Main-8/INFO]: Preparing spawn area: 13%
+[03:13:49] [Worker-Main-17/INFO]: Preparing spawn area: 19%
+[03:13:50] [Worker-Main-15/INFO]: Preparing spawn area: 24%
+[03:13:50] [Worker-Main-11/INFO]: Preparing spawn area: 28%
+[03:13:51] [Worker-Main-2/INFO]: Preparing spawn area: 34%
+[03:13:51] [Worker-Main-18/INFO]: Preparing spawn area: 40%
+[03:13:52] [Worker-Main-3/INFO]: Preparing spawn area: 45%
+[03:13:52] [Worker-Main-3/INFO]: Preparing spawn area: 52%
+[03:13:53] [Worker-Main-3/INFO]: Preparing spawn area: 57%
+[03:13:53] [Worker-Main-11/INFO]: Preparing spawn area: 64%
+[03:13:54] [Worker-Main-19/INFO]: Preparing spawn area: 71%
+[03:13:54] [Worker-Main-14/INFO]: Preparing spawn area: 75%
+[03:13:55] [Worker-Main-6/INFO]: Preparing spawn area: 83%
+[03:13:55] [Worker-Main-18/INFO]: Preparing spawn area: 87%
+[03:13:56] [Worker-Main-12/INFO]: Preparing spawn area: 92%
+[03:13:56] [Server thread/INFO]: Time elapsed: 10369 ms
+[03:13:56] [Server thread/INFO]: Done (12.343s)! For help, type "help"
+[03:13:58] [Server thread/INFO]: Saving the game (this may take a moment!)
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[03:13:58] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[03:13:58] [Server thread/INFO]: Saved the game
+[03:14:01] [Server thread/INFO]: Stopping the server
+[03:14:01] [Server thread/INFO]: Stopping server
+[03:14:01] [Server thread/INFO]: Saving players
+[03:14:01] [Server thread/INFO]: Saving worlds
+[03:14:01] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[03:14:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:rich
+[03:14:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[03:14:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_frozen_ocean
+[03:14:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/soul_sand_valley
+[03:14:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/swamp
+[03:14:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/deep_lukewarm_ocean
+[03:14:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/mushroom_fields
+[03:14:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/badlands
+[03:14:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/warm_ocean
+[03:14:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/flower_forest
+[03:14:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/timo:single_biome/basalt_deltas
+[03:14:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (rich): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_frozen_ocean): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (soul_sand_valley): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (swamp): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_lukewarm_ocean): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (mushroom_fields): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (badlands): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (warm_ocean): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (flower_forest): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (basalt_deltas): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[03:14:02] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

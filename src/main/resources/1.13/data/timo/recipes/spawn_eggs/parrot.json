@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:crafting_shaped",
+  "type": "crafting_shaped",
   "key": {
     "a": {
       "item": "minecraft:feather"
     },
     "b": {
-      "item": "minecraft:red_dye"
+      "item": "minecraft:rose_red"
     }
   },
   "pattern": [

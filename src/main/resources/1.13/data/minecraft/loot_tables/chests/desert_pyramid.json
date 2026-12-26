@@ -1,23 +1,23 @@
 {
-  "type": "minecraft:chest",
+  "type": "chest",
   "pools": [
     {
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:bone",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.7
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 19
               },
@@ -31,19 +31,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:gunpowder",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.8
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 19
               },
@@ -57,13 +57,13 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:sand",
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 3,
                 "max": 24
               },
@@ -77,19 +77,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:spider_spawn_egg",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.3
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 3
               },
@@ -103,19 +103,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:husk_spawn_egg",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.2
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 3
               },
@@ -129,26 +129,26 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.295
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 6
               },
               "add": false,
               "conditions": [
                 {
-                  "condition": "minecraft:random_chance",
+                  "condition": "random_chance",
                   "chance": 0.25
                 }
               ]
@@ -161,26 +161,26 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:emerald",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.455
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 8
               },
               "add": false,
               "conditions": [
                 {
-                  "condition": "minecraft:random_chance",
+                  "condition": "random_chance",
                   "chance": 0.455
                 }
               ]
@@ -193,26 +193,26 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:gold_ingot",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 2,
                 "max": 16
               },
               "add": false,
               "conditions": [
                 {
-                  "condition": "minecraft:random_chance",
+                  "condition": "random_chance",
                   "chance": 0.6
                 }
               ]
@@ -225,26 +225,26 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:iron_ingot",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.7
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 2,
                 "max": 16
               },
               "add": false,
               "conditions": [
                 {
-                  "condition": "minecraft:random_chance",
+                  "condition": "random_chance",
                   "chance": 0.75
                 }
               ]
@@ -257,17 +257,17 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:book",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.1
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": 30,
               "add": false
             }
@@ -279,26 +279,26 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:golden_apple",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.3
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 8
               },
               "add": false,
               "conditions": [
                 {
-                  "condition": "minecraft:random_chance",
+                  "condition": "random_chance",
                   "chance": 0.55
                 }
               ]
@@ -311,26 +311,26 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:enchanted_golden_apple",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.1
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 3
               },
               "add": false,
               "conditions": [
                 {
-                  "condition": "minecraft:random_chance",
+                  "condition": "random_chance",
                   "chance": 0.2
                 }
               ]

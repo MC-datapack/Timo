@@ -21,7 +21,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:location_check",
+            "condition": "location_check",
             "predicate": {
               "structure": "minecraft:jungle_pyramid"
             }
@@ -34,7 +34,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:location_check",
+            "condition": "location_check",
             "predicate": {
               "structure": "minecraft:desert_pyramid"
             }

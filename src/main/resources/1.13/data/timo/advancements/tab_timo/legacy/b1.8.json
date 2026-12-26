@@ -53,15 +53,9 @@
     "silverfish": {
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:silverfish"
-            }
-          }
-        ]
+        "entity": {
+          "type": "minecraft:silverfish"
+        }
       }
     },
     "village": {
@@ -69,7 +63,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:location_check",
+            "condition": "location_check",
             "predicate": {
               "structure": "minecraft:village_plains"
             }
@@ -104,15 +98,9 @@
     "enderman": {
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:enderman"
-            }
-          }
-        ]
+        "entity": {
+          "type": "minecraft:enderman"
+        }
       }
     }
   }

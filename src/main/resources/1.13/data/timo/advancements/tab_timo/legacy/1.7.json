@@ -17,7 +17,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:location_check",
+            "condition": "location_check",
             "predicate": {
               "biome": "minecraft:dark_forest"
             }
@@ -30,7 +30,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:location_check",
+            "condition": "location_check",
             "predicate": {
               "biome": "minecraft:savanna"
             }

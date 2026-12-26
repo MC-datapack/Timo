@@ -1,18 +1,6 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_powder_snow_bucket": {
-      "trigger": "minecraft:inventory_changed",
-      "conditions": {
-        "items": [
-          {
-            "items": [
-              "minecraft:powder_snow_bucket"
-            ]
-          }
-        ]
-      }
-    },
     "has_skeleton_spawn_egg": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
@@ -20,6 +8,18 @@
           {
             "items": [
               "minecraft:skeleton_spawn_egg"
+            ]
+          }
+        ]
+      }
+    },
+    "has_snow_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:snow_block"
             ]
           }
         ]

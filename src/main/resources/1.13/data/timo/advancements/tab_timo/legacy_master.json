@@ -18,7 +18,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -36,7 +36,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -54,7 +54,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -72,7 +72,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -90,7 +90,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -108,7 +108,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -126,7 +126,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -144,7 +144,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -162,7 +162,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -180,7 +180,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -198,7 +198,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -216,7 +216,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -234,7 +234,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -252,7 +252,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -270,7 +270,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -288,7 +288,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -306,7 +306,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -324,7 +324,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -342,7 +342,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -360,7 +360,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -378,7 +378,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -396,7 +396,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -414,7 +414,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -432,7 +432,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -450,7 +450,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -468,7 +468,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -486,7 +486,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -504,7 +504,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -522,7 +522,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -540,7 +540,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -558,7 +558,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -576,7 +576,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -594,7 +594,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -612,7 +612,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -630,7 +630,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -648,7 +648,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -666,7 +666,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -684,7 +684,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -702,7 +702,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -720,7 +720,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -738,7 +738,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -756,7 +756,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -774,7 +774,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -792,7 +792,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -810,7 +810,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -828,7 +828,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -846,7 +846,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -864,7 +864,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -882,7 +882,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -900,7 +900,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -918,7 +918,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -936,7 +936,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -954,7 +954,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -972,7 +972,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -990,7 +990,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -1008,7 +1008,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -1026,7 +1026,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -1044,7 +1044,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -1062,7 +1062,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -1080,7 +1080,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -1098,7 +1098,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -1116,7 +1116,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -1134,7 +1134,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -1152,7 +1152,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -1170,7 +1170,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {
@@ -1188,7 +1188,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:entity_properties",
+            "condition": "entity_properties",
             "entity": "this",
             "predicate": {
               "player": {

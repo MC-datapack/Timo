@@ -15,29 +15,17 @@
     "stray": {
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:stray"
-            }
-          }
-        ]
+        "entity": {
+          "type": "minecraft:stray"
+        }
       }
     },
     "husk": {
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:husk"
-            }
-          }
-        ]
+        "entity": {
+          "type": "minecraft:husk"
+        }
       }
     }
   }

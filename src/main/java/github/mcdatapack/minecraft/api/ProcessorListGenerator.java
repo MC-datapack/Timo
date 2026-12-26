@@ -41,7 +41,7 @@ public class ProcessorListGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject createJson(OverlayAccess.Overlay overlay, ProcessorListGenerator generator) {
             JsonObject object = new JsonObject();
-            object.addProperty("processor_type", generator.identifier("rule"));
+            object.addProperty("processor_type", generator.identifier("rule", overlay));
             JsonArray rules = new JsonArray();
             for (Rule rule : this.rules) {
                 JsonObject oRule = new JsonObject();
@@ -104,7 +104,7 @@ public class ProcessorListGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject createJson(OverlayAccess.Overlay overlay, ProcessorListGenerator generator) {
             JsonObject object = new JsonObject();
-            object.addProperty("predicate_type", generator.identifier("always_true"));
+            object.addProperty("predicate_type", generator.identifier("always_true", overlay));
             return object;
         }
     }
@@ -113,7 +113,7 @@ public class ProcessorListGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject createJson(OverlayAccess.Overlay overlay, ProcessorListGenerator generator) {
             JsonObject object = new JsonObject();
-            object.addProperty("predicate_type", generator.identifier("block_match"));
+            object.addProperty("predicate_type", generator.identifier("block_match", overlay));
             object.addProperty("block", generator.identifier(block, overlay));
             return object;
         }
@@ -123,7 +123,7 @@ public class ProcessorListGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject createJson(OverlayAccess.Overlay overlay, ProcessorListGenerator generator) {
             JsonObject object = new JsonObject();
-            object.addProperty("predicate_type", generator.identifier("blockstate_match"));
+            object.addProperty("predicate_type", generator.identifier("blockstate_match", overlay));
             JsonObject state = new JsonObject();
             state.addProperty(overlay.index() < 115 ? "Name" : "id", generator.identifier(block, overlay));
             JsonObject properties = new JsonObject();
@@ -139,7 +139,7 @@ public class ProcessorListGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject createJson(OverlayAccess.Overlay overlay, ProcessorListGenerator generator) {
             JsonObject object = new JsonObject();
-            object.addProperty("predicate_type", generator.identifier("random_block_match"));
+            object.addProperty("predicate_type", generator.identifier("random_block_match", overlay));
             object.addProperty("block", generator.identifier(block, overlay));
             object.addProperty("probability", chance);
             return object;
@@ -150,7 +150,7 @@ public class ProcessorListGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject createJson(OverlayAccess.Overlay overlay, ProcessorListGenerator generator) {
             JsonObject object = new JsonObject();
-            object.addProperty("predicate_type", generator.identifier("random_blockstate_match"));
+            object.addProperty("predicate_type", generator.identifier("random_blockstate_match", overlay));
             JsonObject state = new JsonObject();
             state.addProperty(overlay.index() < 115 ? "Name" : "id", generator.identifier(block, overlay));
             JsonObject properties = new JsonObject();
@@ -167,7 +167,7 @@ public class ProcessorListGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject createJson(OverlayAccess.Overlay overlay, ProcessorListGenerator generator) {
             JsonObject object = new JsonObject();
-            object.addProperty("predicate_type", generator.identifier("tag_match"));
+            object.addProperty("predicate_type", generator.identifier("tag_match", overlay));
             object.addProperty("tag", generator.identifier(tag, overlay));
             return object;
         }

@@ -24,18 +24,6 @@
           }
         ]
       }
-    },
-    "has_goat_horn": {
-      "trigger": "minecraft:inventory_changed",
-      "conditions": {
-        "items": [
-          {
-            "items": [
-              "minecraft:goat_horn"
-            ]
-          }
-        ]
-      }
     }
   },
   "rewards": {

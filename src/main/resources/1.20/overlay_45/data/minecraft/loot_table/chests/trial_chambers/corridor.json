@@ -41,11 +41,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:copper_torch",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:soul_torch",
           "weight": 1
         }

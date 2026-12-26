@@ -10,20 +10,7 @@ import static github.mcdatapack.minecraft.Main.*;
 
 public class Biomes {
     public static void generateBiomes(Generator generator) {
-            generator.biome("minecraft", "cherry_grove", new Generator.Range(CHERRY, CAMEL.sub(1)))
-                .effects(new BiomeGenerator.Effects(-1, -1, -1, -1, -1, -1, "", OptionalInt.empty()))
-                .spawners(new BiomeGenerator.Spawners(
-                        new BiomeGenerator.Spawner[0],
-                        new BiomeGenerator.Spawner[0],
-                        new BiomeGenerator.Spawner[0],
-                        new BiomeGenerator.Spawner[0],
-                        new BiomeGenerator.Spawner[0],
-                        new BiomeGenerator.Spawner[0],
-                        new BiomeGenerator.Spawner[0],
-                        new BiomeGenerator.Spawner[0]
-                ));
-
-        generator.biome("timo", "rich", Generator.Range.from(DIMENSIONS))
+        generator.biome("timo", "rich", Generator.Range.from(STRUCTURE))
                 .category(BiomeGenerator.Category.PLAINS)
                 .temperature(.8)
                 .downfall(.4)
@@ -78,7 +65,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:pitcher_plant_patch")
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:torchflower_patch")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
-        generator.biome("timo", "acacia_forest", Generator.Range.from(DIMENSIONS))
+        generator.biome("timo", "acacia_forest", Generator.Range.from(STRUCTURE))
                 .category(BiomeGenerator.Category.SAVANNA)
                 .temperature(1.2)
                 .downfall(.4)
@@ -134,7 +121,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:torchflower_patch")
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/acacia")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
-        generator.biome("timo", "birch_forest", Generator.Range.from(DIMENSIONS))
+        generator.biome("timo", "birch_forest", Generator.Range.from(STRUCTURE))
                 .category(BiomeGenerator.Category.FOREST)
                 .temperature(.8)
                 .downfall(.4)
@@ -190,7 +177,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:torchflower_patch")
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/birch")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
-        generator.biome("timo", "cherry_forest", Generator.Range.from(CHERRY))
+        generator.biome("timo", "cherry_forest", Generator.Range.from(CAMEL))
                 .category(BiomeGenerator.Category.FOREST)
                 .temperature(.8)
                 .downfall(.4)
@@ -246,7 +233,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:torchflower_patch")
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/cherry")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
-        generator.biome("timo", "oak_forest", Generator.Range.from(DIMENSIONS))
+        generator.biome("timo", "oak_forest", Generator.Range.from(STRUCTURE))
                 .category(BiomeGenerator.Category.FOREST)
                 .temperature(.8)
                 .downfall(.4)
@@ -304,7 +291,7 @@ public class Biomes {
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/fancy_oak")
                 .feature(DecorationStep.VEGETAL_DECORATION, _ -> "timo:rich/dark_oak")
                 .feature(DecorationStep.TOP_LAYER_MODIFICATION, _ -> "freeze_top_layer");
-        generator.biome("timo", "spruce_forest", Generator.Range.from(DIMENSIONS))
+        generator.biome("timo", "spruce_forest", Generator.Range.from(STRUCTURE))
                 .category(BiomeGenerator.Category.FOREST)
                 .temperature(.5)
                 .downfall(.4)

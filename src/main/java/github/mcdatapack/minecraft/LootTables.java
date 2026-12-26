@@ -1248,15 +1248,6 @@ public class LootTables {
                                 List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 11), false))),
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.6f)))
                         )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                BAMBOO, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(2, 9), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.8f)))
-                        )
                 ));
         generator.lootTable("minecraft", "chests/jungle_temple", new Generator.Range(VILLAGE_AND_PILLAGE, Main.DEEPSLATE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
@@ -2235,7 +2226,245 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("minecraft", "chests/ruined_portal", Generator.Range.from(NETHER))
+        generator.lootTable("minecraft", "chests/ruined_portal", new Generator.Range(NETHER, Main.DEEPSLATE.sub(1)))
+                .type(LootTableGenerator.LootContext.CHEST)
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                NETHERRACK, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.75f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                NETHER_QUARTZ_ORE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                NETHER_GOLD_ORE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CLOCK, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.125f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                BELL, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.125f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                ZOGLIN_SPAWN_EGG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 3), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.05f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                ZOMBIFIED_PIGLIN_SPAWN_EGG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 3), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.3f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLD_BLOCK, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 4), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.125f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLD_INGOT, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                FIRE_CHARGE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 12), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                FLINT_AND_STEEL, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 3), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                FLINT, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                ENCHANTED_GOLDEN_APPLE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.05f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_APPLE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 4), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.125f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_CARROT, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_HORSE_ARMOR, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 2), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_HOE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_SHOVEL, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_PICKAXE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_AXE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_SWORD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_HELMET, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_HELMET, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_LEGGINGS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_BOOTS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                OBSIDIAN, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                CRYING_OBSIDIAN, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.empty()
+                        )
+                ));
+        generator.lootTable("minecraft", "chests/ruined_portal", Generator.Range.from(Main.DEEPSLATE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -2594,7 +2823,155 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("minecraft", "chests/shipwreck_supply", Generator.Range.to(Main.DEEPSLATE.sub(1)))
+        generator.lootTable("minecraft", "chests/shipwreck_supply", Generator.Range.to(VILLAGE_AND_PILLAGE.sub(1)))
+                .type(LootTableGenerator.LootContext.CHEST)
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                SPONGE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 4), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                BUCKET, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                PAPER, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 24), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GUNPOWDER, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CARROT_CROP, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                POTATO_CROP, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CHAINMAIL_HELMET, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CHAINMAIL_CHESTPLATE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CHAINMAIL_LEGGINGS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CHAINMAIL_BOOTS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                COOKED_COD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 32), false))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                COOKED_SALMON, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 27), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                OAK_BOAT, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f))),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                SPRUCE_LOG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                OAK_LOG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                DARK_OAK_LOG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                SPRUCE_LOG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 24), false))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                OAK_LOG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 24), false))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                DARK_OAK_LOG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 24), false))),
+                                Optional.empty()
+                        )
+                ));
+        generator.lootTable("minecraft", "chests/shipwreck_supply", new Generator.Range(VILLAGE_AND_PILLAGE, Main.DEEPSLATE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -4830,7 +5207,204 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("minecraft", "chests/woodland_mansion", Generator.Range.to(ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/woodland_mansion", Generator.Range.to(VILLAGE_AND_PILLAGE.sub(1)))
+                .type(LootTableGenerator.LootContext.CHEST)
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                LEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 3), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_HOE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                EVOKER_SPAWN_EGG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 2), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.3f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                VINDICATOR_SPAWN_EGG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 2), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.3f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DARK_OAK_PLANKS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(4, 16), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DARK_OAK_LOG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 5), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 5), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.3f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                EMERALD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 7), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLD_INGOT, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 9), false,
+                                        new LootTableGenerator.RandomChance(new ConstantNumber<>(0.8f))))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.64f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                IRON_INGOT, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 11), false,
+                                        new LootTableGenerator.RandomChance(new ConstantNumber<>(0.8f))))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.7f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CHAINMAIL_BOOTS, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.6f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CHAINMAIL_HELMET, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.6f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CHAINMAIL_CHESTPLATE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.6f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CHAINMAIL_LEGGINGS, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.6f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_CHESTPLATE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true,
+                                        new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f))))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.2f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                BOOK, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.4f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                MUSIC_DISC_13, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                MUSIC_DISC_CAT, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                ENCHANTED_GOLDEN_APPLE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 2), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.2f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_APPLE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 4), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                TOTEM_OF_UNDYING, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.2f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                IRON_AXE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetDamage(new UniformNumber<>(0f, 1f), false,
+                                                new LootTableGenerator.RandomChance(new ConstantNumber<>(0.4f))),
+                                        new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(24), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.6f)))
+                        )
+                ));
+        generator.lootTable("minecraft", "chests/woodland_mansion", new Generator.Range(VILLAGE_AND_PILLAGE, ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -5274,9 +5848,6 @@ public class LootTables {
                                 TORCH, OptionalInt.of(4), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         ),
                         new LootTableGenerator.ItemLootEntry(
-                                COPPER_TORCH, OptionalInt.of(4), OptionalInt.empty(), Optional.empty(), Optional.empty()
-                        ),
-                        new LootTableGenerator.ItemLootEntry(
                                 SOUL_TORCH, OptionalInt.of(1), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ))
@@ -5564,7 +6135,68 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("minecraft", "chests/trial_chambers/intersection", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "chests/trial_chambers/intersection", new Generator.Range(TRICKY_TRIALS, SPEAR.sub(1)))
+                .type(LootTableGenerator.LootContext.CHEST)
+                .addPool(new LootTableGenerator.Pool(
+                        new UniformNumber<>(0, 2),
+                        Optional.empty(),
+                        Optional.empty(),
+                        Optional.of(List.of(new LootTableGenerator.EnchantWithLevels(new UniformNumber<>(30, 48)))),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_AXE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_PICKAXE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                AMETHYST_SHARD, OptionalInt.empty(), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(8, 64)))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new UniformNumber<>(1, 4),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                COPPER_BLOCK.weathering().unaffected(), OptionalInt.of(12), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(4, 48)))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                IRON_BLOCK, OptionalInt.of(8), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(4, 32)))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLD_BLOCK, OptionalInt.of(8), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(4, 32)))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                EMERALD_BLOCK, OptionalInt.of(6), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8)))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_BLOCK, OptionalInt.of(4), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8)))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CAKE, OptionalInt.empty(), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 4)))),
+                                Optional.empty()
+                        )
+                ));
+        generator.lootTable("minecraft", "chests/trial_chambers/intersection", Generator.Range.from(SPEAR))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new UniformNumber<>(0, 2),
@@ -5628,7 +6260,118 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("minecraft", "chests/trial_chambers/intersection_barrel", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "chests/trial_chambers/intersection_barrel", new Generator.Range(TRICKY_TRIALS, SPEAR.sub(1)))
+                .type(LootTableGenerator.LootContext.CHEST)
+                .addPool(new LootTableGenerator.Pool(
+                        new UniformNumber<>(1, 3),
+                        Optional.empty(),
+                        Optional.empty(),
+                        Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(4, 48)))),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_CARROT, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                BAKED_POTATO, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new UniformNumber<>(1, 2),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                BAMBOO_PLANKS, OptionalInt.of(2), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(4, 32)))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                BAMBOO_BLOCK, OptionalInt.of(1), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8)))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        Optional.empty(),
+                        Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 3)))),
+                        new LootTableGenerator.ItemLootEntry(
+                                BUCKET, OptionalInt.of(2), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                WATER_BUCKET, OptionalInt.of(1), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                LAVA_BUCKET, OptionalInt.of(1), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                POWDER_SNOW, OptionalInt.of(1), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new UniformNumber<>(2, 8),
+                        Optional.empty(),
+                        Optional.empty(),
+                        Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(4, 24)))),
+                        new LootTableGenerator.ItemLootEntry(
+                                COPPER_INGOT, OptionalInt.of(3), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(4, 24), true))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                IRON_INGOT, OptionalInt.of(3), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(4, 24), true))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLD_INGOT, OptionalInt.of(3), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(0, 12), true))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                EMERALD, OptionalInt.of(2), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND, OptionalInt.of(2), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                NETHERITE_INGOT, OptionalInt.of(1), OptionalInt.empty(),
+                                Optional.of(List.of(new LootTableGenerator.SetCount(new ConstantNumber<>(-18), true))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new UniformNumber<>(0, 4),
+                        Optional.empty(),
+                        Optional.empty(),
+                        Optional.of(List.of(
+                                new LootTableGenerator.SetDamage(new UniformNumber<>(0.5f, 1f), false),
+                                new LootTableGenerator.EnchantWithLevels(new UniformNumber<>(30, 48))
+                        )),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_AXE, OptionalInt.of(20), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_PICKAXE, OptionalInt.of(20), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_AXE, OptionalInt.of(15), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_PICKAXE, OptionalInt.of(15), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_SHOVEL, OptionalInt.of(10), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_SWORD, OptionalInt.of(10), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                NETHERITE_PICKAXE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                NETHERITE_AXE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                        )
+                ));
+        generator.lootTable("minecraft", "chests/trial_chambers/intersection_barrel", Generator.Range.from(SPEAR))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new UniformNumber<>(1, 3),
@@ -11325,7 +12068,220 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("minecraft", "chests/ancient_city", new Generator.Range(ARMOR_TRIM, SOULSHALE.sub(1)))
+        generator.lootTable("minecraft", "chests/ancient_city", new Generator.Range(ARMOR_TRIM, SNIFFER.sub(1)))
+                .type(LootTableGenerator.LootContext.BLOCK)
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DARK_OAK_PLANKS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DARK_OAK_LOG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_HELMET, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_CHESTPLATE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_LEGGINGS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_BOOTS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                SCULK_CATALYST, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                SCULK_SENSOR, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 4), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                SCULK, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                ENCHANTED_GOLDEN_APPLE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 4), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.125f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_APPLE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 4), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                COAL, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.75f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                LEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 3), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                BONE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.75f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                BOOK, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new UniformNumber<>(15, 45), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                BOOK, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                AMETHYST_SHARD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GLOW_BERRY_CROP, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.775f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                MUSIC_DISC_WARD, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                MUSIC_DISC_OTHERSIDE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                MUSIC_DISC_CAT, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                MUSIC_DISC_13, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DISC_FRAGMENT_5, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 9), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                WARD_ARMOR_TRIM_SMITHING_TEMPLATE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 3), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.125f)))
+                        )
+                ));
+        generator.lootTable("minecraft", "chests/ancient_city", new Generator.Range(SNIFFER, SOULSHALE.sub(1)))
                 .type(LootTableGenerator.LootContext.BLOCK)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -14551,7 +15507,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-            generator.lootTable("minecraft", "gameplay/fishing/junk", Generator.Range.to(CHERRY.sub(1)))
+            generator.lootTable("minecraft", "gameplay/fishing/junk", Generator.Range.to(CAMEL.sub(1)))
                     .type(LootTableGenerator.LootContext.FISHING)
                     .addPool(new LootTableGenerator.Pool(
                             new ConstantNumber<>(1),
@@ -14637,7 +15593,7 @@ public class LootTables {
                                     ))
                             )
                     ));
-        generator.lootTable("minecraft", "gameplay/fishing/junk", Generator.Range.from(CHERRY))
+        generator.lootTable("minecraft", "gameplay/fishing/junk", Generator.Range.from(CAMEL))
                 .type(LootTableGenerator.LootContext.FISHING)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15460,7 +16416,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/camel_husk", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("minecraft", "entities/cat")
+        generator.lootTable("minecraft", "entities/cat", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17687,7 +18643,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/pig", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("minecraft", "entities/piglin_brute", Generator.Range.from(NETHER))
+        generator.lootTable("minecraft", "entities/piglin_brute", Generator.Range.from(DIMENSIONS))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),

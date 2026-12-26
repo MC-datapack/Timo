@@ -29,7 +29,7 @@ public class StructureSets {
                 .salt(654246274)
                 .spacing(55)
                 .separation(25);
-        generator.structureSet("patrick", "village_cherry", Generator.Range.from(CHERRY))
+        generator.structureSet("patrick", "village_cherry", Generator.Range.from(CAMEL))
                 .addStructure(1, _ -> "patrick:village_cherry")
                 .salt(678296455)
                 .spacing(25)

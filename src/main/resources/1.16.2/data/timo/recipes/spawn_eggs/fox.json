@@ -1,14 +1,9 @@
 {
   "type": "minecraft:crafting_shaped",
   "key": {
-    "a": [
-      {
-        "item": "minecraft:sweet_berries"
-      },
-      {
-        "item": "minecraft:glow_berries"
-      }
-    ],
+    "a": {
+      "item": "minecraft:sweet_berries"
+    },
     "b": {
       "item": "minecraft:emerald"
     },

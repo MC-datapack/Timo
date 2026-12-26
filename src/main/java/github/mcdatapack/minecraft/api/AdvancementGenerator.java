@@ -177,10 +177,10 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
                 object.addProperty(version.getDataPackVersion() < 33 ? "item" : "id", generator.identifier(item, version));
                 if (enchantmentGlint) {
                     if (version.getDataPackVersion() < 33)
-                        object.addProperty("nbt", "Enchantments:[{}]");
+                        object.addProperty("nbt", "{Enchantments:[{}]}");
                     else {
                         JsonObject components = new JsonObject();
-                        components.addProperty(generator.identifier("enchantment_glint_override"), true);
+                        components.addProperty(generator.identifier("enchantment_glint_override", version), true);
                         object.add("components", components);
                     }
                 }
@@ -936,7 +936,8 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         }
     }
 
-    public record PlayerKilledEntity(Optional<EntityCondition> entity, Optional<DamageTypePredicate> killingBlow, EntityCondition... player) implements Criterion {
+    public record PlayerKilledEntity(Optional<EntityCondition> entity, Optional<EntityPredicate> pre1_15Entity,
+                                     Optional<DamageTypePredicate> killingBlow, EntityCondition... player) implements Criterion {
         @Override
         public void registerOverlayVersions(OverlayAccess generator) {
             Criterion.super.registerOverlayVersions(generator);
@@ -951,8 +952,13 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
-            if (entity.isPresent())
-                conditions.add("entity", entity.get().getJsonOuter(generator, version));
+            if (entity.isPresent()) {
+                if (version.index() < 5)
+                    conditions.add("entity", pre1_15Entity
+                            .orElseThrow(() -> new AssertionError("Expected pre1_15Entity to be present")).getJson(generator, version));
+                else
+                    conditions.add("entity", entity.get().getJsonOuter(generator, version));
+            }
             if (killingBlow.isPresent())
                 conditions.add("killing_blow", killingBlow.get().getJson(generator, version));
         }
@@ -1092,7 +1098,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         }
     }
 
-    public record TameAnimal(Optional<EntityCondition> entity, EntityCondition... player) implements Criterion {
+    public record TameAnimal(Optional<EntityCondition> entity, Optional<EntityPredicate> pre1_15Entity, EntityCondition... player) implements Criterion {
         @Override
         public void registerOverlayVersions(OverlayAccess generator) {
             Criterion.super.registerOverlayVersions(generator);
@@ -1106,8 +1112,13 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
 
         @Override
         public void addAdditionalConditions(JsonObject conditions, AdvancementGenerator generator, OverlayAccess.Overlay version) {
-            if (entity.isPresent())
-                conditions.add("entity", entity.get().getJsonOuter(generator, version));
+            if (entity.isPresent()) {
+                if (version.index() < 5)
+                    conditions.add("entity", pre1_15Entity
+                            .orElseThrow(() -> new AssertionError("Expected pre1_15Entity to be present")).getJson(generator, version));
+                else
+                    conditions.add("entity", entity.get().getJsonOuter(generator, version));
+            }
         }
     }
 
@@ -1305,7 +1316,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
                 return terms;
             } else {
                 JsonObject object = new JsonObject();
-                object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("all_of"));
+                object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("all_of", version));
                 JsonArray terms = new JsonArray();
                 Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
                 object.add("terms", terms);
@@ -1331,7 +1342,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("inverted"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("inverted", version));
             object.add("term", condition.getJson(generator, version));
             return object;
         }
@@ -1347,7 +1358,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("damage_source_properties"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("damage_source_properties", version));
             object.add("predicate", predicate.getJson(generator, version));
             return object;
         }
@@ -1363,7 +1374,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("entity_properties"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("entity_properties", version));
             object.addProperty("entity", entity.getVersionId(LootTableGenerator.LootContext.ENTITY).id(version));
             object.add("predicate", predicate.getJson(generator, version));
             return object;
@@ -1374,7 +1385,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("killed_by_player"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("killed_by_player", version));
             return object;
         }
     }
@@ -1389,7 +1400,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("location_check"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("location_check", version));
             if (offsetX.isPresent())
                 object.addProperty("offset_x", offsetX.getAsInt());
             if (offsetY.isPresent())
@@ -1411,7 +1422,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("math_tool"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("math_tool", version));
             object.add("predicate", predicate.getJson(generator, version));
             return object;
         }
@@ -1421,7 +1432,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("random_chance"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("random_chance", version));
             object.add("chance", chance.getJson(generator, version, true));
             return object;
         }
@@ -1439,22 +1450,22 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type",
-                    generator.identifier(version.getDataPackVersion() < 42 ? "random_chance_with_looting" : "random_chance_with_enchanted_bonus"));
+                    generator.identifier(version.getDataPackVersion() < 42 ? "random_chance_with_looting" : "random_chance_with_enchanted_bonus", version));
             if (version.getDataPackVersion() < 42) {
                 object.addProperty("chance", chance);
                 object.addProperty("looting_multiplier", lootingMultiplier);
             } else if (version.getDataPackVersion() < 46) {
-                object.addProperty("enchantment", generator.identifier("looting"));
+                object.addProperty("enchantment", generator.identifier("looting", version));
                 JsonObject chance = new JsonObject();
-                chance.addProperty("type", generator.identifier("linear"));
+                chance.addProperty("type", generator.identifier("linear", version));
                 chance.addProperty("base", this.chance);
                 chance.addProperty("per_level_above_first", lootingMultiplier);
                 object.add("chance", chance);
             } else {
-                object.addProperty("enchantment", generator.identifier("looting"));
+                object.addProperty("enchantment", generator.identifier("looting", version));
                 object.addProperty("unenchanted_chance", chance);
                 JsonObject enchantedChance = new JsonObject();
-                enchantedChance.addProperty("type", generator.identifier("linear"));
+                enchantedChance.addProperty("type", generator.identifier("linear", version));
                 enchantedChance.addProperty("base", chance + lootingMultiplier);
                 enchantedChance.addProperty("per_level_above_first", lootingMultiplier);
                 object.add("enchanted_chance", enchantedChance);
@@ -1467,7 +1478,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("survives_explosion"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("survives_explosion", version));
             return object;
         }
     }
@@ -1476,7 +1487,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("table_bonus"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("table_bonus", version));
             object.addProperty("enchantment", generator.identifier(enchantment, version));
             JsonArray chances = new JsonArray();
             for (float chance : this.chances)
@@ -1490,7 +1501,7 @@ public class AdvancementGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(AdvancementGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("weather_check"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("weather_check", version));
             object.addProperty("raining", raining);
             object.addProperty("thundering", thundering);
             return object;

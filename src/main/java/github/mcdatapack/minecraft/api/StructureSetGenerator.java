@@ -59,7 +59,7 @@ public class StructureSetGenerator extends Generator.TypedGenerator {
         }
         object.add("structures", structures);
         JsonObject placement = new JsonObject();
-        placement.addProperty("type", identifier("random_spread"));
+        placement.addProperty("type", identifier("random_spread", version));
         placement.addProperty("salt", salt);
         placement.addProperty("frequency_reduction_method", "default");
         placement.addProperty("frequency", frequency);

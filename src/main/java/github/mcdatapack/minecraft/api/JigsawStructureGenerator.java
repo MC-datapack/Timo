@@ -81,7 +81,7 @@ public class JigsawStructureGenerator extends Generator.TypedGenerator {
         if (version.getDataPackVersion() < 10)
             throw new IllegalArgumentException("Structures require 1.19");
         JsonObject object = new JsonObject();
-        object.addProperty("type", identifier("jigsaw"));
+        object.addProperty("type", identifier("jigsaw", version));
         object.addProperty("biomes", identifier(biome, version));
         object.addProperty("step", step.getName());
         object.addProperty("terrain_adaption", adaption.getName());
@@ -130,7 +130,7 @@ public class JigsawStructureGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(JigsawStructureGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("uniform"));
+            object.addProperty("type", generator.identifier("uniform", version));
             object.add("min_inclusive", min.getJson(generator, version));
             object.add("max_inclusive", max.getJson(generator, version));
             return object;

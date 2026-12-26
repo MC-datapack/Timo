@@ -1,5 +1,5 @@
 {
-  "parent": "timo:tab_timo/legacy/b1.9pre5",
+  "parent": "timo:tab_timo/legacy/b1.9pre4",
   "display": {
     "icon": {
       "item": "minecraft:dragon_egg"

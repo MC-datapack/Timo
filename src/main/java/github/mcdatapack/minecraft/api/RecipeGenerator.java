@@ -135,7 +135,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
             super.createJson(version);
             JsonObject recipe = new JsonObject();
             if (version.getDataPackVersion() <= 33) {
-                recipe.addProperty("type", identifier("crafting_shapeless"));
+                recipe.addProperty("type", identifier("crafting_shapeless", version));
                 JsonArray ingredients = new JsonArray();
                 for (Pair<IngredientType, Either<Items.VersionId, List<Items.VersionId>>> entry : this.ingredients) {
                     JsonElement ingredient = null;
@@ -166,7 +166,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                     result.addProperty("count", count);
                 recipe.add("result", result);
             } else if (version.getDataPackVersion() <= 48) {
-                recipe.addProperty("type", identifier("crafting_shapeless"));
+                recipe.addProperty("type", identifier("crafting_shapeless", version));
                 JsonArray ingredients = new JsonArray();
                 for (Pair<IngredientType, Either<Items.VersionId, List<Items.VersionId>>> entry : this.ingredients) {
                     JsonElement ingredient = null;
@@ -197,7 +197,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                     result.addProperty("count", count);
                 recipe.add("result", result);
             } else {
-                recipe.addProperty("type", identifier("crafting_shapeless"));
+                recipe.addProperty("type", identifier("crafting_shapeless", version));
                 JsonArray ingredients = new JsonArray();
                 for (Pair<IngredientType, Either<Items.VersionId, List<Items.VersionId>>> entry : this.ingredients) {
                     JsonElement ingredient = null;
@@ -296,7 +296,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
             super.createJson(version);
             JsonObject recipe = new JsonObject();
             if (version.getDataPackVersion() <= 33) {
-                recipe.addProperty("type", identifier("crafting_shaped"));
+                recipe.addProperty("type", identifier("crafting_shaped", version));
                 JsonObject keys = new JsonObject();
                 for (Pair.BiPair<Character, IngredientType, Either<Items.VersionId, List<Items.VersionId>>> entry : this.keys) {
                     JsonElement ingredient = null;
@@ -331,7 +331,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                     result.addProperty("count", count);
                 recipe.add("result", result);
             } else if (version.getDataPackVersion() <= 48) {
-                recipe.addProperty("type", identifier("crafting_shaped"));
+                recipe.addProperty("type", identifier("crafting_shaped", version));
                 JsonObject keys = new JsonObject();
                 for (Pair.BiPair<Character, IngredientType, Either<Items.VersionId, List<Items.VersionId>>> entry : this.keys) {
                     JsonElement ingredient = null;
@@ -366,7 +366,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                     result.addProperty("count", count);
                 recipe.add("result", result);
             } else {
-                recipe.addProperty("type", identifier("crafting_shaped"));
+                recipe.addProperty("type", identifier("crafting_shaped", version));
                 JsonObject keys = new JsonObject();
                 for (Pair.BiPair<Character, IngredientType, Either<Items.VersionId, List<Items.VersionId>>> entry : this.keys) {
                     JsonElement ingredient = null;
@@ -465,7 +465,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
             super.createJson(version);
             JsonObject recipe = new JsonObject();
             if (version.getDataPackVersion() <= 33) {
-                recipe.addProperty("type", identifier("stonecutting"));
+                recipe.addProperty("type", identifier("stonecutting", version));
                 JsonElement ingredient = null;
                 switch (this.ingredient.first()) {
                     case ITEM -> {
@@ -489,7 +489,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                 recipe.addProperty("result", identifier(this.result, version));
                 recipe.addProperty("count", count);
             } else if (version.getDataPackVersion() <= 48) {
-                recipe.addProperty("type", identifier("stonecutting"));
+                recipe.addProperty("type", identifier("stonecutting", version));
                 JsonElement ingredient = null;
                 switch (this.ingredient.first()) {
                     case ITEM -> {
@@ -516,7 +516,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                     result.addProperty("count", count);
                 recipe.add("result", result);
             } else {
-                recipe.addProperty("type", identifier("stonecutting"));
+                recipe.addProperty("type", identifier("stonecutting", version));
                 JsonElement ingredient = null;
                 switch (this.ingredient.first()) {
                     case ITEM ->
@@ -612,7 +612,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
             super.createJson(version);
             JsonObject recipe = new JsonObject();
             if (version.getDataPackVersion() <= 33) {
-                recipe.addProperty("type", identifier(getId()));
+                recipe.addProperty("type", identifier(getId(), version));
                 JsonElement ingredient = null;
                 switch (this.ingredient.first()) {
                     case ITEM -> {
@@ -637,7 +637,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                 recipe.addProperty("experience", experience);
                 recipe.addProperty("cookingtime", cookingTime);
             } else if (version.getDataPackVersion() <= 48) {
-                recipe.addProperty("type", identifier(getId()));
+                recipe.addProperty("type", identifier(getId(), version));
                 JsonElement ingredient = null;
                 switch (this.ingredient.first()) {
                     case ITEM -> {
@@ -664,7 +664,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                 recipe.addProperty("experience", experience);
                 recipe.addProperty("cookingtime", cookingTime);
             } else {
-                recipe.addProperty("type", identifier(getId()));
+                recipe.addProperty("type", identifier(getId(), version));
                 JsonElement ingredient = null;
                 switch (this.ingredient.first()) {
                     case ITEM ->
@@ -893,7 +893,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
             super.createJson(version);
             JsonObject recipe = new JsonObject();
             if (version.getDataPackVersion() <= 33) {
-                recipe.addProperty("type", identifier(getId(version)));
+                recipe.addProperty("type", identifier(getId(version), version));
                 JsonElement base = null;
                 switch (this.base.first()) {
                     case ITEM -> {
@@ -960,7 +960,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                     recipe.add("result", result);
                 }
             } else if (version.getDataPackVersion() <= 48) {
-                recipe.addProperty("type", identifier(getId(version)));
+                recipe.addProperty("type", identifier(getId(version), version));
                 JsonElement base = null;
                 switch (this.base.first()) {
                     case ITEM -> {
@@ -1027,7 +1027,7 @@ public abstract class RecipeGenerator<T extends RecipeGenerator<T>> extends Gene
                     recipe.add("result", result);
                 }
             } else  {
-                recipe.addProperty("type", identifier(getId(version)));
+                recipe.addProperty("type", identifier(getId(version), version));
                 JsonElement base = null;
                 switch (this.base.first()) {
                     case ITEM ->

@@ -3,7 +3,7 @@
   "display": {
     "icon": {
       "item": "minecraft:netherite_sword",
-      "nbt": "Enchantments:[{}]"
+      "nbt": "{Enchantments:[{}]}"
     },
     "title": {
       "translate": "Over-Over-Over-Over-Over-Over-Overkill"

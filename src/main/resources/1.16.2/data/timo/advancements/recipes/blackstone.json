@@ -29,22 +29,12 @@
           },
           {
             "items": [
-              "minecraft:cobbled_deepslate"
-            ]
-          },
-          {
-            "items": [
               "minecraft:basalt"
             ]
           },
           {
             "items": [
               "minecraft:netherrack"
-            ]
-          },
-          {
-            "items": [
-              "minecraft:tuff"
             ]
           }
         ]

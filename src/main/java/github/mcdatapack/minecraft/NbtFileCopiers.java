@@ -2,6 +2,7 @@ package github.mcdatapack.minecraft;
 
 import github.mcdatapack.minecraft.api.Generator;
 
+import static github.mcdatapack.minecraft.Main.CAMEL;
 import static github.mcdatapack.minecraft.Main.CAMPS;
 
 public class NbtFileCopiers {
@@ -24,51 +25,51 @@ public class NbtFileCopiers {
                 .nbtFile("nbt_source_files/airplane/wing_l.nbt");
         generator.nbt("patrick", "airplane/wing_r")
                 .nbtFile("nbt_source_files/airplane/wing_r.nbt");
-        generator.nbt("patrick", "cherry/3_crossing")
+        generator.nbt("patrick", "cherry/3_crossing", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/3_crossing.nbt");
-        generator.nbt("patrick", "cherry/4_crossing")
+        generator.nbt("patrick", "cherry/4_crossing", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/4_crossing.nbt");
-        generator.nbt("patrick", "cherry/armorer")
+        generator.nbt("patrick", "cherry/armorer", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/armorer.nbt");
-        generator.nbt("patrick", "cherry/butcher")
+        generator.nbt("patrick", "cherry/butcher", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/butcher.nbt");
-        generator.nbt("patrick", "cherry/cartographer")
+        generator.nbt("patrick", "cherry/cartographer", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/cartographer.nbt");
-        generator.nbt("patrick", "cherry/center")
+        generator.nbt("patrick", "cherry/center", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/center.nbt");
-        generator.nbt("patrick", "cherry/curve_1")
+        generator.nbt("patrick", "cherry/curve_1", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/curve_1.nbt");
-        generator.nbt("patrick", "cherry/curve_2")
+        generator.nbt("patrick", "cherry/curve_2", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/curve_2.nbt");
-        generator.nbt("patrick", "cherry/farm")
+        generator.nbt("patrick", "cherry/farm", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/farm.nbt");
-        generator.nbt("patrick", "cherry/fisher")
+        generator.nbt("patrick", "cherry/fisher", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/fisher.nbt");
-        generator.nbt("patrick", "cherry/fletcher")
+        generator.nbt("patrick", "cherry/fletcher", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/fletcher.nbt");
-        generator.nbt("patrick", "cherry/house_1")
+        generator.nbt("patrick", "cherry/house_1", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/house_1.nbt");
-        generator.nbt("patrick", "cherry/house_2")
+        generator.nbt("patrick", "cherry/house_2", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/house_2.nbt");
-        generator.nbt("patrick", "cherry/mason")
+        generator.nbt("patrick", "cherry/mason", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/mason.nbt");
-        generator.nbt("patrick", "cherry/shepherd")
+        generator.nbt("patrick", "cherry/shepherd", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/shepherd.nbt");
-        generator.nbt("patrick", "cherry/straight_1")
+        generator.nbt("patrick", "cherry/straight_1", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/straight_1.nbt");
-        generator.nbt("patrick", "cherry/straight_2")
+        generator.nbt("patrick", "cherry/straight_2", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/straight_2.nbt");
-        generator.nbt("patrick", "cherry/tannery")
+        generator.nbt("patrick", "cherry/tannery", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/tannery.nbt");
-        generator.nbt("patrick", "cherry/temple")
+        generator.nbt("patrick", "cherry/temple", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/temple.nbt");
-        generator.nbt("patrick", "cherry/toolsmith")
+        generator.nbt("patrick", "cherry/toolsmith", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/toolsmith.nbt");
-        generator.nbt("patrick", "cherry/weaponsmith")
+        generator.nbt("patrick", "cherry/weaponsmith", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/weaponsmith.nbt");
-        generator.nbt("patrick", "cherry/lamp")
+        generator.nbt("patrick", "cherry/lamp", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/lamp.nbt");
-        generator.nbt("patrick", "cherry/bench")
+        generator.nbt("patrick", "cherry/bench", Generator.Range.from(CAMEL))
                 .nbtFile("nbt_source_files/cherry/bench.nbt");
         generator.nbt("patrick", "dungeons/wither_skeleton")
                 .nbtFile("nbt_source_files/dungeons/wither_skeleton.nbt");

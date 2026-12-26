@@ -117,7 +117,7 @@ public final class ItemPredicate {
                     enchantment.add("levels", entry.getValue().getJson(generator, version, false));
                     enchantments.add(enchantment);
                 }
-                components.add(generator.identifier("enchantments"), enchantments);
+                components.add(generator.identifier("enchantments", version), enchantments);
                 object.add("predicates", components);
             }
         }

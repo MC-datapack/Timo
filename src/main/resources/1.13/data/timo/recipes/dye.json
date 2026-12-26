@@ -1,8 +1,8 @@
 {
-  "type": "minecraft:smelting",
+  "type": "smelting",
   "ingredient": [
     {
-      "item": "minecraft:white_dye"
+      "item": "minecraft:bone_meal"
     },
     {
       "item": "minecraft:orange_dye"
@@ -14,7 +14,7 @@
       "item": "minecraft:light_blue_dye"
     },
     {
-      "item": "minecraft:yellow_dye"
+      "item": "minecraft:dandelion_yellow"
     },
     {
       "item": "minecraft:lime_dye"
@@ -35,7 +35,7 @@
       "item": "minecraft:purple_dye"
     },
     {
-      "item": "minecraft:blue_dye"
+      "item": "minecraft:lapis_lazuli"
     }
   ],
   "result": "minecraft:gunpowder",

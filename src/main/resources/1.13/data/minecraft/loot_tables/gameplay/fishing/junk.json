@@ -1,18 +1,18 @@
 {
-  "type": "minecraft:fishing",
+  "type": "fishing",
   "pools": [
     {
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:lily_pad",
           "weight": 10,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 10
               },
@@ -21,22 +21,22 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:leather_boots",
           "weight": 10,
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 30
               }
             },
             {
-              "function": "minecraft:set_damage",
+              "function": "set_damage",
               "damage": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 0.0,
                 "max": 0.9
               },
@@ -45,14 +45,14 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:leather",
           "weight": 10,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 10
               },
@@ -61,14 +61,14 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:bone",
           "weight": 10,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 10
               },
@@ -77,25 +77,25 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:potion",
           "weight": 5,
           "functions": [
             {
-              "function": "minecraft:set_potion",
-              "id": "minecraft:long_water_breathing"
+              "function": "set_nbt",
+              "tag": "{Potion:\"minecraft:long_water_breathing\"}"
             }
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:string",
           "weight": 10,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 10
               },
@@ -104,14 +104,14 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:fishing_rod",
           "weight": 5,
           "functions": [
             {
-              "function": "minecraft:set_damage",
+              "function": "set_damage",
               "damage": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 0.0,
                 "max": 1.0
               },
@@ -120,14 +120,14 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:bowl",
           "weight": 5,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 10
               },
@@ -136,14 +136,14 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:stick",
           "weight": 5,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 10
               },
@@ -152,14 +152,14 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:ink_sac",
           "weight": 5,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 64
               },
@@ -168,14 +168,14 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:tripwire_hook",
           "weight": 5,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 5
               },
@@ -184,12 +184,12 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:oak_log",
           "weight": 10,
           "conditions": [
             {
-              "condition": "minecraft:location_check",
+              "condition": "location_check",
               "predicate": {
                 "biome": "minecraft:forest"
               }
@@ -197,9 +197,9 @@
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 4,
                 "max": 64
               },
@@ -208,12 +208,12 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:birch_log",
           "weight": 10,
           "conditions": [
             {
-              "condition": "minecraft:location_check",
+              "condition": "location_check",
               "predicate": {
                 "biome": "minecraft:birch_forest"
               }
@@ -221,9 +221,9 @@
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 4,
                 "max": 64
               },
@@ -232,12 +232,12 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:spruce_log",
           "weight": 10,
           "conditions": [
             {
-              "condition": "minecraft:location_check",
+              "condition": "location_check",
               "predicate": {
                 "biome": "minecraft:taiga"
               }
@@ -245,9 +245,9 @@
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 4,
                 "max": 64
               },

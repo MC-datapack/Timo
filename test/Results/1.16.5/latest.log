@@ -1,37 +1,63 @@
-[21:45:38] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[21:45:38] [main/INFO]: Found new data pack file/1.16.2, loading it automatically
-[21:45:38] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[21:45:38] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[21:45:38] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
-[21:45:38] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[21:45:38] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[21:45:38] [main/INFO]: Reloading ResourceManager: Default, 1.16.2
-[21:45:39] [Worker-Main-10/ERROR]: Couldn't load item tag minecraft:beacon_payment_items as it is missing following references: minecraft:copper_ingot (from 1.16.2)
-[21:45:39] [Worker-Main-10/ERROR]: Couldn't load item tag timo:illegal as it is missing following references: #timo:spawn_eggs (from 1.16.2),minecraft:budding_amethyst (from 1.16.2),minecraft:reinforced_deepslate (from 1.16.2)
-[21:45:39] [Worker-Main-10/ERROR]: Couldn't load item tag timo:spawn_eggs as it is missing following references: minecraft:ender_dragon_spawn_egg (from 1.16.2),minecraft:iron_golem_spawn_egg (from 1.16.2),minecraft:snow_golem_spawn_egg (from 1.16.2),minecraft:wither_spawn_egg (from 1.16.2)
-[21:45:39] [main/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
-java.util.concurrent.ExecutionException: java.lang.IllegalStateException: Missing required tags: minecraft:item:minecraft:beacon_payment_items
-	at java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345) ~[?:?]
-	at java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440) ~[?:?]
-	at java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2094) ~[?:?]
-	at net.minecraft.server.Main.main(SourceFile:138) [server.jar:?]
-Caused by: java.lang.IllegalStateException: Missing required tags: minecraft:item:minecraft:beacon_payment_items
-	at aep.a(SourceFile:49) ~[server.jar:?]
-	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) ~[?:?]
-	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?]
-	at acl.a(SourceFile:71) ~[server.jar:?]
-	at acl.a(SourceFile:70) ~[server.jar:?]
-	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:593) ~[?:?]
-	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:735) ~[?:?]
-	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:531) ~[?:?]
-	at java.util.concurrent.CompletableFuture.complete(CompletableFuture.java:2206) ~[?:?]
-	at acl$1.a(SourceFile:53) ~[server.jar:?]
-	at acl$1.a(SourceFile:50) ~[server.jar:?]
-	at java.util.concurrent.CompletableFuture$UniCompose.tryFire(CompletableFuture.java:1171) ~[?:?]
-	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:531) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1794) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
+[03:08:51] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[03:08:51] [main/INFO]: Found new data pack file/1.16.2, loading it automatically
+[03:08:51] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[03:08:51] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[03:08:51] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[03:08:51] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[03:08:51] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[03:08:51] [main/INFO]: Reloading ResourceManager: Default, 1.16.2
+[03:08:52] [Worker-Main-10/INFO]: Loaded 7 recipes
+[03:08:52] [Worker-Main-10/INFO]: Loaded 1255 advancements
+[03:08:53] [Server thread/INFO]: Starting minecraft server version 1.16.5
+[03:08:53] [Server thread/INFO]: Loading properties
+[03:08:53] [Server thread/INFO]: Default game type: SURVIVAL
+[03:08:53] [Server thread/INFO]: Generating keypair
+[03:08:53] [Server thread/INFO]: Starting Minecraft server on *:25559
+[03:08:53] [Server thread/INFO]: Using default channel type
+[03:08:53] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[03:08:53] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[03:08:53] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[03:08:53] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[03:08:53] [Server thread/INFO]: Preparing level "world"
+[03:08:54] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[03:08:54] [Worker-Main-11/INFO]: Preparing spawn area: 0%
+[03:08:55] [Worker-Main-10/INFO]: Preparing spawn area: 0%
+[03:08:55] [Worker-Main-14/INFO]: Preparing spawn area: 1%
+[03:08:56] [Worker-Main-13/INFO]: Preparing spawn area: 5%
+[03:08:56] [Worker-Main-14/INFO]: Preparing spawn area: 8%
+[03:08:57] [Worker-Main-8/INFO]: Preparing spawn area: 12%
+[03:08:57] [Worker-Main-10/INFO]: Preparing spawn area: 16%
+[03:08:58] [Worker-Main-10/INFO]: Preparing spawn area: 18%
+[03:08:58] [Worker-Main-12/INFO]: Preparing spawn area: 20%
+[03:08:59] [Worker-Main-10/INFO]: Preparing spawn area: 20%
+[03:08:59] [Worker-Main-9/INFO]: Preparing spawn area: 27%
+[03:09:00] [Worker-Main-14/INFO]: Preparing spawn area: 32%
+[03:09:00] [Worker-Main-14/INFO]: Preparing spawn area: 36%
+[03:09:01] [Worker-Main-12/INFO]: Preparing spawn area: 44%
+[03:09:01] [Worker-Main-9/INFO]: Preparing spawn area: 50%
+[03:09:02] [Worker-Main-12/INFO]: Preparing spawn area: 57%
+[03:09:02] [Worker-Main-9/INFO]: Preparing spawn area: 59%
+[03:09:03] [Worker-Main-11/INFO]: Preparing spawn area: 70%
+[03:09:03] [Worker-Main-8/INFO]: Preparing spawn area: 73%
+[03:09:04] [Worker-Main-11/INFO]: Preparing spawn area: 85%
+[03:09:04] [Worker-Main-12/INFO]: Preparing spawn area: 92%
+[03:09:05] [Server thread/INFO]: Time elapsed: 10406 ms
+[03:09:05] [Server thread/INFO]: Done (11.323s)! For help, type "help"
+[03:09:06] [Server thread/INFO]: Saving the game (this may take a moment!)
+[03:09:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[03:09:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[03:09:06] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[03:09:06] [Server thread/INFO]: Saved the game
+[03:09:09] [Server thread/INFO]: Stopping the server
+[03:09:09] [Server thread/INFO]: Stopping server
+[03:09:09] [Server thread/INFO]: Saving players
+[03:09:09] [Server thread/INFO]: Saving worlds
+[03:09:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[03:09:09] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[03:09:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[03:09:09] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[03:09:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[03:09:09] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[03:09:09] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[03:09:09] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[03:09:09] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved

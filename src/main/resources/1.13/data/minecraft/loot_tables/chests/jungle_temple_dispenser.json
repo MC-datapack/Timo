@@ -1,17 +1,17 @@
 {
-  "type": "minecraft:chest",
+  "type": "chest",
   "pools": [
     {
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:fire_charge",
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 9
               },
@@ -20,21 +20,21 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:lingering_potion",
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 9
               },
               "add": false
             },
             {
-              "function": "minecraft:set_potion",
-              "id": "minecraft:strong_harming"
+              "function": "set_nbt",
+              "tag": "{Potion:\"minecraft:strong_harming\"}"
             }
           ]
         }

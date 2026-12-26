@@ -15,29 +15,17 @@
     "vindicator": {
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:vindicator"
-            }
-          }
-        ]
+        "entity": {
+          "type": "minecraft:vindicator"
+        }
       }
     },
     "evoker": {
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:evoker"
-            }
-          }
-        ]
+        "entity": {
+          "type": "minecraft:evoker"
+        }
       }
     },
     "totem": {

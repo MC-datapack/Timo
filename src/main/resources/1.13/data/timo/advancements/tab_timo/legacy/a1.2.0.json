@@ -17,7 +17,7 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:location_check",
+            "condition": "location_check",
             "predicate": {
               "dimension": "minecraft:the_nether"
             }

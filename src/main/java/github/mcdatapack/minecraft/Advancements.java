@@ -2114,6 +2114,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "creeper")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "creeper")
                         ), Optional.empty()
                 ));
         generator.advancement("timo", "tab_timo/legacy/c0.0.26st")
@@ -2147,6 +2150,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "spider")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "spider")
                         ), Optional.empty()
                 ));
         generator.advancement("timo", "tab_timo/legacy/in20091223-2")
@@ -2752,6 +2758,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "zombie")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "zombie")
                         ), Optional.empty()
                 ));
         generator.advancement("timo", "tab_timo/legacy/a1.0.3", Generator.Range.from(CHERRY))
@@ -2850,6 +2859,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "cow")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "cow")
                         ), Optional.empty()
                 ));
         generator.advancement("timo", "tab_timo/legacy/a1.0.11")
@@ -2939,6 +2951,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "slime")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "slime")
                         ), Optional.empty()
                 ));
         generator.advancement("timo", "tab_timo/legacy/a1.0.13", Generator.Range.from(CHERRY))
@@ -3318,6 +3333,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "silverfish")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "silverfish")
                         ), Optional.empty()
                 ))
                 .criterion("enderman", new AdvancementGenerator.PlayerKilledEntity(
@@ -3327,6 +3345,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "enderman")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "enderman")
                         ), Optional.empty()
                 ))
                 .criterion("village", new AdvancementGenerator.Location(
@@ -3493,7 +3514,7 @@ public class Advancements {
                         .title("b 1.9pre4")
                         .description("Kill the Ender Dragon")
                         .frame(AdvancementGenerator.Display.Frame.GOAL))
-                .parent(_ -> "timo:tab_timo/legacy/b1.9pre5")
+                .parent(_ -> "timo:tab_timo/legacy/b1.9pre4")
                 .criterion("ender_dragon", new AdvancementGenerator.PlayerKilledEntity(
                         Optional.of(
                                 new AdvancementGenerator.EntityProperties(
@@ -3501,6 +3522,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "ender_dragon")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "ender_dragon")
                         ), Optional.empty()
                 ));
         generator.advancement("timo", "tab_timo/legacy/b1.9pre6", Generator.Range.from(CHERRY))
@@ -3519,6 +3543,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "ender_dragon")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "ender_Drragon")
                         ), Optional.empty()
                 ));
         generator.advancement("timo", "tab_timo/legacy/1.0")
@@ -3557,7 +3584,36 @@ public class Advancements {
                 .criterion("weaponsmith", new AdvancementGenerator.PlayerGeneratesContainerLoot(
                         Optional.of(_ -> "chests/village/village_weaponsmith")
                 ));
-        generator.advancement("timo", "tab_timo/legacy/1.2")
+        generator.advancement("timo", "tab_timo/legacy/1.2", Generator.Range.to(DIMENSIONS.sub(1)))
+                .display(new AdvancementGenerator.Display()
+                        .icon(new AdvancementGenerator.Display.Icon(
+                                JUNGLE_LOG, false
+                        ))
+                        .title("1.2")
+                        .description("Discover every Jungle Biome"))
+                .parent(_ -> "timo:tab_timo/legacy/1.1")
+                .criterion("jungle", new AdvancementGenerator.Location(
+                        new AdvancementGenerator.LocationCheck(
+                                OptionalInt.empty(), OptionalInt.empty(), OptionalInt.empty(),
+                                new LocationPredicate()
+                                        .biome(_ -> "jungle")
+                        )
+                ))
+                .criterion("sparse_jungle", new AdvancementGenerator.Location(
+                        new AdvancementGenerator.LocationCheck(
+                                OptionalInt.empty(), OptionalInt.empty(), OptionalInt.empty(),
+                                new LocationPredicate()
+                                        .biome(_ -> "jungle_edge")
+                        )
+                ))
+                .criterion("bamboo_jungle", new AdvancementGenerator.Location(
+                        new AdvancementGenerator.LocationCheck(
+                                OptionalInt.empty(), OptionalInt.empty(), OptionalInt.empty(),
+                                new LocationPredicate()
+                                        .biome(_ -> "bamboo_jungle")
+                        )
+                ));
+        generator.advancement("timo", "tab_timo/legacy/1.2", Generator.Range.from(DIMENSIONS))
                 .display(new AdvancementGenerator.Display()
                         .icon(new AdvancementGenerator.Display.Icon(
                                 JUNGLE_LOG, false
@@ -3634,6 +3690,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "wither")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "wither")
                         ), Optional.empty()
                 ));
         generator.advancement("timo", "tab_timo/legacy/1.5")
@@ -3852,13 +3911,16 @@ public class Advancements {
                         .title("1.6")
                         .description("Tame a Horse"))
                 .parent(_ -> "timo:tab_timo/legacy/1.5")
-                .criterion("horse", new AdvancementGenerator.TameAnimal(
+                .criterion("horse",new AdvancementGenerator.TameAnimal(
                         Optional.of(
                                 new AdvancementGenerator.EntityProperties(
                                         Entity.THIS,
                                         new EntityPredicate()
                                                 .entityType(_ -> "horse")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "horse")
                         )
                 ));
         generator.advancement("timo", "tab_timo/legacy/1.7")
@@ -3898,6 +3960,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "rabbit")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "rabbit")
                         ), Optional.empty()
                 ));
         generator.advancement("timo", "tab_timo/legacy/1.9")
@@ -3946,6 +4011,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "husk")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "husk")
                         ), Optional.empty()
                 ))
                 .criterion("stray", new AdvancementGenerator.PlayerKilledEntity(
@@ -3955,6 +4023,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "stray")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "stray")
                         ), Optional.empty()
                 ));
         generator.advancement("timo", "tab_timo/legacy/1.11")
@@ -3980,6 +4051,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "evoker")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "evoker")
                         ), Optional.empty()
                 ))
                 .criterion("vindicator", new AdvancementGenerator.PlayerKilledEntity(
@@ -3989,6 +4063,9 @@ public class Advancements {
                                         new EntityPredicate()
                                                 .entityType(_ -> "vindicator")
                                 )
+                        ), Optional.of(
+                                new EntityPredicate()
+                                        .entityType(_ -> "vindicator")
                         ), Optional.empty()
                 ));
         generator.advancement("timo", "tab_timo/legacy/1.12")

@@ -58,7 +58,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("biome"));
+            object.addProperty("type", generator.identifier("biome", version));
             return object;
         }
     }
@@ -67,7 +67,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("in_square"));
+            object.addProperty("type", generator.identifier("in_square", version));
             return object;
         }
     }
@@ -76,7 +76,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("rarity_filter"));
+            object.addProperty("type", generator.identifier("rarity_filter", version));
             object.addProperty("chance", chance);
             return object;
         }
@@ -86,7 +86,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("heightmap"));
+            object.addProperty("type", generator.identifier("heightmap", version));
             object.addProperty("heightmap", map.name());
             return object;
         }
@@ -96,9 +96,9 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("count"));
+            object.addProperty("type", generator.identifier("count", version));
             JsonObject count = new JsonObject();
-            count.addProperty("type", generator.identifier("weighted_list"));
+            count.addProperty("type", generator.identifier("weighted_list", version));
             JsonArray distribution = new JsonArray();
             for (WeightedListEntry listEntry : this.distribution) {
                 JsonObject entry = new JsonObject();
@@ -119,7 +119,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("count"));
+            object.addProperty("type", generator.identifier("count", version));
             object.addProperty("count", count);
             return object;
         }
@@ -129,9 +129,9 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("block_predicate_filter"));
+            object.addProperty("type", generator.identifier("block_predicate_filter", version));
             JsonObject predicate = new JsonObject();
-            predicate.addProperty("type", generator.identifier("would_survive"));
+            predicate.addProperty("type", generator.identifier("would_survive", version));
             if (version.getDataPackVersion() < 115) {
                 JsonObject state = new JsonObject();
                 state.addProperty("Name", generator.identifier(sapling, version));
@@ -158,9 +158,9 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("block_predicate_filter"));
+            object.addProperty("type", generator.identifier("block_predicate_filter", version));
             JsonObject predicate = new JsonObject();
-            predicate.addProperty("type", generator.identifier("replaceable"));
+            predicate.addProperty("type", generator.identifier("replaceable", version));
             object.add("predicate", predicate);
             return object;
         }
@@ -170,7 +170,7 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("surface_water_depth_filter"));
+            object.addProperty("type", generator.identifier("surface_water_depth_filter", version));
             object.addProperty("max_water_depth", maxDepth);
             return object;
         }
@@ -183,30 +183,30 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             if (version.getDataPackVersion() < 109) {
-                object.addProperty("type", generator.identifier("random_offset"));
+                object.addProperty("type", generator.identifier("random_offset", version));
                 JsonObject xz = new JsonObject();
-                xz.addProperty("type", generator.identifier("trapezoid"));
+                xz.addProperty("type", generator.identifier("trapezoid", version));
                 xz.addProperty("min", xzSpread.min);
                 xz.addProperty("max", xzSpread.max);
                 xz.addProperty("plateau", xzSpread.plateau);
                 object.add("xz_spread", xz);
                 JsonObject y = new JsonObject();
-                y.addProperty("type", generator.identifier("trapezoid"));
+                y.addProperty("type", generator.identifier("trapezoid", version));
                 y.addProperty("min", ySpread.min);
                 y.addProperty("max", ySpread.max);
                 y.addProperty("plateau", ySpread.plateau);
                 object.add("y_spread", y);
             } else {
-                object.addProperty("type", generator.identifier("offset"));
+                object.addProperty("type", generator.identifier("offset", version));
                 JsonObject xz = new JsonObject();
-                xz.addProperty("type", generator.identifier("trapezoid"));
+                xz.addProperty("type", generator.identifier("trapezoid", version));
                 xz.addProperty("min", xzSpread.min);
                 xz.addProperty("max", xzSpread.max);
                 xz.addProperty("plateau", xzSpread.plateau);
                 object.add("x", xz);
                 object.add("z", xz);
                 JsonObject y = new JsonObject();
-                y.addProperty("type", generator.identifier("trapezoid"));
+                y.addProperty("type", generator.identifier("trapezoid", version));
                 y.addProperty("min", ySpread.min);
                 y.addProperty("max", ySpread.max);
                 y.addProperty("plateau", ySpread.plateau);
@@ -220,10 +220,10 @@ public class PlacedFeatureGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(Generator.TypedGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("block_predicate_filter"));
+            object.addProperty("type", generator.identifier("block_predicate_filter", version));
             JsonObject predicate = new JsonObject();
-            predicate.addProperty("type", generator.identifier("matching_blocks"));
-            predicate.addProperty("blocks", generator.identifier("air"));
+            predicate.addProperty("type", generator.identifier("matching_blocks", version));
+            predicate.addProperty("blocks", generator.identifier("air", version));
             object.add("predicate", predicate);
             return object;
         }

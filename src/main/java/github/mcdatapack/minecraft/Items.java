@@ -463,7 +463,24 @@ public interface Items {
     VersionId OMINOUS_BOTTLE = _ -> "ominous_bottle";
     ColorCollection HARNESS = createSimpleColored(_ -> "harness");
     ColorCollection DYED_BUNDLE = createSimpleColored(_ -> "bundle");
-    ColorCollection DYE = createSimpleColored(_ -> "dye");
+    ColorCollection DYE = new ColorCollection(
+            v -> v == 2 ? "bone_meal" : "white_dye",
+            _ -> "orange_dye",
+            _ -> "magenta_dye",
+            _ -> "light_blue_dye",
+            v -> v == 2 ? "dandelion_yellow" : "yellow_dye",
+            _ -> "lime_dye",
+            _ -> "pink_dye",
+            _ -> "gray_dye",
+            _ -> "light_gray_dye",
+            _ -> "cyan_dye",
+            _ -> "purple_dye",
+            v -> v == 2 ? "lapis_lazuli" : "blue_dye",
+            v -> v == 2 ? "cocoa_beans" : "brown_dye",
+            v -> v == 2 ? "cactus_green" : "green_dye",
+            v -> v == 2 ? "rose_red" : "red_dye",
+            v -> v == 2 ? "ink_sac" : "black_dye"
+    );
     ColorCollection CUSHION = createSimpleColored(_ -> "cushion");
 
     VersionId AIR = _ -> "air";

@@ -1,9 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
   "key": {
-    "a": {
-      "item": "minecraft:goat_horn"
-    },
     "b": {
       "item": "minecraft:milk_bucket"
     },
@@ -12,9 +9,9 @@
     }
   },
   "pattern": [
-    "aca",
-    "aba",
-    "aca"
+    " c ",
+    "bbb",
+    " c "
   ],
   "result": {
     "item": "minecraft:goat_spawn_egg"

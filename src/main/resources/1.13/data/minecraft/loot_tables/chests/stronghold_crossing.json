@@ -1,23 +1,23 @@
 {
-  "type": "minecraft:chest",
+  "type": "chest",
   "pools": [
     {
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.25
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 6
               },
@@ -31,7 +31,7 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:carved_pumpkin"
         }
       ]
@@ -40,19 +40,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:bread",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.775
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 8
               },
@@ -66,19 +66,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:experience_bottle",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 8
               },
@@ -92,17 +92,17 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:book",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_randomly",
+              "function": "enchant_randomly",
               "only_compatible": true
             }
           ]
@@ -113,19 +113,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:oak_log",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 8
               },
@@ -139,13 +139,13 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:oak_planks",
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 16
               },
@@ -159,19 +159,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:redstone",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 8
               },
@@ -185,19 +185,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:iron_ingot",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.75
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 8
               },

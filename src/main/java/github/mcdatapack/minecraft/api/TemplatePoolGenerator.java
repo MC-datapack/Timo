@@ -53,7 +53,7 @@ public class TemplatePoolGenerator extends Generator.TypedGenerator {
 
         public JsonObject getJson(TemplatePoolGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("element_type", generator.identifier("single_pool_element"));
+            object.addProperty("element_type", generator.identifier("single_pool_element", version));
             object.addProperty("projection", projection);
             object.addProperty("location", generator.identifier(location, version));
             object.addProperty("processors", generator.identifier(processors, version));

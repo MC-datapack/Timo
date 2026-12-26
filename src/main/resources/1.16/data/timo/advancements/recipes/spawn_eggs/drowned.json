@@ -1,6 +1,18 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
+    "has_gold_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:gold_ingot"
+            ]
+          }
+        ]
+      }
+    },
     "has_nautilus_shell": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
@@ -25,18 +37,6 @@
           {
             "items": [
               "minecraft:trident"
-            ]
-          }
-        ]
-      }
-    },
-    "has_copper_ingot": {
-      "trigger": "minecraft:inventory_changed",
-      "conditions": {
-        "items": [
-          {
-            "items": [
-              "minecraft:copper_ingot"
             ]
           }
         ]

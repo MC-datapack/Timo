@@ -1,21 +1,21 @@
 {
-  "type": "minecraft:chest",
+  "type": "chest",
   "pools": [
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 0,
         "max": 1
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:nautilus_shell",
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 8
               },
@@ -29,27 +29,27 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:heart_of_the_sea"
         }
       ]
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 2
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:iron_ingot",
           "weight": 20,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 24
               },
@@ -58,14 +58,14 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:gold_ingot",
           "weight": 10,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 24
               },
@@ -77,20 +77,20 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 2
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:emerald",
           "weight": 10,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 24
               },
@@ -99,14 +99,14 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond",
           "weight": 10,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 8
               },
@@ -118,49 +118,49 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 5
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:chainmail_helmet"
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:chainmail_chestplate"
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:chainmail_leggings"
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:chainmail_boots"
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:iron_sword"
         }
       ]
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 3
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:cooked_cod",
           "weight": 10,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 2,
                 "max": 16
               },
@@ -169,14 +169,14 @@
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:cooked_salmon",
           "weight": 10,
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 2,
                 "max": 16
               },
@@ -190,24 +190,24 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:potion",
           "weight": 10,
           "functions": [
             {
-              "function": "minecraft:set_potion",
-              "id": "minecraft:long_water_breathing"
+              "function": "set_nbt",
+              "tag": "{Potion:\"minecraft:long_water_breathing\"}"
             }
           ]
         },
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:potion",
           "weight": 10,
           "functions": [
             {
-              "function": "minecraft:set_potion",
-              "id": "minecraft:water_breathing"
+              "function": "set_nbt",
+              "tag": "{Potion:\"minecraft:water_breathing\"}"
             }
           ]
         }

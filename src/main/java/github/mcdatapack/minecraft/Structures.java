@@ -61,7 +61,7 @@ public class Structures {
                         new JigsawStructureGenerator.AbsoluteHeight(0)
                 ))
                 .maxDistanceFromCenter(128);
-        generator.jigsawStructure("patrick", "village_cherry", Generator.Range.from(CHERRY))
+        generator.jigsawStructure("patrick", "village_cherry", Generator.Range.from(CAMEL))
                 .generatesIn(_ -> "cherry_grove")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)

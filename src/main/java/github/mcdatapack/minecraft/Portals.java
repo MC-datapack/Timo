@@ -3,11 +3,11 @@ package github.mcdatapack.minecraft;
 import github.mcdatapack.minecraft.api.Generator;
 
 import static github.mcdatapack.minecraft.Items.*;
-import static github.mcdatapack.minecraft.Main.DIMENSIONS;
+import static github.mcdatapack.minecraft.Main.*;
 
 public class Portals {
     public static void generatePortals(Generator generator) {
-        generator.portal("timo", "rich", Generator.Range.from(DIMENSIONS))
+        generator.portal("timo", "rich", Generator.Range.from(STRUCTURE))
                 .block(NETHERITE_BLOCK)
                 .dim(_ -> "timo:rich")
                 .r(34)
@@ -25,7 +25,7 @@ public class Portals {
                 .r(96)
                 .g(96)
                 .b(96);
-        generator.portal("timo", "single_biome/cherry_grove", Generator.Range.from(DIMENSIONS))
+        generator.portal("timo", "single_biome/cherry_grove", Generator.Range.from(CAMEL))
                 .block(CHERRY_LEAVES)
                 .dim(_ -> "timo:single_biome/cherry_grove")
                 .r(255)

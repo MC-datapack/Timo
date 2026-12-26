@@ -1,18 +1,18 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_piglin_spawn_egg": {
+    "has_gold_block": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
             "items": [
-              "minecraft:piglin_spawn_egg"
+              "minecraft:gold_block"
             ]
           },
           {
             "items": [
-              "minecraft:piglin_brute_spawn_egg"
+              "minecraft:zombie_spawn_egg"
             ]
           }
         ]

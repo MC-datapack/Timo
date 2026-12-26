@@ -1,16 +1,13 @@
 {
-  "type": "minecraft:crafting_shaped",
+  "type": "crafting_shaped",
   "key": {
     "a": {
       "item": "minecraft:obsidian"
-    },
-    "b": {
-      "item": "minecraft:netherite_block"
     }
   },
   "pattern": [
     "aaa",
-    "bbb",
+    "aaa",
     "aaa"
   ],
   "result": {

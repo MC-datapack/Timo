@@ -493,11 +493,11 @@ public class Generator implements OverlayAccess {
             return gson.toJson(createJson(version));
         }
 
-        protected final String identifier(String string) {
-            if (string.contains(":"))
+        protected final String identifier(String string, Overlay overlay) {
+            if (overlay.index() == 2 || string.contains(":"))
                 return string;
             else
-                return "minecraft:" + string;
+                return  "minecraft:" + string;
         }
 
         protected final String identifier(Items.VersionId id, Overlay version) {

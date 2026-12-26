@@ -6,7 +6,7 @@ import static github.mcdatapack.minecraft.Main.*;
 
 public class DimensionTypes {
     public static void generateDimensionTypes(Generator generator) {
-        generator.dimensionType("timo", "rich", Generator.Range.from(DIMENSIONS))
+        generator.dimensionType("timo", "rich", Generator.Range.from(STRUCTURE))
                 .piglinSafe()
                 .respawnAnchers()
                 .ceiling()

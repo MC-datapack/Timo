@@ -264,8 +264,8 @@
           ],
           "functions": [
             {
-              "function": "minecraft:set_potion",
-              "id": "minecraft:long_fire_resistance"
+              "function": "minecraft:set_nbt",
+              "tag": "{Potion:\"minecraft:long_fire_resistance\"}"
             }
           ]
         }

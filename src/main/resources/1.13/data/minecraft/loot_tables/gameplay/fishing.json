@@ -1,23 +1,23 @@
 {
-  "type": "minecraft:fishing",
+  "type": "fishing",
   "pools": [
     {
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:loot_table",
+          "type": "loot_table",
           "name": "minecraft:gameplay/fishing/junk",
           "weight": 30,
           "quality": -2
         },
         {
-          "type": "minecraft:loot_table",
+          "type": "loot_table",
           "name": "minecraft:gameplay/fishing/treasure",
           "weight": 20,
           "quality": 2
         },
         {
-          "type": "minecraft:loot_table",
+          "type": "loot_table",
           "name": "minecraft:gameplay/fishing/fish",
           "weight": 50,
           "quality": 0

@@ -53,7 +53,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
             } catch (FileNotFoundException _) {}
         }
         JsonObject object = new JsonObject();
-        object.addProperty("type", identifier(type.getName()));
+        object.addProperty("type", identifier(type.getName(), version));
         JsonArray pools = new JsonArray();
         for (Pool pool : this.pools)
             pools.add(pool.getJson(this, version));
@@ -181,7 +181,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("group"));
+            object.addProperty("type", generator.identifier("group", version));
             JsonArray children = new JsonArray();
             Arrays.stream(this.children).forEach(entry -> children.add(entry.getJson(generator, version)));
             object.add("children", children);
@@ -194,7 +194,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("alternatives"));
+            object.addProperty("type", generator.identifier("alternatives", version));
             JsonArray children = new JsonArray();
             Arrays.stream(this.children).forEach(entry -> children.add(entry.getJson(generator, version)));
             object.add("children", children);
@@ -209,7 +209,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("item"));
+            object.addProperty("type", generator.identifier("item", version));
             object.addProperty("name", generator.identifier(item, version));
             addDefaultEntries(object, generator, version);
             return object;
@@ -228,7 +228,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("loot_table"));
+            object.addProperty("type", generator.identifier("loot_table", version));
             object.addProperty(version.getDataPackVersion() < 33 ? "name" : "value", generator.identifier(lootTable, version));
             addDefaultEntries(object, generator, version);
             return object;
@@ -240,7 +240,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("empty"));
+            object.addProperty("type", generator.identifier("empty", version));
             addDefaultEntries(object, generator, version);
             return object;
         }
@@ -258,7 +258,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("tag"));
+            object.addProperty("type", generator.identifier("tag", version));
             if (version.getDataPackVersion() < 111)
                 object.addProperty("name", generator.identifier(name, version));
             else
@@ -288,7 +288,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
                 return terms;
             } else {
                 JsonObject object = new JsonObject();
-                object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("all_of"));
+                object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("all_of", version));
                 JsonArray terms = new JsonArray();
                 Arrays.stream(conditions).forEach(condition -> terms.add(condition.getJson(generator, version)));
                 object.add("terms", terms);
@@ -314,7 +314,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("inverted"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("inverted", version));
             object.add("term", condition.getJson(generator, version));
             return object;
         }
@@ -330,7 +330,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("damage_source_properties"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("damage_source_properties", version));
             object.add("predicate", predicate.getJson(generator, version));
             return object;
         }
@@ -346,7 +346,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("entity_properties"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("entity_properties", version));
             object.addProperty("entity", entity.getVersionId(generator.type).id(version));
             object.add("predicate", predicate.getJson(generator, version));
             return object;
@@ -357,7 +357,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("killed_by_player"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("killed_by_player", version));
             return object;
         }
     }
@@ -372,7 +372,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("location_check"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("location_check", version));
             if (offsetX.isPresent())
                 object.addProperty("offset_x", offsetX.getAsInt());
             if (offsetY.isPresent())
@@ -394,7 +394,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("match_tool"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("match_tool", version));
             object.add("predicate", predicate.getJson(generator, version));
             return object;
         }
@@ -404,7 +404,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("random_chance"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("random_chance", version));
             object.add("chance", chance.getJson(generator, version, true));
             return object;
         }
@@ -422,22 +422,22 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type",
-                    generator.identifier(version.getDataPackVersion() < 42 ? "random_chance_with_looting" : "random_chance_with_enchanted_bonus"));
+                    generator.identifier(version.getDataPackVersion() < 42 ? "random_chance_with_looting" : "random_chance_with_enchanted_bonus", version));
             if (version.getDataPackVersion() < 42) {
                 object.addProperty("chance", chance);
                 object.addProperty("looting_multiplier", lootingMultiplier);
             } else if (version.getDataPackVersion() < 46) {
-                object.addProperty("enchantment", generator.identifier("looting"));
+                object.addProperty("enchantment", generator.identifier("looting", version));
                 JsonObject chance = new JsonObject();
-                chance.addProperty("type", generator.identifier("linear"));
+                chance.addProperty("type", generator.identifier("linear", version));
                 chance.addProperty("base", this.chance);
                 chance.addProperty("per_level_above_first", lootingMultiplier);
                 object.add("chance", chance);
             } else {
-                object.addProperty("enchantment", generator.identifier("looting"));
+                object.addProperty("enchantment", generator.identifier("looting", version));
                 object.addProperty("unenchanted_chance", chance);
                 JsonObject enchantedChance = new JsonObject();
-                enchantedChance.addProperty("type", generator.identifier("linear"));
+                enchantedChance.addProperty("type", generator.identifier("linear", version));
                 enchantedChance.addProperty("base", chance + lootingMultiplier);
                 enchantedChance.addProperty("per_level_above_first", lootingMultiplier);
                 object.add("enchanted_chance", enchantedChance);
@@ -450,7 +450,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("survives_explosion"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("survives_explosion", version));
             return object;
         }
     }
@@ -459,7 +459,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("table_bonus"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("table_bonus", version));
             object.addProperty("enchantment", generator.identifier(enchantment, version));
             JsonArray chances = new JsonArray();
             for (float chance : this.chances)
@@ -473,7 +473,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("weather_check"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "condition" : "type", generator.identifier("weather_check", version));
             object.addProperty("raining", raining);
             object.addProperty("thundering", thundering);
             return object;
@@ -506,7 +506,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("apply_bonus"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("apply_bonus", version));
             object.addProperty("formula", formula.getType(generator, version));
             formula.getParameters(generator, version).ifPresent(json -> object.add("formula", json));
             addDefaultFields(object, generator, version);
@@ -522,7 +522,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         public record OreDropsFormula() implements Formula {
             @Override
             public String getType(LootTableGenerator generator, OverlayAccess.Overlay version) {
-                return generator.identifier("ore_drops");
+                return generator.identifier("ore_drops", version);
             }
 
             @Override
@@ -573,7 +573,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
             if (version.getDataPackVersion() < 33)
                 throw new IllegalArgumentException("Copy Components cannot be used before 33");
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("copy_components"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("copy_components", version));
             object.addProperty("source", "block_entity");
             return object;
         }
@@ -583,7 +583,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("enchant_randomly"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("enchant_randomly", version));
             object.addProperty("only_compatible", onlyCompatible);
             addDefaultFields(object, generator, version);
             return object;
@@ -604,7 +604,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("enchant_with_levels"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("enchant_with_levels", version));
             object.add("levels", levels.getJson(generator, version, true));
             if (treasure && version.getDataPackVersion() < 42)
                 object.addProperty("treasure", true);
@@ -621,14 +621,14 @@ public class LootTableGenerator extends Generator.TypedGenerator {
             if (version.getDataPackVersion() < 115)
                 throw new IllegalArgumentException("Exploration map discard only seems to be used in 26.3+");
             JsonObject object = new JsonObject();
-            object.addProperty("type", generator.identifier("filtered"));
+            object.addProperty("type", generator.identifier("filtered", version));
             JsonObject itemFilter = new JsonObject();
             JsonObject predicates = new JsonObject();
-            predicates.add(generator.identifier("map_id"), new JsonObject());
+            predicates.add(generator.identifier("map_id", version), new JsonObject());
             itemFilter.add("predicates", predicates);
             object.add("item_filter", itemFilter);
             JsonObject onFail = new JsonObject();
-            onFail.addProperty("type", generator.identifier("discard"));
+            onFail.addProperty("type", generator.identifier("discard", version));
             object.add("on_fail", onFail);
             return object;
         }
@@ -640,7 +640,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("exploration_map"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("exploration_map", version));
             object.addProperty("destination", (version.getDataPackVersion() < 111 ? "" : "#") + generator.identifier(destination, version));
             object.addProperty("decoration", decoration.getName());
             if (zoom.isPresent())
@@ -667,7 +667,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("explosion_decay"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("explosion_decay", version));
             addDefaultFields(object, generator, version);
             return object;
         }
@@ -677,7 +677,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("fill_player_head"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("fill_player_head", version));
             object.addProperty("entity", entity.getVersionId(generator.type).id(version));
             addDefaultFields(object, generator, version);
             return object;
@@ -696,15 +696,15 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
             if (version.getDataPackVersion() < 33) {
-                object.addProperty("function", generator.identifier("set_nbt"));
+                object.addProperty("function", generator.identifier("set_nbt", version));
                 object.addProperty("tag", "{SkullOwner:{Id:[I;0,0,0,0],Name:\"" + name.id(version) +
                         "\",Properties:{textures:[{Value:\"" + texture + "\"}]}}," +
                         "BlockEntityTag:{note_block_sound:\"" + generator.identifier(noteBlockSound, version) + "\"}}");
             } else {
-                object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_components"));
+                object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_components", version));
                 JsonObject components = new JsonObject();
-                components.addProperty(generator.identifier("note_block_sound"), generator.identifier(noteBlockSound, version));
-                components.addProperty(generator.identifier("item_name"), version.getDataPackVersion() < 111 ? "\"" + name.id(version) + "\"" : name.id(version));
+                components.addProperty(generator.identifier("note_block_sound", version), generator.identifier(noteBlockSound, version));
+                components.addProperty(generator.identifier("item_name", version), version.getDataPackVersion() < 111 ? "\"" + name.id(version) + "\"" : name.id(version));
                 JsonObject profile = new JsonObject();
                 JsonArray properties = new JsonArray();
                 JsonObject property = new JsonObject();
@@ -712,7 +712,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
                 property.addProperty("value", texture);
                 properties.add(property);
                 profile.add("properties", properties);
-                components.add(generator.identifier("profile"), profile);
+                components.add(generator.identifier("profile", version), profile);
                 object.add("components", components);
             }
             return object;
@@ -723,7 +723,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("furnace_smelt"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("furnace_smelt", version));
             addDefaultFields(object, generator, version);
             return object;
         }
@@ -754,7 +754,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
             if (limit.isPresent())
                 object.addProperty("limit", limit.getAsInt());
             if (version.getDataPackVersion() >= 42)
-                object.addProperty("enchantment", generator.identifier("looting"));
+                object.addProperty("enchantment", generator.identifier("looting", version));
             addDefaultFields(object, generator, version);
             return object;
         }
@@ -771,7 +771,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_attributes"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_attributes", version));
             JsonArray modifiers = new JsonArray();
             for (AttributeModifier modifier : this.modifiers)
                 modifiers.add(modifier.getJson(generator, version));
@@ -830,7 +830,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_count"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_count", version));
             object.add("count", count.getJson(generator, version, true));
             object.addProperty("add", add);
             addDefaultFields(object, generator, version);
@@ -867,7 +867,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
             if (version.getDataPackVersion() < 37)
                 throw new IllegalArgumentException("Set Ominous Bottle Amplifier cannot be used before 37");
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_ominous_bottle_amplifier"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_ominous_bottle_amplifier", version));
             object.add("amplifier", amplifier.getJson(generator, version, true));
             addDefaultFields(object, generator, version);
             return object;
@@ -878,7 +878,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_damage"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_damage", version));
             object.add("damage", damage.getJson(generator, version, true));
             object.addProperty("add", add);
             addDefaultFields(object, generator, version);
@@ -890,7 +890,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_enchantments"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_enchantments", version));
             JsonObject enchantments = new JsonObject();
             for (EnchantmentEntry entry : this.enchantments)
                 enchantments.add(generator.identifier(entry.enchantment, version), entry.level.getJson(generator, version, true));
@@ -907,7 +907,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_instrument"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_instrument", version));
             object.addProperty("options", generator.identifier(tag, version));
             addDefaultFields(object, generator, version);
             return object;
@@ -918,7 +918,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_loot_table"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_loot_table", version));
             object.addProperty("type", generator.identifier(type, version));
             object.addProperty("name", generator.identifier(lootTable, version));
             addDefaultFields(object, generator, version);
@@ -938,7 +938,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
             if (version.index() < 3)
                 throw new IllegalArgumentException("Player head lore requires 1.14");
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_lore"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_lore", version));
             object.addProperty("entity", Entity.KILLER_PLAYER.getVersionId(generator.type).id(version));
             JsonArray lore = new JsonArray();
             JsonObject firstLore = new JsonObject();
@@ -964,7 +964,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_name"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_name", version));
             JsonObject name = new JsonObject();
             name.addProperty("translate", translationKey.id(version));
             object.add("name", name);
@@ -977,11 +977,18 @@ public class LootTableGenerator extends Generator.TypedGenerator {
     public record SetPotion(Items.VersionId potion, LootCondition... condition) implements LootFunction {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
-            JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_potion"));
-            object.addProperty("id", generator.identifier(potion, version));
-            addDefaultFields(object, generator, version);
-            return object;
+            if (version.index() <= 8) {
+                JsonObject object = new JsonObject();
+                object.addProperty("function", generator.identifier("set_nbt", version));
+                object.addProperty("tag", "{Potion:\"" + generator.identifier(potion, version) + "\"}");
+                return object;
+            } else {
+                JsonObject object = new JsonObject();
+                object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_potion", version));
+                object.addProperty("id", generator.identifier(potion, version));
+                addDefaultFields(object, generator, version);
+                return object;
+            }
         }
     }
 
@@ -989,7 +996,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         @Override
         public JsonObject getJson(LootTableGenerator generator, OverlayAccess.Overlay version) {
             JsonObject object = new JsonObject();
-            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_stew_effect"));
+            object.addProperty(version.getDataPackVersion() < 111 ? "function" : "type", generator.identifier("set_stew_effect", version));
             JsonArray effects = new JsonArray();
             for (EffectInstance effectInstance : this.effects) {
                 JsonObject instance = new JsonObject();

@@ -85,7 +85,7 @@ public class Functions {
                         Pair.of("tag", "runner"),
                         new FunctionGenerator.TagCommand(false, "runner")
                 ));
-        generator.function("timo", "dimension_cherry_grove", Generator.Range.from(CHERRY))
+        generator.function("timo", "dimension_cherry_grove", Generator.Range.from(CAMEL))
                 .addCommand(new FunctionGenerator.ExecuteIfPlayerCommand(
                         Pair.of("nbt", "{Dimension:\"timo:single_biome/cherry_grove\"}"),
                         new FunctionGenerator.TagCommand(true, "runner")

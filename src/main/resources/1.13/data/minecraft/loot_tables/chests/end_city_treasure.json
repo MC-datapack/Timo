@@ -1,23 +1,23 @@
 {
-  "type": "minecraft:chest",
+  "type": "chest",
   "pools": [
     {
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:ender_pearl",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 16
               },
@@ -31,19 +31,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:endermite_spawn_egg",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.3
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 3
               },
@@ -57,19 +57,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:enderman_spawn_egg",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.3
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 3
               },
@@ -83,13 +83,13 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:chorus_fruit",
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 16
               },
@@ -103,19 +103,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:shulker_spawn_egg",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.3
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 3
               },
@@ -129,19 +129,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:shulker_shell",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 4
               },
@@ -155,19 +155,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond_horse_armor",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.25
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 3
               },
@@ -181,19 +181,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:emerald",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 12
               },
@@ -207,19 +207,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 12
               },
@@ -233,19 +233,19 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:gold_ingot",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.75
             }
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 24
               },
@@ -259,13 +259,13 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:iron_ingot",
           "functions": [
             {
-              "function": "minecraft:set_count",
+              "function": "set_count",
               "count": {
-                "type": "minecraft:uniform",
+                "type": "uniform",
                 "min": 1,
                 "max": 32
               },
@@ -277,23 +277,23 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 2
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond_hoe",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30
             }
           ]
@@ -302,23 +302,23 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 2
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond_axe",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30
             }
           ]
@@ -327,23 +327,23 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 2
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond_pickaxe",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30
             }
           ]
@@ -352,23 +352,23 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 2
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond_shovel",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30
             }
           ]
@@ -377,23 +377,23 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 2
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond_sword",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30
             }
           ]
@@ -402,23 +402,23 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 2
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond_helmet",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30
             }
           ]
@@ -427,23 +427,23 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 2
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond_chestplate",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30
             }
           ]
@@ -452,23 +452,23 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 2
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond_leggings",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30
             }
           ]
@@ -477,23 +477,23 @@
     },
     {
       "rolls": {
-        "type": "minecraft:uniform",
+        "type": "uniform",
         "min": 1,
         "max": 2
       },
       "entries": [
         {
-          "type": "minecraft:item",
+          "type": "item",
           "name": "minecraft:diamond_boots",
           "conditions": [
             {
-              "condition": "minecraft:random_chance",
+              "condition": "random_chance",
               "chance": 0.5
             }
           ],
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "function": "enchant_with_levels",
               "levels": 30
             }
           ]

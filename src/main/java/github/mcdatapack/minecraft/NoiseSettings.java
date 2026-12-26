@@ -11,7 +11,7 @@ import static github.mcdatapack.minecraft.Main.*;
 
 public class NoiseSettings {
     public static void generateNoiseSettings(Generator generator) {
-        generator.noiseSettings("timo", "rich", new Generator.Range(DIMENSIONS, OverlayAccess.Overlay.byIndex(121)))
+        generator.noiseSettings("timo", "rich", new Generator.Range(STRUCTURE, OverlayAccess.Overlay.byIndex(121)))
                 .seaLevel(-550)
                 .aquifersEnabled()
                 .oreVeinsEnabled()

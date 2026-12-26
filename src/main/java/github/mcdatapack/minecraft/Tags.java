@@ -13,7 +13,7 @@ public class Tags {
     public static void generateTags(Generator generator) {
         generator.blockTag("minecraft", "enderman_holdable")
                 .replace();
-        generator.itemTag("minecraft", "beacon_payment_items", Generator.Range.from(NETHER))
+        generator.itemTag("minecraft", "beacon_payment_items", Generator.Range.from(Main.DEEPSLATE))
                 .add(COAL)
                 .add(LAPIS_LAZULI)
                 .add(COPPER_INGOT);
@@ -57,7 +57,7 @@ public class Tags {
                 .add(_ -> "minecraft:windswept_hills")
                 .add(_ -> "minecraft:windswept_savanna")
                 .add(_ -> "minecraft:wooded_badlands");
-        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(STRUCTURE, CHERRY.sub(1)))
+        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(STRUCTURE, CAMEL.sub(1)))
                 .add(_ -> "minecraft:badlands")
                 .add(_ -> "minecraft:bamboo_jungle")
                 .add(_ -> "minecraft:beach")
@@ -99,7 +99,7 @@ public class Tags {
                 .add(_ -> "minecraft:windswept_hills")
                 .add(_ -> "minecraft:windswept_savanna")
                 .add(_ -> "minecraft:wooded_badlands");
-        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(CHERRY, PALE_GARDEN.sub(1)))
+        generator.biomeTag("minecraft", "all_biomes_without_ocean", new Generator.Range(CAMEL, PALE_GARDEN.sub(1)))
                 .add(_ -> "minecraft:badlands")
                 .add(_ -> "minecraft:bamboo_jungle")
                 .add(_ -> "minecraft:beach")
@@ -349,13 +349,20 @@ public class Tags {
                 .add(_ -> "minecraft:soul_sand_valley")
                 .add(_ -> "minecraft:crimson_forest")
                 .add(_ -> "minecraft:warped_forest");
-        generator.structureTag("minecraft", "village", new Generator.Range(STRUCTURE, CHERRY.sub(1)))
+        generator.structureTag("minecraft", "village", new Generator.Range(STRUCTURE, CAMEL.sub(1)))
                 .add(_ -> "patrick:village_swamp");
-        generator.structureTag("minecraft", "village", Generator.Range.from(CHERRY))
+        generator.structureTag("minecraft", "village", Generator.Range.from(CAMEL))
                 .add(_ -> "patrick:village_cherry")
                 .add(_ -> "patrick:village_swamp");
 
-        generator.itemTag("timo", "illegal")
+        generator.itemTag("timo", "illegal", Generator.Range.to(Main.DEEPSLATE.sub(1)))
+                .addTag(_ -> "timo:spawn_eggs")
+                .add(SPAWNER);
+        generator.itemTag("timo", "illegal", new Generator.Range(Main.DEEPSLATE, STRUCTURE.sub(1)))
+                .addTag(_ -> "timo:spawn_eggs")
+                .add(BUDDING_AMETHYST)
+                .add(SPAWNER);
+        generator.itemTag("timo", "illegal", Generator.Range.from(STRUCTURE))
                 .addTag(_ -> "timo:spawn_eggs")
                 .add(BUDDING_AMETHYST)
                 .add(REINFORCED_DEEPSLATE)
@@ -363,7 +370,6 @@ public class Tags {
         generator.itemTag("timo", "spawn_eggs", Generator.Range.to(VILLAGE_AND_PILLAGE.sub(1)))
                 .add(BAT_SPAWN_EGG)
                 .add(BLAZE_SPAWN_EGG)
-                .add(CAT_SPAWN_EGG)
                 .add(CAVE_SPIDER_SPAWN_EGG)
                 .add(CHICKEN_SPAWN_EGG)
                 .add(COD_SPAWN_EGG)
@@ -406,7 +412,6 @@ public class Tags {
                 .add(VEX_SPAWN_EGG)
                 .add(VILLAGER_SPAWN_EGG)
                 .add(VINDICATOR_SPAWN_EGG)
-                .add(WANDERING_TRADER_SPAWN_EGG)
                 .add(WITCH_SPAWN_EGG)
                 .add(WITHER_SKELETON_SPAWN_EGG)
                 .add(WOLF_SPAWN_EGG)
@@ -1870,5 +1875,42 @@ public class Tags {
                 .add(_ -> "bastion_remnant");
         generator.structureTag("patrick", "on_wither_skeleton_dungeon_maps", Generator.Range.from(CAMPS))
                 .add(_ -> "patrick:dungeons/wither_skeleton");
+        generator.itemTag("minecraft", "wolf_food", Generator.Range.to(TAGS.sub(1)))
+                .add(BEEF)
+                .add(CHICKEN)
+                .add(COOKED_BEEF)
+                .add(COOKED_CHICKEN)
+                .add(COOKED_MUTTON)
+                .add(COOKED_PORKCHOP)
+                .add(COOKED_RABBIT)
+                .add(MUTTON)
+                .add(PORKCHOP)
+                .add(RABBIT)
+                .add(ROTTEN_FLESH)
+                .add(COD)
+                .add(COOKED_COD)
+                .add(COOKED_SALMON)
+                .add(PUFFERFISH)
+                .add(RABBIT_STEW)
+                .add(SALMON)
+                .add(TROPICAL_FISH);
+        generator.itemTag("minecraft", "skulls", Generator.Range.to(TAGS.sub(1)))
+                .add(CREEPER_HEAD)
+                .add(DRAGON_HEAD)
+                .add(PLAYER_HEAD)
+                .add(SKELETON_SKULL)
+                .add(WITHER_SKELETON_SKULL)
+                .add(ZOMBIE_HEAD);
+        generator.itemTag("minecraft", "stone_buttons", Generator.Range.to(NETHER.sub(1)))
+                .add(STONE_BUTTON);
+        generator.itemTag("minecraft", "stone_buttons", new Generator.Range(NETHER, TAGS.sub(1)))
+                .add(POLISHED_BLACKSTONE_BUTTON)
+                .add(STONE_BUTTON);
+        TagGenerator woolCarpets = generator.itemTag("minecraft", "wool_carpets", Generator.Range.to(TAGS.sub(1)));
+        for (VersionId item : CARPET.list())
+            woolCarpets.add(item);
+        TagGenerator terracotta = generator.itemTag("minecraft", "terracotta", Generator.Range.to(FEATURES.sub(1)));
+        for (VersionId item : DYED_TERRACOTTA.list())
+            terracotta.add(item);
     }
 }

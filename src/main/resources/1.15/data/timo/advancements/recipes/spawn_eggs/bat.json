@@ -1,6 +1,18 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
+    "has_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:stone"
+            ]
+          }
+        ]
+      }
+    },
     "has_black_concrete": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
@@ -8,18 +20,6 @@
           {
             "items": [
               "minecraft:black_concrete"
-            ]
-          }
-        ]
-      }
-    },
-    "has_deepslate": {
-      "trigger": "minecraft:inventory_changed",
-      "conditions": {
-        "items": [
-          {
-            "items": [
-              "minecraft:deepslate"
             ]
           }
         ]

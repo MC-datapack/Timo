@@ -31,11 +31,11 @@ public class TemplatePools {
                 .addElement(1, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:redstone_chamber/redstone_chamber_5"));
         generator.templatePool("patrick", "village_ship", Generator.Range.from(STRUCTURE))
                 .addElement(1, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:village_ship"));
-        generator.templatePool("patrick", "village_cherry", Generator.Range.from(CHERRY))
+        generator.templatePool("patrick", "village_cherry", Generator.Range.from(CAMEL))
                 .addElement(1, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:cherry/center"));
-        generator.templatePool("patrick", "cherry/farm", Generator.Range.from(CHERRY))
+        generator.templatePool("patrick", "cherry/farm", Generator.Range.from(CAMEL))
                 .addElement(1, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:cherry/farm"));
-        generator.templatePool("patrick", "cherry/house", Generator.Range.from(CHERRY))
+        generator.templatePool("patrick", "cherry/house", Generator.Range.from(CAMEL))
                 .addElement(50, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:cherry/house_1"))
                 .addElement(50, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:cherry/house_2"))
                 .addElement(25, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:cherry/fletcher"))
@@ -49,7 +49,7 @@ public class TemplatePools {
                 .addElement(15, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:cherry/temple"))
                 .addElement(15, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:cherry/toolsmith"))
                 .addElement(15, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:cherry/weaponsmith"));
-        generator.templatePool("patrick", "cherry/streets", Generator.Range.from(CHERRY))
+        generator.templatePool("patrick", "cherry/streets", Generator.Range.from(CAMEL))
                 .addElement(55, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:cherry/straight_1",
                         _ -> "patrick:cherry/streets", "terrain_matching"
                 ))
@@ -68,7 +68,7 @@ public class TemplatePools {
                 .addElement(30, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:cherry/4_crossing",
                         _ -> "patrick:cherry/streets", "terrain_matching"
                 ));
-        generator.templatePool("patrick", "cherry/decor", Generator.Range.from(CHERRY))
+        generator.templatePool("patrick", "cherry/decor", Generator.Range.from(CAMEL))
                 .addElement(5, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:cherry/lamp"))
                 .addElement(3, new TemplatePoolGenerator.SingePoolElement(_ -> "patrick:cherry/bench"));
         generator.templatePool("patrick", "dungeons/shulker", Generator.Range.from(STRUCTURE))

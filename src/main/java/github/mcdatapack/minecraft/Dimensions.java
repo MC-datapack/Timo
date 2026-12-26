@@ -8,7 +8,7 @@ import static github.mcdatapack.minecraft.Main.*;
 
 public class Dimensions {
     public static void generateDimensions(Generator generator) {
-        generator.dimension("timo", "rich", new Generator.Range(DIMENSIONS, CHERRY.sub(1)))
+        generator.dimension("timo", "rich", new Generator.Range(STRUCTURE, CAMEL.sub(1)))
                 .dimensionType(_ -> "timo:rich")
                 .generator(new DimensionGenerator.DimensionGen(
                         _ -> "minecraft:noise",
@@ -26,7 +26,7 @@ public class Dimensions {
                                         .8, -.4, -.2, .1, .1, 1, .5))
                         )
                 ));
-        generator.dimension("timo", "rich", Generator.Range.from(CHERRY.sub(1)))
+        generator.dimension("timo", "rich", Generator.Range.from(CAMEL))
                 .dimensionType(_ -> "timo:rich")
                 .generator(new DimensionGenerator.DimensionGen(
                         _ -> "minecraft:noise",
@@ -60,7 +60,7 @@ public class Dimensions {
                         _ -> "minecraft:overworld",
                         new DimensionGenerator.FixedBiomeSource(_ -> "basalt_deltas")
                 ));
-        generator.dimension("timo", "single_biome/cherry_grove", Generator.Range.from(CHERRY))
+        generator.dimension("timo", "single_biome/cherry_grove", Generator.Range.from(CAMEL))
                 .dimensionType(_ -> "overworld")
                 .generator(new DimensionGenerator.DimensionGen(
                         _ -> "minecraft:noise",

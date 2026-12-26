@@ -7,7 +7,7 @@
         "items": [
           {
             "items": [
-              "minecraft:white_dye"
+              "minecraft:bone_meal"
             ]
           },
           {
@@ -27,7 +27,7 @@
           },
           {
             "items": [
-              "minecraft:yellow_dye"
+              "minecraft:dandelion_yellow"
             ]
           },
           {
@@ -62,7 +62,7 @@
           },
           {
             "items": [
-              "minecraft:blue_dye"
+              "minecraft:lapis_lazuli"
             ]
           }
         ]
