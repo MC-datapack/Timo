@@ -2,7 +2,7 @@ plugins {
     id 'java'
 }
 
-group = 'github.mcdatapack.minecraft'
+group = 'github.mcdatapack.timo'
 version = '1.0-SNAPSHOT'
 
 repositories {

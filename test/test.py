@@ -119,7 +119,7 @@ def createProperties(server_dir):
     global instances
     properties = {
         "level-name": "world",
-        "level-type": "minecraft:normal",
+        "level-type": "timo:normal",
         "server-port": str(25575 - instances),
         "online-mode": "false",
         "enable-command-block": "false",
