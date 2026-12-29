@@ -24,7 +24,7 @@ public class Advancements {
                         ))
                         .title("Crafting")
                         .description("")
-                        .background(v -> v < 64 ? "timo:textures/block/crafting_table_side.png" : "timo:block/crafting_table_side")
+                        .background(v -> v < 64 ? "minecraft:textures/block/crafting_table_side.png" : "minecraft:block/crafting_table_side")
                         .showToast(false)
                         .announceToChat(false)
                         .hidden(false))
@@ -39,7 +39,7 @@ public class Advancements {
                         ))
                         .title("Timo")
                         .description("")
-                        .background(v -> v < 64 ? "timo:textures/block/grass_block_top.png" : "timo:block/grass_block_top")
+                        .background(v -> v < 64 ? "minecraft:textures/block/grass_block_top.png" : "minecraft:block/grass_block_top")
                         .showToast(false)
                         .announceToChat(false))
                 .criterion("tick", new AdvancementGenerator.Tick())
@@ -64,7 +64,7 @@ public class Advancements {
                         .description("Obtain an Enchated Golden Apple")
                         .frame(AdvancementGenerator.Display.Frame.GOAL)
                 )
-                .parent(_ -> "timo:husbandry/plant_seed")
+                .parent(_ -> "minecraft:husbandry/plant_seed")
                 .criterion("enchanted_golden_apple", new AdvancementGenerator.InventoryChanged(
                         Optional.of(
                                 List.of(

@@ -17,7 +17,7 @@ public class Biomes {
                 .hasPrecipitation(false)
                 .effects(new BiomeGenerator.Effects(
                         0x78a7ff, 0xc0d8ff, 0x3f76e4, 0x50533, 0x67ff49, 0x67ff49,
-                        "timo:ambient.cave", OptionalInt.empty()
+                        "minecraft:ambient.cave", OptionalInt.empty()
                 ))
                 .spawners(new BiomeGenerator.Spawners(
                         new BiomeGenerator.Spawner[]{
@@ -72,7 +72,7 @@ public class Biomes {
                 .hasPrecipitation(false)
                 .effects(new BiomeGenerator.Effects(
                         7907327, 12638463, 4159204, 329011, 10354571, 10354571,
-                        "timo:ambient.cave", OptionalInt.empty()
+                        "minecraft:ambient.cave", OptionalInt.empty()
                 ))
                 .spawners(new BiomeGenerator.Spawners(
                         new BiomeGenerator.Spawner[]{
@@ -128,7 +128,7 @@ public class Biomes {
                 .hasPrecipitation(false)
                 .effects(new BiomeGenerator.Effects(
                         7907327, 12638463, 2707096, 329011, 1741826, 1741826,
-                        "timo:ambient.cave", OptionalInt.empty()
+                        "minecraft:ambient.cave", OptionalInt.empty()
                 ))
                 .spawners(new BiomeGenerator.Spawners(
                         new BiomeGenerator.Spawner[]{
@@ -184,7 +184,7 @@ public class Biomes {
                 .hasPrecipitation(false)
                 .effects(new BiomeGenerator.Effects(
                         16761082, 16761082, 16761082, 329011, 16688636, 16688636,
-                        "timo:ambient.cave", OptionalInt.empty()
+                        "minecraft:ambient.cave", OptionalInt.empty()
                 ))
                 .spawners(new BiomeGenerator.Spawners(
                         new BiomeGenerator.Spawner[]{
@@ -240,7 +240,7 @@ public class Biomes {
                 .hasPrecipitation(false)
                 .effects(new BiomeGenerator.Effects(
                         7907327, 12638463, 3367875, 329011, 1878272, 1878272,
-                        "timo:ambient.cave", OptionalInt.empty()
+                        "minecraft:ambient.cave", OptionalInt.empty()
                 ))
                 .spawners(new BiomeGenerator.Spawners(
                         new BiomeGenerator.Spawner[]{
@@ -298,7 +298,7 @@ public class Biomes {
                 .hasPrecipitation(false)
                 .effects(new BiomeGenerator.Effects(
                         7907327, 12638463, 1458582, 329011, 1919253, 1919253,
-                        "timo:ambient.cave", OptionalInt.empty()
+                        "minecraft:ambient.cave", OptionalInt.empty()
                 ))
                 .spawners(new BiomeGenerator.Spawners(
                         new BiomeGenerator.Spawner[]{

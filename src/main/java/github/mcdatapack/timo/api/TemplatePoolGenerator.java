@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class TemplatePoolGenerator extends Generator.TypedGenerator {
-    private Items.VersionId fallback = _ -> "timo:empty";
+    private Items.VersionId fallback = _ -> "minecraft:empty";
     private final List<Pair<Integer, SingePoolElement>> elements = new ArrayList<>();
 
     protected TemplatePoolGenerator(OverlayAccess generator, String fileName, String namespace) {
@@ -48,7 +48,7 @@ public class TemplatePoolGenerator extends Generator.TypedGenerator {
 
     public record SingePoolElement(Items.VersionId location, Items.VersionId processors, String projection) {
         public SingePoolElement(Items.VersionId location) {
-            this(location, _ -> "timo:empty", "rigid");
+            this(location, _ -> "minecraft:empty", "rigid");
         }
 
         public JsonObject getJson(TemplatePoolGenerator generator, OverlayAccess.Overlay version) {

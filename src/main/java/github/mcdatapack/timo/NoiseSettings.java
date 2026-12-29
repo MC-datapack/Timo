@@ -57,7 +57,7 @@ public class NoiseSettings {
                         ),
                         new NoiseSettingsGenerator.ConditionSurfaceRule(
                                 new NoiseSettingsGenerator.VerticalGradientCondition(
-                                        "timo:obsidian",
+                                        "minecraft:obsidian",
                                         new NoiseSettingsGenerator.VerticalGradientCondition.Absolute(-490),
                                         new NoiseSettingsGenerator.VerticalGradientCondition.Absolute(-450)
                                 ),
@@ -65,7 +65,7 @@ public class NoiseSettings {
                         ),
                         new NoiseSettingsGenerator.ConditionSurfaceRule(
                                 new NoiseSettingsGenerator.VerticalGradientCondition(
-                                        "timo:deepslate",
+                                        "minecraft:deepslate",
                                         new NoiseSettingsGenerator.VerticalGradientCondition.Absolute(0),
                                         new NoiseSettingsGenerator.VerticalGradientCondition.Absolute(10)
                                 ),
@@ -171,7 +171,7 @@ public class NoiseSettings {
                         ),
                         new NoiseSettingsGenerator.ConditionSurfaceRule(
                                 new NoiseSettingsGenerator.VerticalGradientCondition(
-                                        "timo:obsidian",
+                                        "minecraft:obsidian",
                                         new NoiseSettingsGenerator.VerticalGradientCondition.Absolute(-490),
                                         new NoiseSettingsGenerator.VerticalGradientCondition.Absolute(-450)
                                 ),
@@ -179,7 +179,7 @@ public class NoiseSettings {
                         ),
                         new NoiseSettingsGenerator.ConditionSurfaceRule(
                                 new NoiseSettingsGenerator.VerticalGradientCondition(
-                                        "timo:deepslate",
+                                        "minecraft:deepslate",
                                         new NoiseSettingsGenerator.VerticalGradientCondition.Absolute(0),
                                         new NoiseSettingsGenerator.VerticalGradientCondition.Absolute(10)
                                 ),

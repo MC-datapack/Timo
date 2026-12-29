@@ -379,6 +379,15 @@
         "min_format": 125,
         "max_format": 1000,
         "directory": "overlay_125"
+      },
+      {
+        "formats": [
+          126,
+          1000
+        ],
+        "min_format": 126,
+        "max_format": 1000,
+        "directory": "overlay_126"
       }
     ]
   }

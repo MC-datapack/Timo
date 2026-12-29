@@ -534,7 +534,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         public record BinomialWithBonusCountFormula(int extra, float probability) implements Formula {
             @Override
             public String getType(LootTableGenerator generator, OverlayAccess.Overlay version) {
-                return "timo:binomial_with_bonus_count";
+                return "minecraft:binomial_with_bonus_count";
             }
 
             @Override
@@ -549,7 +549,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
         public record UniformBonusCountFormula(float bonusMultiplier) implements Formula {
             @Override
             public String getType(LootTableGenerator generator, OverlayAccess.Overlay version) {
-                return "timo:uniform_bonus_count";
+                return "minecraft:uniform_bonus_count";
             }
 
             @Override
@@ -609,7 +609,7 @@ public class LootTableGenerator extends Generator.TypedGenerator {
             if (treasure && version.getDataPackVersion() < 42)
                 object.addProperty("treasure", true);
             else if (!treasure && version.getDataPackVersion() >= 42)
-                object.addProperty("options", "#timo:all");
+                object.addProperty("options", "#minecraft:all");
             addDefaultFields(object, generator, version);
             return object;
         }

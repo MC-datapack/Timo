@@ -396,9 +396,9 @@ public class BiomeGenerator extends Generator.TypedGenerator {
             object.addProperty("downfall", downfall);
             object.addProperty("has_precipitation", hasPrecipitation);
             JsonObject attributes = new JsonObject();
-            attributes.addProperty("timo:visual/fog_color", this.effects.fogColor);
-            attributes.addProperty("timo:visual/sky_color", this.effects.skyColor);
-            attributes.addProperty("timo:visual/water_fog_color", this.effects.waterFogColor);
+            attributes.addProperty("minecraft:visual/fog_color", this.effects.fogColor);
+            attributes.addProperty("minecraft:visual/sky_color", this.effects.skyColor);
+            attributes.addProperty("minecraft:visual/water_fog_color", this.effects.waterFogColor);
             object.add("attributes", attributes);
             JsonObject effects = new JsonObject();
             effects.addProperty("water_color", this.effects.waterColor);
@@ -503,9 +503,9 @@ public class BiomeGenerator extends Generator.TypedGenerator {
             object.addProperty("downfall", downfall);
             object.addProperty("has_precipitation", hasPrecipitation);
             JsonObject attributes = new JsonObject();
-            attributes.addProperty("timo:visual/fog_color", this.effects.fogColor);
-            attributes.addProperty("timo:visual/sky_color", this.effects.skyColor);
-            attributes.addProperty("timo:visual/water_fog_color", this.effects.waterFogColor);
+            attributes.addProperty("minecraft:visual/fog_color", this.effects.fogColor);
+            attributes.addProperty("minecraft:visual/sky_color", this.effects.skyColor);
+            attributes.addProperty("minecraft:visual/water_fog_color", this.effects.waterFogColor);
             JsonObject spawners = new JsonObject();
             spawners.add("spawn_costs", new JsonObject());
             JsonObject spawnersByCategory = new JsonObject();
@@ -515,7 +515,7 @@ public class BiomeGenerator extends Generator.TypedGenerator {
                 spawnerObject.addProperty("type", identifier(spawner.type, version));
                 spawnerObject.addProperty("weight", spawner.weight);
                 JsonObject count = new JsonObject();
-                count.addProperty("type", "timo:uniform");
+                count.addProperty("type", "minecraft:uniform");
                 count.addProperty("min_inclusive", spawner.minCount);
                 count.addProperty("max_inclusive", spawner.maxCount);
                 spawnerObject.add("count", count);
@@ -528,7 +528,7 @@ public class BiomeGenerator extends Generator.TypedGenerator {
                 spawnerObject.addProperty("type", identifier(spawner.type, version));
                 spawnerObject.addProperty("weight", spawner.weight);
                 JsonObject count = new JsonObject();
-                count.addProperty("type", "timo:uniform");
+                count.addProperty("type", "minecraft:uniform");
                 count.addProperty("min_inclusive", spawner.minCount);
                 count.addProperty("max_inclusive", spawner.maxCount);
                 spawnerObject.add("count", count);
@@ -541,7 +541,7 @@ public class BiomeGenerator extends Generator.TypedGenerator {
                 spawnerObject.addProperty("type", identifier(spawner.type, version));
                 spawnerObject.addProperty("weight", spawner.weight);
                 JsonObject count = new JsonObject();
-                count.addProperty("type", "timo:uniform");
+                count.addProperty("type", "minecraft:uniform");
                 count.addProperty("min_inclusive", spawner.minCount);
                 count.addProperty("max_inclusive", spawner.maxCount);
                 spawnerObject.add("count", count);
@@ -554,7 +554,7 @@ public class BiomeGenerator extends Generator.TypedGenerator {
                 spawnerObject.addProperty("type", identifier(spawner.type, version));
                 spawnerObject.addProperty("weight", spawner.weight);
                 JsonObject count = new JsonObject();
-                count.addProperty("type", "timo:uniform");
+                count.addProperty("type", "minecraft:uniform");
                 count.addProperty("min_inclusive", spawner.minCount);
                 count.addProperty("max_inclusive", spawner.maxCount);
                 spawnerObject.add("count", count);
@@ -567,7 +567,7 @@ public class BiomeGenerator extends Generator.TypedGenerator {
                 spawnerObject.addProperty("type", identifier(spawner.type, version));
                 spawnerObject.addProperty("weight", spawner.weight);
                 JsonObject count = new JsonObject();
-                count.addProperty("type", "timo:uniform");
+                count.addProperty("type", "minecraft:uniform");
                 count.addProperty("min_inclusive", spawner.minCount);
                 count.addProperty("max_inclusive", spawner.maxCount);
                 spawnerObject.add("count", count);
@@ -580,7 +580,7 @@ public class BiomeGenerator extends Generator.TypedGenerator {
                 spawnerObject.addProperty("type", identifier(spawner.type, version));
                 spawnerObject.addProperty("weight", spawner.weight);
                 JsonObject count = new JsonObject();
-                count.addProperty("type", "timo:uniform");
+                count.addProperty("type", "minecraft:uniform");
                 count.addProperty("min_inclusive", spawner.minCount);
                 count.addProperty("max_inclusive", spawner.maxCount);
                 spawnerObject.add("count", count);
@@ -593,7 +593,7 @@ public class BiomeGenerator extends Generator.TypedGenerator {
                 spawnerObject.addProperty("type", identifier(spawner.type, version));
                 spawnerObject.addProperty("weight", spawner.weight);
                 JsonObject count = new JsonObject();
-                count.addProperty("type", "timo:uniform");
+                count.addProperty("type", "minecraft:uniform");
                 count.addProperty("min_inclusive", spawner.minCount);
                 count.addProperty("max_inclusive", spawner.maxCount);
                 spawnerObject.add("count", count);
@@ -606,7 +606,7 @@ public class BiomeGenerator extends Generator.TypedGenerator {
                 spawnerObject.addProperty("type", identifier(spawner.type, version));
                 spawnerObject.addProperty("weight", spawner.weight);
                 JsonObject count = new JsonObject();
-                count.addProperty("type", "timo:uniform");
+                count.addProperty("type", "minecraft:uniform");
                 count.addProperty("min_inclusive", spawner.minCount);
                 count.addProperty("max_inclusive", spawner.maxCount);
                 spawnerObject.add("count", count);
@@ -614,7 +614,7 @@ public class BiomeGenerator extends Generator.TypedGenerator {
             }
             spawnersByCategory.add("misc", miscSpawners);
             spawners.add("spawns_by_category", spawnersByCategory);
-            attributes.add("timo:gameplay/natural_mob_spawns", spawners);
+            attributes.add("minecraft:gameplay/natural_mob_spawns", spawners);
             object.add("attributes", attributes);
             JsonObject effects = new JsonObject();
             effects.addProperty("water_color", this.effects.waterColor);

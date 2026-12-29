@@ -22,7 +22,7 @@ public class LootTables {
         generateTrialChamberLootTables(generator);
         generateAbandonedCampChestLootTables(generator);
 
-        generator.lootTable("timo", "chests/buried_treasure")
+        generator.lootTable("minecraft", "chests/buried_treasure")
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new UniformNumber<>(0, 1),
@@ -115,7 +115,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/desert_pyramid", Generator.Range.to(Main.DEEPSLATE.sub(1)))
+        generator.lootTable("minecraft", "chests/desert_pyramid", Generator.Range.to(Main.DEEPSLATE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -231,7 +231,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.1f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/desert_pyramid", new Generator.Range(Main.DEEPSLATE, ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/desert_pyramid", new Generator.Range(Main.DEEPSLATE, ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -356,7 +356,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.1f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/desert_pyramid", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/desert_pyramid", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -491,7 +491,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/end_city_treasure", Generator.Range.to(ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/end_city_treasure", Generator.Range.to(ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -673,7 +673,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/end_city_treasure", new Generator.Range(ARMOR_TRIM, CHERRY.sub(1)))
+        generator.lootTable("minecraft", "chests/end_city_treasure", new Generator.Range(ARMOR_TRIM, CHERRY.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -864,7 +864,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/end_city_treasure", Generator.Range.from(CHERRY))
+        generator.lootTable("minecraft", "chests/end_city_treasure", Generator.Range.from(CHERRY))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -1073,7 +1073,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/igloo_chest")
+        generator.lootTable("minecraft", "chests/igloo_chest")
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -1151,7 +1151,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/jungle_temple_dispenser")
+        generator.lootTable("minecraft", "chests/jungle_temple_dispenser")
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -1168,7 +1168,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/jungle_temple", Generator.Range.to(VILLAGE_AND_PILLAGE.sub(1)))
+        generator.lootTable("minecraft", "chests/jungle_temple", Generator.Range.to(VILLAGE_AND_PILLAGE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -1249,7 +1249,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.6f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/jungle_temple", new Generator.Range(VILLAGE_AND_PILLAGE, Main.DEEPSLATE.sub(1)))
+        generator.lootTable("minecraft", "chests/jungle_temple", new Generator.Range(VILLAGE_AND_PILLAGE, Main.DEEPSLATE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -1347,7 +1347,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.8f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/jungle_temple", new Generator.Range(Main.DEEPSLATE, ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/jungle_temple", new Generator.Range(Main.DEEPSLATE, ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -1454,7 +1454,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.8f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/jungle_temple", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/jungle_temple", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -1570,7 +1570,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.9f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/nether_bridge", Generator.Range.to(NETHER.sub(1)))
+        generator.lootTable("minecraft", "chests/nether_bridge", Generator.Range.to(NETHER.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -1693,7 +1693,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/nether_bridge", new Generator.Range(NETHER, ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/nether_bridge", new Generator.Range(NETHER, ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -1844,7 +1844,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/nether_bridge", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/nether_bridge", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -2004,7 +2004,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/pillager_outpost", new Generator.Range(VILLAGE_AND_PILLAGE, STRUCTURE.sub(1)))
+        generator.lootTable("minecraft", "chests/pillager_outpost", new Generator.Range(VILLAGE_AND_PILLAGE, STRUCTURE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -2069,7 +2069,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/pillager_outpost", new Generator.Range(STRUCTURE, ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/pillager_outpost", new Generator.Range(STRUCTURE, ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -2139,11 +2139,11 @@ public class LootTables {
                         Optional.empty(),
                         new LootTableGenerator.ItemLootEntry(
                                 GOAT_HORN, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetInstrument(_ -> "#timo:goat_horns"))),
+                                List.of(new LootTableGenerator.SetInstrument(_ -> "#minecraft:goat_horns"))),
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/pillager_outpost", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/pillager_outpost", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -2213,7 +2213,7 @@ public class LootTables {
                         Optional.empty(),
                         new LootTableGenerator.ItemLootEntry(
                                 GOAT_HORN, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetInstrument(_ -> "#timo:goat_horns"))),
+                                List.of(new LootTableGenerator.SetInstrument(_ -> "#minecraft:goat_horns"))),
                                 Optional.empty()
                         )
                 ))
@@ -2226,7 +2226,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/ruined_portal", new Generator.Range(NETHER, Main.DEEPSLATE.sub(1)))
+        generator.lootTable("minecraft", "chests/ruined_portal", new Generator.Range(NETHER, Main.DEEPSLATE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -2464,7 +2464,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/ruined_portal", Generator.Range.from(Main.DEEPSLATE))
+        generator.lootTable("minecraft", "chests/ruined_portal", Generator.Range.from(Main.DEEPSLATE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -2720,7 +2720,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/shipwreck_map", Generator.Range.to(ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/shipwreck_map", Generator.Range.to(ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -2767,7 +2767,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/shipwreck_map", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/shipwreck_map", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -2823,7 +2823,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/shipwreck_supply", Generator.Range.to(VILLAGE_AND_PILLAGE.sub(1)))
+        generator.lootTable("minecraft", "chests/shipwreck_supply", Generator.Range.to(VILLAGE_AND_PILLAGE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -2971,7 +2971,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/shipwreck_supply", new Generator.Range(VILLAGE_AND_PILLAGE, Main.DEEPSLATE.sub(1)))
+        generator.lootTable("minecraft", "chests/shipwreck_supply", new Generator.Range(VILLAGE_AND_PILLAGE, Main.DEEPSLATE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -3133,7 +3133,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/shipwreck_supply", new Generator.Range(VILLAGE_AND_PILLAGE, Main.DEEPSLATE.sub(1)))
+        generator.lootTable("minecraft", "chests/shipwreck_supply", new Generator.Range(VILLAGE_AND_PILLAGE, Main.DEEPSLATE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -3304,7 +3304,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/shipwreck_supply", new Generator.Range(Main.DEEPSLATE, ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/shipwreck_supply", new Generator.Range(Main.DEEPSLATE, ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -3484,7 +3484,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/shipwreck_supply", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/shipwreck_supply", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -3664,7 +3664,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/shipwreck_treasure", Generator.Range.to(ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/shipwreck_treasure", Generator.Range.to(ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -3762,7 +3762,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/shipwreck_treasure", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/shipwreck_treasure", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -3869,7 +3869,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/spawn_bonus_chest", Generator.Range.to(STRUCTURE.sub(1)))
+        generator.lootTable("minecraft", "chests/spawn_bonus_chest", Generator.Range.to(STRUCTURE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -3938,7 +3938,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/spawn_bonus_chest", new Generator.Range(STRUCTURE, CHERRY.sub(1)))
+        generator.lootTable("minecraft", "chests/spawn_bonus_chest", new Generator.Range(STRUCTURE, CHERRY.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -4012,7 +4012,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/spawn_bonus_chest", new Generator.Range(CHERRY, PALE_OAK.sub(1)))
+        generator.lootTable("minecraft", "chests/spawn_bonus_chest", new Generator.Range(CHERRY, PALE_OAK.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -4091,7 +4091,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/spawn_bonus_chest", new Generator.Range(PALE_OAK, POPLAR.sub(1)))
+        generator.lootTable("minecraft", "chests/spawn_bonus_chest", new Generator.Range(PALE_OAK, POPLAR.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -4175,7 +4175,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/spawn_bonus_chest", Generator.Range.from(POPLAR))
+        generator.lootTable("minecraft", "chests/spawn_bonus_chest", Generator.Range.from(POPLAR))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -4264,7 +4264,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/stronghold_corridor", Generator.Range.to(ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/stronghold_corridor", Generator.Range.to(ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -4354,7 +4354,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/stronghold_corridor", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/stronghold_corridor", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -4453,7 +4453,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.3f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/stronghold_crossing")
+        generator.lootTable("minecraft", "chests/stronghold_crossing")
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -4534,7 +4534,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.75f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/stronghold_library", Generator.Range.to(ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/stronghold_library", Generator.Range.to(ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -4616,7 +4616,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/stronghold_library", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/stronghold_library", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -4707,7 +4707,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/underwater_ruin_big", Generator.Range.to(Main.DEEPSLATE.sub(1)))
+        generator.lootTable("minecraft", "chests/underwater_ruin_big", Generator.Range.to(Main.DEEPSLATE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -4837,7 +4837,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/underwater_ruin_big", Generator.Range.from(Main.DEEPSLATE))
+        generator.lootTable("minecraft", "chests/underwater_ruin_big", Generator.Range.from(Main.DEEPSLATE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -4975,7 +4975,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/underwater_ruin_small", Generator.Range.to(Main.DEEPSLATE.sub(1)))
+        generator.lootTable("minecraft", "chests/underwater_ruin_small", Generator.Range.to(Main.DEEPSLATE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -5087,7 +5087,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/underwater_ruin_small", Generator.Range.from(Main.DEEPSLATE))
+        generator.lootTable("minecraft", "chests/underwater_ruin_small", Generator.Range.from(Main.DEEPSLATE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -5207,7 +5207,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/woodland_mansion", Generator.Range.to(VILLAGE_AND_PILLAGE.sub(1)))
+        generator.lootTable("minecraft", "chests/woodland_mansion", Generator.Range.to(VILLAGE_AND_PILLAGE.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -5404,7 +5404,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.6f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/woodland_mansion", new Generator.Range(VILLAGE_AND_PILLAGE, ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/woodland_mansion", new Generator.Range(VILLAGE_AND_PILLAGE, ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -5610,7 +5610,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.6f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/woodland_mansion", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/woodland_mansion", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -5828,7 +5828,7 @@ public class LootTables {
     }
 
     private static void generateTrialChamberLootTables(Generator generator) {
-        generator.lootTable("timo", "chests/trial_chambers/corridor", new Generator.Range(TRICKY_TRIALS, Main.COPPER_TORCH.sub(1)))
+        generator.lootTable("minecraft", "chests/trial_chambers/corridor", new Generator.Range(TRICKY_TRIALS, Main.COPPER_TORCH.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -5937,7 +5937,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/corridor", Generator.Range.from(Main.COPPER_TORCH))
+        generator.lootTable("minecraft", "chests/trial_chambers/corridor", Generator.Range.from(Main.COPPER_TORCH))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -6049,7 +6049,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers_entrance", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "chests/trial_chambers_entrance", Generator.Range.from(TRICKY_TRIALS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new UniformNumber<>(1, 2),
@@ -6135,7 +6135,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/intersection", new Generator.Range(TRICKY_TRIALS, SPEAR.sub(1)))
+        generator.lootTable("minecraft", "chests/trial_chambers/intersection", new Generator.Range(TRICKY_TRIALS, SPEAR.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new UniformNumber<>(0, 2),
@@ -6196,7 +6196,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/intersection", Generator.Range.from(SPEAR))
+        generator.lootTable("minecraft", "chests/trial_chambers/intersection", Generator.Range.from(SPEAR))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new UniformNumber<>(0, 2),
@@ -6260,7 +6260,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/intersection_barrel", new Generator.Range(TRICKY_TRIALS, SPEAR.sub(1)))
+        generator.lootTable("minecraft", "chests/trial_chambers/intersection_barrel", new Generator.Range(TRICKY_TRIALS, SPEAR.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new UniformNumber<>(1, 3),
@@ -6371,7 +6371,7 @@ public class LootTables {
                                 NETHERITE_AXE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/intersection_barrel", Generator.Range.from(SPEAR))
+        generator.lootTable("minecraft", "chests/trial_chambers/intersection_barrel", Generator.Range.from(SPEAR))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new UniformNumber<>(1, 3),
@@ -6488,7 +6488,7 @@ public class LootTables {
                                 NETHERITE_SPEAR, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/reward_common", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "chests/trial_chambers/reward_common", Generator.Range.from(TRICKY_TRIALS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -6551,7 +6551,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/reward_ominous_common", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "chests/trial_chambers/reward_ominous_common", Generator.Range.from(TRICKY_TRIALS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -6598,7 +6598,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/reward_ominous_rare", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "chests/trial_chambers/reward_ominous_rare", Generator.Range.from(TRICKY_TRIALS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -6659,7 +6659,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/reward_ominous_unique", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "chests/trial_chambers/reward_ominous_unique", Generator.Range.from(TRICKY_TRIALS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -6689,7 +6689,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/reward_rare", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "chests/trial_chambers/reward_rare", Generator.Range.from(TRICKY_TRIALS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -6750,7 +6750,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/reward_unique", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "chests/trial_chambers/reward_unique", Generator.Range.from(TRICKY_TRIALS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -6779,7 +6779,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/supply", new Generator.Range(TRICKY_TRIALS, Main.COPPER_TORCH.sub(1)))
+        generator.lootTable("minecraft", "chests/trial_chambers/supply", new Generator.Range(TRICKY_TRIALS, Main.COPPER_TORCH.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -6934,7 +6934,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/trial_chambers/supply", Generator.Range.from(Main.COPPER_TORCH))
+        generator.lootTable("minecraft", "chests/trial_chambers/supply", Generator.Range.from(Main.COPPER_TORCH))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -7092,7 +7092,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "dispensers/trial_chambers/chamber", new Generator.Range(TRICKY_TRIALS, CHICKEN_VARIANTS.sub(1)))
+        generator.lootTable("minecraft", "dispensers/trial_chambers/chamber", new Generator.Range(TRICKY_TRIALS, CHICKEN_VARIANTS.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -7170,7 +7170,7 @@ public class LootTables {
                                 )), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "dispensers/trial_chambers/chamber", Generator.Range.from(CHICKEN_VARIANTS))
+        generator.lootTable("minecraft", "dispensers/trial_chambers/chamber", Generator.Range.from(CHICKEN_VARIANTS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -7258,7 +7258,7 @@ public class LootTables {
                                 )), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "dispensers/trial_chambers/corridor", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "dispensers/trial_chambers/corridor", Generator.Range.from(TRICKY_TRIALS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -7281,7 +7281,7 @@ public class LootTables {
                                 )), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "dispensers/trial_chambers/water", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "dispensers/trial_chambers/water", Generator.Range.from(TRICKY_TRIALS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -7293,7 +7293,7 @@ public class LootTables {
                                 LAVA_BUCKET, OptionalInt.of(1), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "pots/trial_chambers/corridor", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "pots/trial_chambers/corridor", Generator.Range.from(TRICKY_TRIALS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -7339,7 +7339,7 @@ public class LootTables {
                                 VAULT, OptionalInt.of(1), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "spawners/ominous/trial_chamber/consumables", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "spawners/ominous/trial_chamber/consumables", Generator.Range.from(TRICKY_TRIALS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -7380,7 +7380,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "spawners/trial_chamber/consumable", Generator.Range.from(TRICKY_TRIALS))
+        generator.lootTable("minecraft", "spawners/trial_chamber/consumable", Generator.Range.from(TRICKY_TRIALS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -7422,7 +7422,7 @@ public class LootTables {
     }
 
     private static void generateAbandonedCampChestLootTables(Generator generator) {
-        generator.lootTable("timo", "barrels/abandoned_camp_barrel", Generator.Range.from(CAMPS))
+        generator.lootTable("minecraft", "barrels/abandoned_camp_barrel", Generator.Range.from(CAMPS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new UniformNumber<>(0, 2),
@@ -7905,7 +7905,7 @@ public class LootTables {
                                 )
                         )
                 ));
-        generator.lootTable("timo", "chests/abandoned_camp_common_chest", Generator.Range.from(CAMPS))
+        generator.lootTable("minecraft", "chests/abandoned_camp_common_chest", Generator.Range.from(CAMPS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -8464,7 +8464,7 @@ public class LootTables {
                                 )
                         )
                 ));
-        generator.lootTable("timo", "chests/abandoned_camp_secret_chest", Generator.Range.from(CAMPS))
+        generator.lootTable("minecraft", "chests/abandoned_camp_secret_chest", Generator.Range.from(CAMPS))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new UniformNumber<>(0, 1),
@@ -8652,7 +8652,7 @@ public class LootTables {
     }
 
     private static void generateVillageChestLootTables(Generator generator) {
-        generator.lootTable("timo", "chests/village/village_armorer", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_armorer", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -8711,7 +8711,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_butcher", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_butcher", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -8786,7 +8786,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_cartographer", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_cartographer", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -8840,7 +8840,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_desert_house", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_desert_house", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -8918,13 +8918,13 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_fisher", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_fisher", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
                         Optional.empty(),
                         new LootTableGenerator.LootTableLootEntry(
-                                _ -> "timo:gameplay/fishing", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                                _ -> "minecraft:gameplay/fishing", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ))
                 .addPool(new LootTableGenerator.Pool(
@@ -8978,7 +8978,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_fletcher", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_fletcher", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -9030,10 +9030,10 @@ public class LootTables {
                         new ConstantNumber<>(1),
                         Optional.empty(),
                         new LootTableGenerator.LootTableLootEntry(
-                                _ -> "timo:gameplay/hero_of_the_village/fletcher_gift", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
+                                _ -> "minecraft:gameplay/hero_of_the_village/fletcher_gift", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_mason", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_mason", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -9099,7 +9099,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.75f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_plains_house", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_plains_house", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -9155,7 +9155,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.775f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_savanna_house", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_savanna_house", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -9211,7 +9211,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_shepherd", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_shepherd", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -9279,7 +9279,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_snowy_house", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_snowy_house", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -9369,7 +9369,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_taiga_house", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_taiga_house", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -9452,7 +9452,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_tannery", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_tannery", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -9528,7 +9528,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_temple", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_temple", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -9584,7 +9584,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_toolsmith", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_toolsmith", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -9629,7 +9629,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/village/village_weaponsmith", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "chests/village/village_weaponsmith", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -11335,7 +11335,7 @@ public class LootTables {
     }
 
     private static void generateUndergroundChestLootTables(Generator generator) {
-        generator.lootTable("timo", "chests/abandoned_mineshaft", Generator.Range.to(NETHER.add(1)))
+        generator.lootTable("minecraft", "chests/abandoned_mineshaft", Generator.Range.to(NETHER.add(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -11481,7 +11481,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/abandoned_mineshaft", new Generator.Range(NETHER, Main.DEEPSLATE.add(1)))
+        generator.lootTable("minecraft", "chests/abandoned_mineshaft", new Generator.Range(NETHER, Main.DEEPSLATE.add(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -11632,7 +11632,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/abandoned_mineshaft", Generator.Range.from(Main.DEEPSLATE))
+        generator.lootTable("minecraft", "chests/abandoned_mineshaft", Generator.Range.from(Main.DEEPSLATE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -11792,7 +11792,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/ancient_city_ice_box", Generator.Range.from(STRUCTURE))
+        generator.lootTable("minecraft", "chests/ancient_city_ice_box", Generator.Range.from(STRUCTURE))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -11864,7 +11864,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/ancient_city", new Generator.Range(STRUCTURE, ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/ancient_city", new Generator.Range(STRUCTURE, ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.BLOCK)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -12068,7 +12068,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/ancient_city", new Generator.Range(ARMOR_TRIM, SNIFFER.sub(1)))
+        generator.lootTable("minecraft", "chests/ancient_city", new Generator.Range(ARMOR_TRIM, SNIFFER.sub(1)))
                 .type(LootTableGenerator.LootContext.BLOCK)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -12281,7 +12281,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.125f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/ancient_city", new Generator.Range(SNIFFER, SOULSHALE.sub(1)))
+        generator.lootTable("minecraft", "chests/ancient_city", new Generator.Range(SNIFFER, SOULSHALE.sub(1)))
                 .type(LootTableGenerator.LootContext.BLOCK)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -12503,7 +12503,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.03f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/ancient_city", Generator.Range.from(SOULSHALE))
+        generator.lootTable("minecraft", "chests/ancient_city", Generator.Range.from(SOULSHALE))
                 .type(LootTableGenerator.LootContext.BLOCK)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -12733,7 +12733,7 @@ public class LootTables {
                         )
                 ));
 
-        generator.lootTable("timo", "chests/simple_dungeon")
+        generator.lootTable("minecraft", "chests/simple_dungeon")
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -12904,7 +12904,7 @@ public class LootTables {
     }
 
     private static void generateNetherChestLootTables(Generator generator) {
-        generator.lootTable("timo", "chests/bastion_bridge", new Generator.Range(NETHER, DIMENSIONS.sub(1)))
+        generator.lootTable("minecraft", "chests/bastion_bridge", new Generator.Range(NETHER, DIMENSIONS.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -12989,7 +12989,7 @@ public class LootTables {
                                 LODESTONE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/bastion_bridge", new Generator.Range(DIMENSIONS, ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/bastion_bridge", new Generator.Range(DIMENSIONS, ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -13083,7 +13083,7 @@ public class LootTables {
                                 LODESTONE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/bastion_bridge", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/bastion_bridge", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -13195,7 +13195,7 @@ public class LootTables {
                                 LODESTONE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/bastion_hoglin_stable", new Generator.Range(NETHER, DIMENSIONS.sub(1)))
+        generator.lootTable("minecraft", "chests/bastion_hoglin_stable", new Generator.Range(NETHER, DIMENSIONS.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -13326,7 +13326,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/bastion_hoglin_stable", new Generator.Range(DIMENSIONS, ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/bastion_hoglin_stable", new Generator.Range(DIMENSIONS, ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -13466,7 +13466,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/bastion_hoglin_stable", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/bastion_hoglin_stable", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -13624,7 +13624,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/bastion_other", new Generator.Range(NETHER, DIMENSIONS.sub(1)))
+        generator.lootTable("minecraft", "chests/bastion_other", new Generator.Range(NETHER, DIMENSIONS.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -13825,226 +13825,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/bastion_other", new Generator.Range(DIMENSIONS, ARMOR_TRIM.sub(1)))
-                .type(LootTableGenerator.LootContext.CHEST)
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                PIGLIN_BRUTE_SPAWN_EGG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 3), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.3f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                PIGLIN_SPAWN_EGG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 3), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.3f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                GOLD_BLOCK, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                IRON_BLOCK, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 6), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                BONE_BLOCK, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 12), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                CRIMSON_STEM, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 6), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
-                        ),
-                        new LootTableGenerator.ItemLootEntry(
-                                WARPED_STEM, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 6), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                CRIMSON_PLANKS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
-                                Optional.empty()
-                        ),
-                        new LootTableGenerator.ItemLootEntry(
-                                WARPED_PLANKS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
-                                Optional.empty()
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                SOUL_LANTERN, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.75f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                LANTERN, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                IRON_CHAIN, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 12), false))),
-                                Optional.empty()
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                ENCHANTED_GOLDEN_APPLE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 2), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.0725f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                GOLDEN_APPLE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 4), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                GOLDEN_CARROT, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 12), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                COOKED_PORKCHOP, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
-                                Optional.empty()
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                DIAMOND_HELMET, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                DIAMOND_CHESTPLATE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                DIAMOND_LEGGINGS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                DIAMOND_BOOTS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                DIAMOND_SWORD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                DIAMOND_AXE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                DIAMOND_SHOVEL, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                DIAMOND_PICKAXE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
-                        )
-                ))
-                .addPool(new LootTableGenerator.Pool(
-                        new ConstantNumber<>(1),
-                        Optional.empty(),
-                        new LootTableGenerator.ItemLootEntry(
-                                ANCIENT_DEBRIS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
-                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 4), false))),
-                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
-                        )
-                ));
-        generator.lootTable("timo", "chests/bastion_other", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/bastion_other", new Generator.Range(DIMENSIONS, ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -14258,6 +14039,225 @@ public class LootTables {
                         new ConstantNumber<>(1),
                         Optional.empty(),
                         new LootTableGenerator.ItemLootEntry(
+                                ANCIENT_DEBRIS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 4), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ));
+        generator.lootTable("minecraft", "chests/bastion_other", Generator.Range.from(ARMOR_TRIM))
+                .type(LootTableGenerator.LootContext.CHEST)
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                PIGLIN_BRUTE_SPAWN_EGG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 3), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.3f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                PIGLIN_SPAWN_EGG, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 3), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.3f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLD_BLOCK, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                IRON_BLOCK, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 6), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                BONE_BLOCK, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 12), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CRIMSON_STEM, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 6), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                WARPED_STEM, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 6), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                CRIMSON_PLANKS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.empty()
+                        ),
+                        new LootTableGenerator.ItemLootEntry(
+                                WARPED_PLANKS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                SOUL_LANTERN, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.75f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                LANTERN, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 8), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                IRON_CHAIN, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 12), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                ENCHANTED_GOLDEN_APPLE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 2), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.0725f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_APPLE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 4), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                GOLDEN_CARROT, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 12), false))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                COOKED_PORKCHOP, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 16), false))),
+                                Optional.empty()
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_HELMET, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_CHESTPLATE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_LEGGINGS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_BOOTS, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_SWORD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_AXE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_SHOVEL, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
+                                DIAMOND_PICKAXE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
+                                List.of(new LootTableGenerator.EnchantWithLevels(new ConstantNumber<>(30), true))),
+                                Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
+                        )
+                ))
+                .addPool(new LootTableGenerator.Pool(
+                        new ConstantNumber<>(1),
+                        Optional.empty(),
+                        new LootTableGenerator.ItemLootEntry(
                                 SNOUT_ARMOR_TRIM_SMITHING_TEMPLATE, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                 List.of(new LootTableGenerator.SetCount(new UniformNumber<>(1, 3), false))),
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.5f)))
@@ -14281,7 +14281,7 @@ public class LootTables {
                                 Optional.of(new LootTableGenerator.RandomChance(new ConstantNumber<>(0.25f)))
                         )
                 ));
-        generator.lootTable("timo", "chests/bastion_treasure", new Generator.Range(NETHER, DIMENSIONS.sub(1)))
+        generator.lootTable("minecraft", "chests/bastion_treasure", new Generator.Range(NETHER, DIMENSIONS.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -14552,7 +14552,7 @@ public class LootTables {
                                 PIGLIN_BANNER_PATTERN, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/bastion_treasure", new Generator.Range(DIMENSIONS, ARMOR_TRIM.sub(1)))
+        generator.lootTable("minecraft", "chests/bastion_treasure", new Generator.Range(DIMENSIONS, ARMOR_TRIM.sub(1)))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -14832,7 +14832,7 @@ public class LootTables {
                                 PIGLIN_BANNER_PATTERN, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "chests/bastion_treasure", Generator.Range.from(ARMOR_TRIM))
+        generator.lootTable("minecraft", "chests/bastion_treasure", Generator.Range.from(ARMOR_TRIM))
                 .type(LootTableGenerator.LootContext.CHEST)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15133,7 +15133,7 @@ public class LootTables {
     }
 
     public static void generateArchaeologyLootTables(Generator generator) {
-        generator.lootTable("timo", "archaeology/desert_pyramid", Generator.Range.from(CAMEL))
+        generator.lootTable("minecraft", "archaeology/desert_pyramid", Generator.Range.from(CAMEL))
                 .type(LootTableGenerator.LootContext.ARCHAEOLOGY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15172,7 +15172,7 @@ public class LootTables {
                                 VILLAGER_SPAWN_EGG, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "archaeology/desert_well", Generator.Range.from(CAMEL))
+        generator.lootTable("minecraft", "archaeology/desert_well", Generator.Range.from(CAMEL))
                 .type(LootTableGenerator.LootContext.ARCHAEOLOGY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15211,7 +15211,7 @@ public class LootTables {
                                 ))), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "archaeology/ocean_ruin_cold", Generator.Range.from(CAMEL))
+        generator.lootTable("minecraft", "archaeology/ocean_ruin_cold", Generator.Range.from(CAMEL))
                 .type(LootTableGenerator.LootContext.ARCHAEOLOGY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15253,7 +15253,7 @@ public class LootTables {
                                 DROWNED_SPAWN_EGG, OptionalInt.of(1), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "archaeology/ocean_ruin_warm", Generator.Range.from(CAMEL))
+        generator.lootTable("minecraft", "archaeology/ocean_ruin_warm", Generator.Range.from(CAMEL))
                 .type(LootTableGenerator.LootContext.ARCHAEOLOGY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15298,7 +15298,7 @@ public class LootTables {
                                 PUFFERFISH_SPAWN_EGG, OptionalInt.of(1), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "archaeology/trail_ruins_common", Generator.Range.from(CAMEL))
+        generator.lootTable("minecraft", "archaeology/trail_ruins_common", Generator.Range.from(CAMEL))
                 .type(LootTableGenerator.LootContext.ARCHAEOLOGY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15351,7 +15351,7 @@ public class LootTables {
                                 LEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "archaeology/trail_ruins_rare", Generator.Range.from(CAMEL))
+        generator.lootTable("minecraft", "archaeology/trail_ruins_rare", Generator.Range.from(CAMEL))
                 .type(LootTableGenerator.LootContext.ARCHAEOLOGY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15402,7 +15402,7 @@ public class LootTables {
     }
 
     public static void generateBlockLootTables(Generator generator) {
-        generator.lootTable("timo", "blocks/player_head", Generator.Range.from(OverlayAccess.Overlay.byIndex(33)))
+        generator.lootTable("minecraft", "blocks/player_head", Generator.Range.from(OverlayAccess.Overlay.byIndex(33)))
                 .type(LootTableGenerator.LootContext.BLOCK)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15413,7 +15413,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "blocks/reinforced_deepslate", Generator.Range.from(STRUCTURE))
+        generator.lootTable("minecraft", "blocks/reinforced_deepslate", Generator.Range.from(STRUCTURE))
                 .type(LootTableGenerator.LootContext.BLOCK)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15433,7 +15433,7 @@ public class LootTables {
                                 REINFORCED_DEEPSLATE, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "blocks/spawner")
+        generator.lootTable("minecraft", "blocks/spawner")
                 .type(LootTableGenerator.LootContext.BLOCK)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15456,7 +15456,7 @@ public class LootTables {
     }
 
     public static void generateGameplayLootTables(Generator generator) {
-        generator.lootTable("timo", "gameplay/fishing")
+        generator.lootTable("minecraft", "gameplay/fishing")
                 .type(LootTableGenerator.LootContext.FISHING)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15471,7 +15471,7 @@ public class LootTables {
                                 _ -> "gameplay/fishing/fish", OptionalInt.of(50), OptionalInt.of(0), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "gameplay/fishing/fish")
+        generator.lootTable("minecraft", "gameplay/fishing/fish")
                 .type(LootTableGenerator.LootContext.FISHING)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15507,7 +15507,7 @@ public class LootTables {
                                 Optional.empty()
                         )
                 ));
-            generator.lootTable("timo", "gameplay/fishing/junk", Generator.Range.to(CAMEL.sub(1)))
+            generator.lootTable("minecraft", "gameplay/fishing/junk", Generator.Range.to(CAMEL.sub(1)))
                     .type(LootTableGenerator.LootContext.FISHING)
                     .addPool(new LootTableGenerator.Pool(
                             new ConstantNumber<>(1),
@@ -15593,7 +15593,7 @@ public class LootTables {
                                     ))
                             )
                     ));
-        generator.lootTable("timo", "gameplay/fishing/junk", Generator.Range.from(CAMEL))
+        generator.lootTable("minecraft", "gameplay/fishing/junk", Generator.Range.from(CAMEL))
                 .type(LootTableGenerator.LootContext.FISHING)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -15687,7 +15687,7 @@ public class LootTables {
                                 ))
                         )
                 ));
-            generator.lootTable("timo", "gameplay/fishing/treasure", Generator.Range.to(Main.DEEPSLATE.sub(1)))
+            generator.lootTable("minecraft", "gameplay/fishing/treasure", Generator.Range.to(Main.DEEPSLATE.sub(1)))
                     .type(LootTableGenerator.LootContext.FISHING)
                     .addPool(new LootTableGenerator.Pool(
                             new ConstantNumber<>(1),
@@ -15747,7 +15747,7 @@ public class LootTables {
                                     SQUID_SPAWN_EGG, OptionalInt.of(4), OptionalInt.empty(), Optional.empty(), Optional.empty()
                             )
                     ));
-        generator.lootTable("timo", "gameplay/fishing/treasure", Generator.Range.from(Main.DEEPSLATE))
+        generator.lootTable("minecraft", "gameplay/fishing/treasure", Generator.Range.from(Main.DEEPSLATE))
                 .type(LootTableGenerator.LootContext.FISHING)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16032,7 +16032,7 @@ public class LootTables {
         generator.lootTable("vanilla", "entities/zombified_piglin", Generator.Range.from(NETHER))
                 .copyFrom(getCopyLoot("zombified_piglin"));
 
-        generator.lootTable("timo", "entities/allay", Generator.Range.from(STRUCTURE))
+        generator.lootTable("minecraft", "entities/allay", Generator.Range.from(STRUCTURE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16061,7 +16061,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/allay", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/armadillo", Generator.Range.from(ARMADILLO))
+        generator.lootTable("minecraft", "entities/armadillo", Generator.Range.from(ARMADILLO))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16090,7 +16090,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/armadillo", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/axolotl", Generator.Range.from(Main.DEEPSLATE))
+        generator.lootTable("minecraft", "entities/axolotl", Generator.Range.from(Main.DEEPSLATE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16178,7 +16178,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/axolotl", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/bat")
+        generator.lootTable("minecraft", "entities/bat")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16207,7 +16207,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/bat", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/bee", Generator.Range.from(BEES))
+        generator.lootTable("minecraft", "entities/bee", Generator.Range.from(BEES))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16276,7 +16276,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/bee", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/blaze")
+        generator.lootTable("minecraft", "entities/blaze")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16305,7 +16305,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/blaze", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/bogged", Generator.Range.from(BOGGED))
+        generator.lootTable("minecraft", "entities/bogged", Generator.Range.from(BOGGED))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16334,7 +16334,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/bogged", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/breeze", Generator.Range.from(BREEZE))
+        generator.lootTable("minecraft", "entities/breeze", Generator.Range.from(BREEZE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16363,7 +16363,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/breeze", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/camel", Generator.Range.from(CAMEL))
+        generator.lootTable("minecraft", "entities/camel", Generator.Range.from(CAMEL))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16387,7 +16387,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/camel", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/camel_husk", Generator.Range.from(PARCHED))
+        generator.lootTable("minecraft", "entities/camel_husk", Generator.Range.from(PARCHED))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16416,7 +16416,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/camel_husk", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/cat", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "entities/cat", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16439,7 +16439,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:tabby\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:tabby\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16451,7 +16451,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:black\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:black\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16463,7 +16463,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:red\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:red\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16475,7 +16475,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:siamese\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:siamese\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16487,7 +16487,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:british_shorthair\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:british_shorthair\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16499,7 +16499,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:calico\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:calico\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16511,7 +16511,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:persian\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:persian\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16523,7 +16523,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:ragdoll\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:ragdoll\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16535,7 +16535,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:white\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:white\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16547,7 +16547,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:jellie\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:jellie\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16559,7 +16559,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:all_black\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:all_black\"}")
                                         ))
                                 )
                         )
@@ -16571,7 +16571,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/cat", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/cave_spider")
+        generator.lootTable("minecraft", "entities/cave_spider")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16600,7 +16600,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/cave_spider", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/chicken", Generator.Range.to(CHICKEN_VARIANTS.sub(1)))
+        generator.lootTable("minecraft", "entities/chicken", Generator.Range.to(CHICKEN_VARIANTS.sub(1)))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16629,7 +16629,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/chicken", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/chicken", Generator.Range.from(CHICKEN_VARIANTS))
+        generator.lootTable("minecraft", "entities/chicken", Generator.Range.from(CHICKEN_VARIANTS))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16654,7 +16654,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:temperate\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:temperate\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16666,7 +16666,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:cold\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:cold\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16678,7 +16678,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:warm\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:warm\"}")
                                         ))
                                 )
                         )
@@ -16690,7 +16690,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/chicken", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/cod")
+        generator.lootTable("minecraft", "entities/cod")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16719,7 +16719,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/cod", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/copper_golem", Generator.Range.from(SHELF))
+        generator.lootTable("minecraft", "entities/copper_golem", Generator.Range.from(SHELF))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16792,7 +16792,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/copper_golem", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/cow", Generator.Range.to(COW_VARIANTS.sub(1)))
+        generator.lootTable("minecraft", "entities/cow", Generator.Range.to(COW_VARIANTS.sub(1)))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16821,7 +16821,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/cow", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/cow", Generator.Range.from(COW_VARIANTS))
+        generator.lootTable("minecraft", "entities/cow", Generator.Range.from(COW_VARIANTS))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16846,7 +16846,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:temperate\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:temperate\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16858,7 +16858,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:cold\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:cold\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -16870,7 +16870,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:warm\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:warm\"}")
                                         ))
                                 )
                         )
@@ -16882,7 +16882,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/cow", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/creeper")
+        generator.lootTable("minecraft", "entities/creeper")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16913,7 +16913,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/creeper", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/dolphin")
+        generator.lootTable("minecraft", "entities/dolphin")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16942,7 +16942,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/dolphin", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/donkey")
+        generator.lootTable("minecraft", "entities/donkey")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -16971,7 +16971,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/donkey", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/drowned")
+        generator.lootTable("minecraft", "entities/drowned")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17000,7 +17000,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/drowned", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/elder_guardian")
+        generator.lootTable("minecraft", "entities/elder_guardian")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17024,7 +17024,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/elder_guardian", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/enderman")
+        generator.lootTable("minecraft", "entities/enderman")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17053,7 +17053,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/enderman", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/ender_dragon")
+        generator.lootTable("minecraft", "entities/ender_dragon")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17080,7 +17080,7 @@ public class LootTables {
                                 DRAGON_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/endermite")
+        generator.lootTable("minecraft", "entities/endermite")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17109,7 +17109,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/endermite", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/evoker")
+        generator.lootTable("minecraft", "entities/evoker")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17138,7 +17138,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/evoker", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/fox", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "entities/fox", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17186,7 +17186,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/fox", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/frog", Generator.Range.from(STRUCTURE))
+        generator.lootTable("minecraft", "entities/frog", Generator.Range.from(STRUCTURE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17206,7 +17206,7 @@ public class LootTables {
                                                 new LootTableGenerator.EntityProperties(
                                                         Entity.THIS,
                                                         new EntityPredicate()
-                                                                .nbt(_ -> "{variant:\"timo:cold\"}")
+                                                                .nbt(_ -> "{variant:\"minecraft:cold\"}")
                                                 )
                                         )
                                 )),
@@ -17221,7 +17221,7 @@ public class LootTables {
                                                 new LootTableGenerator.EntityProperties(
                                                         Entity.THIS,
                                                         new EntityPredicate()
-                                                                .nbt(_ -> "{variant:\"timo:temperate\"}")
+                                                                .nbt(_ -> "{variant:\"minecraft:temperate\"}")
                                                 )
                                         )
                                 )),
@@ -17236,7 +17236,7 @@ public class LootTables {
                                                 new LootTableGenerator.EntityProperties(
                                                         Entity.THIS,
                                                         new EntityPredicate()
-                                                                .nbt(_ -> "{variant:\"timo:warm\"}")
+                                                                .nbt(_ -> "{variant:\"minecraft:warm\"}")
                                                 )
                                         )
                                 ))
@@ -17249,7 +17249,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/frog", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/ghast")
+        generator.lootTable("minecraft", "entities/ghast")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17278,7 +17278,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/ghast", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/glow_squid", Generator.Range.from(Main.DEEPSLATE))
+        generator.lootTable("minecraft", "entities/glow_squid", Generator.Range.from(Main.DEEPSLATE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17307,7 +17307,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/glow_squid", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/goat", Generator.Range.from(Main.DEEPSLATE))
+        generator.lootTable("minecraft", "entities/goat", Generator.Range.from(Main.DEEPSLATE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17352,7 +17352,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/goat", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/happy_ghast", Generator.Range.from(HAPPY_GHAST))
+        generator.lootTable("minecraft", "entities/happy_ghast", Generator.Range.from(HAPPY_GHAST))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17383,7 +17383,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Red Harness Happy Ghast" : "Red Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_red_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17399,7 +17399,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Yellow Harness Happy Ghast" : "Yellow Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_yellow_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17415,7 +17415,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "White Harness Happy Ghast" : "White Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_white_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17431,7 +17431,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Purple Harness Happy Ghast" : "Purple Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_purple_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17447,7 +17447,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Pink Harness Happy Ghast" : "Pink Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_pink_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17463,7 +17463,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Orange Harness Happy Ghast" : "Orange Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_orange_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17479,7 +17479,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Magenta Harness Happy Ghast" : "Magenta Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_magenta_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17495,7 +17495,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Lime Harness Happy Ghast" : "Lime Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_lime_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17511,7 +17511,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Gray Harness Happy Ghast" : "Gray Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_gray_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17527,7 +17527,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Light Blue Harness Happy Ghast" : "Light Blue Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_light_blue_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17543,7 +17543,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Green Harness Happy Ghast" : "Green Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_green_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17559,7 +17559,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Gray Harness Happy Ghast" : "Gray Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_gray_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17575,7 +17575,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Cyan Harness Happy Ghast" : "Cyan Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_cyan_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17591,7 +17591,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Brown Harness Happy Ghast" : "Brown Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_brown_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17607,7 +17607,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Blue Harness Happy Ghast" : "Blue Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_blue_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17623,7 +17623,7 @@ public class LootTables {
                                         PLAYER_HEAD, OptionalInt.empty(), OptionalInt.empty(), Optional.of(
                                         List.of(new LootTableGenerator.CustomMobHead(
                                                 v -> v < 33 ? "Black Harness Happy Ghast" : "Black Harness Happy Ghast Head", MOB_HEAD_TEXTURES.get("happy_ghast_black_harness"),
-                                                _ -> "timo:entity.happy_ghast.harness_goggles_down")
+                                                _ -> "minecraft:entity.happy_ghast.harness_goggles_down")
                                         )), Optional.of(
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
@@ -17644,7 +17644,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/happy_ghast", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/hoglin", Generator.Range.from(NETHER))
+        generator.lootTable("minecraft", "entities/hoglin", Generator.Range.from(NETHER))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17673,7 +17673,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/hoglin", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/horse")
+        generator.lootTable("minecraft", "entities/horse")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17934,7 +17934,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/horse", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/husk")
+        generator.lootTable("minecraft", "entities/husk")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17963,7 +17963,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/husk", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/illusioner")
+        generator.lootTable("minecraft", "entities/illusioner")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -17992,7 +17992,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/illusioner", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/iron_golem")
+        generator.lootTable("minecraft", "entities/iron_golem")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18021,7 +18021,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/iron_golem", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/llama")
+        generator.lootTable("minecraft", "entities/llama")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18092,7 +18092,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/llama", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/magma_cube")
+        generator.lootTable("minecraft", "entities/magma_cube")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18121,7 +18121,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/magma_cube", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/mushroom_cow", Generator.Range.to(VILLAGE_AND_PILLAGE.sub(1)))
+        generator.lootTable("minecraft", "entities/mushroom_cow", Generator.Range.to(VILLAGE_AND_PILLAGE.sub(1)))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18173,7 +18173,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/mushroom_cow", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/mooshroom", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "entities/mooshroom", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18225,7 +18225,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/mooshroom", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/mule")
+        generator.lootTable("minecraft", "entities/mule")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18254,7 +18254,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/mule", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/nautilus", Generator.Range.from(SPEAR))
+        generator.lootTable("minecraft", "entities/nautilus", Generator.Range.from(SPEAR))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18283,7 +18283,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/nautilus", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/ocelot")
+        generator.lootTable("minecraft", "entities/ocelot")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18312,7 +18312,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/ocelot", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/panda", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "entities/panda", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18414,7 +18414,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/panda", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/parched", Generator.Range.from(PARCHED))
+        generator.lootTable("minecraft", "entities/parched", Generator.Range.from(PARCHED))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18443,7 +18443,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/parched", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/parrot")
+        generator.lootTable("minecraft", "entities/parrot")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18526,7 +18526,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/parrot", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/phantom")
+        generator.lootTable("minecraft", "entities/phantom")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18555,7 +18555,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/phantom", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/pig", Generator.Range.to(PIG_VARIANTS.sub(1)))
+        generator.lootTable("minecraft", "entities/pig", Generator.Range.to(PIG_VARIANTS.sub(1)))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18584,7 +18584,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/pig", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/pig", Generator.Range.from(PIG_VARIANTS))
+        generator.lootTable("minecraft", "entities/pig", Generator.Range.from(PIG_VARIANTS))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18607,7 +18607,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:temperate\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:temperate\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -18619,7 +18619,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:cold\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:cold\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -18631,7 +18631,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:warm\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:warm\"}")
                                         ))
                                 )
                         )
@@ -18643,7 +18643,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/pig", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/piglin_brute", Generator.Range.from(DIMENSIONS))
+        generator.lootTable("minecraft", "entities/piglin_brute", Generator.Range.from(DIMENSIONS))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18672,7 +18672,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/piglin_brute", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/pillager", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "entities/pillager", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18701,7 +18701,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/pillager", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/player", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "entities/player", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18714,7 +18714,7 @@ public class LootTables {
                                 )), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/polar_bear")
+        generator.lootTable("minecraft", "entities/polar_bear")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18743,7 +18743,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/polar_bear", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/pufferfish")
+        generator.lootTable("minecraft", "entities/pufferfish")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18772,7 +18772,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/pufferfish", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/rabbit")
+        generator.lootTable("minecraft", "entities/rabbit")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18912,7 +18912,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/rabbit", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/ravager", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "entities/ravager", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18941,7 +18941,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/ravager", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/salmon")
+        generator.lootTable("minecraft", "entities/salmon")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18970,7 +18970,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/salmon", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/shulker")
+        generator.lootTable("minecraft", "entities/shulker")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -18999,7 +18999,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/shulker", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/silverfish")
+        generator.lootTable("minecraft", "entities/silverfish")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19028,7 +19028,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/silverfish", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/skeleton_horse")
+        generator.lootTable("minecraft", "entities/skeleton_horse")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19057,7 +19057,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/skeleton_horse", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/slime")
+        generator.lootTable("minecraft", "entities/slime")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19086,7 +19086,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/slime", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sniffer", Generator.Range.from(SNIFFER))
+        generator.lootTable("minecraft", "entities/sniffer", Generator.Range.from(SNIFFER))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19110,7 +19110,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sniffer", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/snow_golem")
+        generator.lootTable("minecraft", "entities/snow_golem")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19139,7 +19139,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/snow_golem", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/spider")
+        generator.lootTable("minecraft", "entities/spider")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19168,7 +19168,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/spider", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/squid")
+        generator.lootTable("minecraft", "entities/squid")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19197,7 +19197,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/squid", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/stray")
+        generator.lootTable("minecraft", "entities/stray")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19226,7 +19226,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/stray", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/strider", Generator.Range.from(NETHER))
+        generator.lootTable("minecraft", "entities/strider", Generator.Range.from(NETHER))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19262,7 +19262,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/strider", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/tadpole", Generator.Range.from(STRUCTURE))
+        generator.lootTable("minecraft", "entities/tadpole", Generator.Range.from(STRUCTURE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19291,7 +19291,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/tadpole", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/trader_llama", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "entities/trader_llama", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19362,7 +19362,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/trader_llama", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/tropical_fish")
+        generator.lootTable("minecraft", "entities/tropical_fish")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19391,7 +19391,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/tropical_fish", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/turtle")
+        generator.lootTable("minecraft", "entities/turtle")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19420,7 +19420,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/turtle", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/vex")
+        generator.lootTable("minecraft", "entities/vex")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19456,7 +19456,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/vex", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/villager")
+        generator.lootTable("minecraft", "entities/villager")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19474,7 +19474,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:armorer\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:armorer\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19486,7 +19486,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:butcher\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:butcher\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19498,7 +19498,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:cartographer\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:cartographer\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19510,7 +19510,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:cleric\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:cleric\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19522,7 +19522,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:farmer\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:farmer\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19534,7 +19534,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:fisherman\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:fisherman\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19546,7 +19546,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:fletcher\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:fletcher\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19558,7 +19558,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:leatherworker\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:leatherworker\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19570,7 +19570,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:librarian\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:librarian\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19582,7 +19582,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:mason\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:mason\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19594,7 +19594,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:nitwit\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:nitwit\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19606,7 +19606,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:none\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:none\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19618,7 +19618,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:shepherd\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:shepherd\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19630,7 +19630,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:toolsmith\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:toolsmith\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19642,7 +19642,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:weaponsmith\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:weaponsmith\"}}")
                                         ))
                                 )
                         )
@@ -19654,7 +19654,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/villager", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/vindicator")
+        generator.lootTable("minecraft", "entities/vindicator")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19683,7 +19683,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/vindicator", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/wandering_trader", Generator.Range.from(VILLAGE_AND_PILLAGE))
+        generator.lootTable("minecraft", "entities/wandering_trader", Generator.Range.from(VILLAGE_AND_PILLAGE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19707,7 +19707,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/wandering_trader", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/warden", Generator.Range.from(STRUCTURE))
+        generator.lootTable("minecraft", "entities/warden", Generator.Range.from(STRUCTURE))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19731,7 +19731,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/warden", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/witch")
+        generator.lootTable("minecraft", "entities/witch")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19760,7 +19760,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/witch", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/wither")
+        generator.lootTable("minecraft", "entities/wither")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19809,7 +19809,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/wither", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/zoglin", Generator.Range.from(NETHER))
+        generator.lootTable("minecraft", "entities/zoglin", Generator.Range.from(NETHER))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19838,7 +19838,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/zoglin", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/zombie_horse")
+        generator.lootTable("minecraft", "entities/zombie_horse")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19862,7 +19862,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/zombie_horse", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/zombie_nautilus", Generator.Range.from(SPEAR))
+        generator.lootTable("minecraft", "entities/zombie_nautilus", Generator.Range.from(SPEAR))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19887,7 +19887,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:temperate\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:temperate\"}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19899,7 +19899,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{variant:\"timo:warm\"}")
+                                                        .nbt(_ -> "{variant:\"minecraft:warm\"}")
                                         ))
                                 )
                         )
@@ -19911,7 +19911,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/zombie_nautilus", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/zombie_villager")
+        generator.lootTable("minecraft", "entities/zombie_villager")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -19929,7 +19929,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:armorer\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:armorer\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19941,7 +19941,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:butcher\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:butcher\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19953,7 +19953,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:cartographer\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:cartographer\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19965,7 +19965,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:cleric\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:cleric\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19977,7 +19977,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:farmer\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:farmer\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -19989,7 +19989,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:fisherman\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:fisherman\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -20001,7 +20001,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:fletcher\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:fletcher\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -20013,7 +20013,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:leatherworker\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:leatherworker\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -20025,7 +20025,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:librarian\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:librarian\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -20037,7 +20037,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:mason\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:mason\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -20049,7 +20049,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:nitwit\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:nitwit\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -20061,7 +20061,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:none\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:none\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -20073,7 +20073,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:shepherd\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:shepherd\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -20085,7 +20085,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:toolsmith\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:toolsmith\"}}")
                                         ))
                                 ),
                                 new LootTableGenerator.ItemLootEntry(
@@ -20097,7 +20097,7 @@ public class LootTables {
                                         new LootTableGenerator.EntityProperties(
                                                 Entity.THIS,
                                                 new EntityPredicate()
-                                                        .nbt(_ -> "{VillagerData:{profession:\"timo:weaponsmith\"}}")
+                                                        .nbt(_ -> "{VillagerData:{profession:\"minecraft:weaponsmith\"}}")
                                         ))
                                 )
                         )
@@ -20109,7 +20109,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/zombie_villager", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/zombie_pigman", Generator.Range.to(NETHER.sub(1)))
+        generator.lootTable("minecraft", "entities/zombie_pigman", Generator.Range.to(NETHER.sub(1)))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20133,7 +20133,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/zombie_pigman", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/zombified_piglin", Generator.Range.from(NETHER))
+        generator.lootTable("minecraft", "entities/zombified_piglin", Generator.Range.from(NETHER))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20157,7 +20157,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/zombified_piglin", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/wolf", Generator.Range.to(WOLF_VARIANTS.sub(1)))
+        generator.lootTable("minecraft", "entities/wolf", Generator.Range.to(WOLF_VARIANTS.sub(1)))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20193,7 +20193,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/wolf", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/wolf", Generator.Range.from(WOLF_VARIANTS))
+        generator.lootTable("minecraft", "entities/wolf", Generator.Range.from(WOLF_VARIANTS))
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20213,7 +20213,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:ashen\",AngerTime:0}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:ashen\",AngerTime:0}")
                                                         ))
                                                 ),
                                                 new LootTableGenerator.ItemLootEntry(
@@ -20225,7 +20225,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:ashen\"}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:ashen\"}")
                                                         ))
                                                 )
                                         ),
@@ -20240,7 +20240,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:black\",AngerTime:0}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:black\",AngerTime:0}")
                                                         ))
                                                 ),
                                                 new LootTableGenerator.ItemLootEntry(
@@ -20252,7 +20252,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:black\"}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:black\"}")
                                                         ))
                                                 )
                                         ),
@@ -20267,7 +20267,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:chestnut\",AngerTime:0}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:chestnut\",AngerTime:0}")
                                                         ))
                                                 ),
                                                 new LootTableGenerator.ItemLootEntry(
@@ -20279,7 +20279,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:chestnut\"}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:chestnut\"}")
                                                         ))
                                                 )
                                         ),
@@ -20294,7 +20294,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:pale\",AngerTime:0}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:pale\",AngerTime:0}")
                                                         ))
                                                 ),
                                                 new LootTableGenerator.ItemLootEntry(
@@ -20306,7 +20306,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:pale\"}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:pale\"}")
                                                         ))
                                                 )
                                         ),
@@ -20321,7 +20321,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:rusty\",AngerTime:0}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:rusty\",AngerTime:0}")
                                                         ))
                                                 ),
                                                 new LootTableGenerator.ItemLootEntry(
@@ -20333,7 +20333,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:rusty\"}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:rusty\"}")
                                                         ))
                                                 )
                                         ),
@@ -20348,7 +20348,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:snowy\",AngerTime:0}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:snowy\",AngerTime:0}")
                                                         ))
                                                 ),
                                                 new LootTableGenerator.ItemLootEntry(
@@ -20360,7 +20360,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:snowy\"}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:snowy\"}")
                                                         ))
                                                 )
                                         ),
@@ -20375,7 +20375,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:spotted\",AngerTime:0}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:spotted\",AngerTime:0}")
                                                         ))
                                                 ),
                                                 new LootTableGenerator.ItemLootEntry(
@@ -20387,7 +20387,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:spotted\"}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:spotted\"}")
                                                         ))
                                                 )
                                         ),
@@ -20402,7 +20402,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:striped\",AngerTime:0}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:striped\",AngerTime:0}")
                                                         ))
                                                 ),
                                                 new LootTableGenerator.ItemLootEntry(
@@ -20414,7 +20414,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:striped\"}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:striped\"}")
                                                         ))
                                                 )
                                         ),
@@ -20429,7 +20429,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:woods\",AngerTime:0}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:woods\",AngerTime:0}")
                                                         ))
                                                 ),
                                                 new LootTableGenerator.ItemLootEntry(
@@ -20441,7 +20441,7 @@ public class LootTables {
                                                         new LootTableGenerator.EntityProperties(
                                                                 Entity.THIS,
                                                                 new EntityPredicate()
-                                                                        .nbt(_ -> "{variant:\"timo:woods\"}")
+                                                                        .nbt(_ -> "{variant:\"minecraft:woods\"}")
                                                         ))
                                                 )
                                         )
@@ -20477,7 +20477,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/wolf", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/black")
+        generator.lootTable("minecraft", "entities/sheep/black")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20527,7 +20527,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/black", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/blue")
+        generator.lootTable("minecraft", "entities/sheep/blue")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20577,7 +20577,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/blue", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/brown")
+        generator.lootTable("minecraft", "entities/sheep/brown")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20627,7 +20627,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/brown", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/cyan")
+        generator.lootTable("minecraft", "entities/sheep/cyan")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20677,7 +20677,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/cyan", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/gray")
+        generator.lootTable("minecraft", "entities/sheep/gray")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20727,7 +20727,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/gray", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/green")
+        generator.lootTable("minecraft", "entities/sheep/green")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20777,7 +20777,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/green", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/light_blue")
+        generator.lootTable("minecraft", "entities/sheep/light_blue")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20827,7 +20827,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/light_blue", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/light_gray")
+        generator.lootTable("minecraft", "entities/sheep/light_gray")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20877,7 +20877,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/light_gray", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/lime")
+        generator.lootTable("minecraft", "entities/sheep/lime")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20927,7 +20927,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/lime", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/magenta")
+        generator.lootTable("minecraft", "entities/sheep/magenta")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -20977,7 +20977,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/magenta", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/orange")
+        generator.lootTable("minecraft", "entities/sheep/orange")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -21027,7 +21027,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/orange", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/pink")
+        generator.lootTable("minecraft", "entities/sheep/pink")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -21077,7 +21077,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/pink", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/purple")
+        generator.lootTable("minecraft", "entities/sheep/purple")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -21127,7 +21127,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/purple", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/red")
+        generator.lootTable("minecraft", "entities/sheep/red")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -21177,7 +21177,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/red", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/white")
+        generator.lootTable("minecraft", "entities/sheep/white")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -21227,7 +21227,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/white", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/yellow")
+        generator.lootTable("minecraft", "entities/sheep/yellow")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),
@@ -21277,7 +21277,7 @@ public class LootTables {
                                 _ -> "vanilla:entities/sheep/yellow", OptionalInt.empty(), OptionalInt.empty(), Optional.empty(), Optional.empty()
                         )
                 ));
-        generator.lootTable("timo", "entities/sheep/jeb_sheep")
+        generator.lootTable("minecraft", "entities/sheep/jeb_sheep")
                 .type(LootTableGenerator.LootContext.ENTITY)
                 .addPool(new LootTableGenerator.Pool(
                         new ConstantNumber<>(1),

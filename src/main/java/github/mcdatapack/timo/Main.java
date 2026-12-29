@@ -42,7 +42,7 @@ public class Main {
     public static final OverlayAccess.Overlay SOULSHALE = new OverlayAccess.DataPackVersionOverlay(126);
 
     public static void main(String[] args) {
-        Generator generator = new Generator(new OverlayAccess.MinecraftVersionOverlay("1.13"), new OverlayAccess.DataPackVersionOverlay(125));
+        Generator generator = new Generator(new OverlayAccess.MinecraftVersionOverlay("1.13"), new OverlayAccess.DataPackVersionOverlay(129));
         generator.registerOverlay(VILLAGE_AND_PILLAGE);
         generator.registerOverlay(BEES);
         generator.registerOverlay(NETHER);

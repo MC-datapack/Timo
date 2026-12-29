@@ -10,7 +10,7 @@ import static github.mcdatapack.timo.Main.*;
 public class Structures {
     public static void generateStructures(Generator generator) {
         generator.jigsawStructure("patrick", "airplane", Generator.Range.from(STRUCTURE))
-                .generatesIn(_ -> "#timo:end")
+                .generatesIn(_ -> "#minecraft:end")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.NONE)
                 .startPool(_ -> "patrick:airplane")
@@ -21,7 +21,7 @@ public class Structures {
                 ))
                 .maxDistanceFromCenter(116);
         generator.jigsawStructure("patrick", "pillage_ship", Generator.Range.from(STRUCTURE))
-                .generatesIn(_ -> "#timo:ocean")
+                .generatesIn(_ -> "#minecraft:ocean")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.NONE)
                 .startPool(_ -> "patrick:pillage_ship")
@@ -31,7 +31,7 @@ public class Structures {
                 .useExpansionHack()
                 .projectStartToHeightmap(Heightmap.WORLD_SURFACE_WG);
         generator.jigsawStructure("patrick", "portal", Generator.Range.from(STRUCTURE))
-                .generatesIn(_ -> "#timo:all_biomes_without_ocean")
+                .generatesIn(_ -> "#minecraft:all_biomes_without_ocean")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
                 .startPool(_ -> "patrick:portal")
@@ -40,7 +40,7 @@ public class Structures {
                 .maxDistanceFromCenter(48)
                 .projectStartToHeightmap(Heightmap.WORLD_SURFACE_WG);
         generator.jigsawStructure("patrick", "redstone_chamber", Generator.Range.from(STRUCTURE))
-                .generatesIn(_ -> "#timo:all_biomes")
+                .generatesIn(_ -> "#minecraft:all_biomes")
                 .step(DecorationStep.TOP_LAYER_MODIFICATION)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.NONE)
                 .startPool(_ -> "patrick:redstone_chamber")
@@ -51,7 +51,7 @@ public class Structures {
                 ))
                 .maxDistanceFromCenter(128);
         generator.jigsawStructure("patrick", "redstone_chamber2", Generator.Range.from(STRUCTURE))
-                .generatesIn(_ -> "#timo:all_biomes")
+                .generatesIn(_ -> "#minecraft:all_biomes")
                 .step(DecorationStep.TOP_LAYER_MODIFICATION)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.NONE)
                 .startPool(_ -> "patrick:redstone_chamber2")
@@ -72,7 +72,7 @@ public class Structures {
                 .projectStartToHeightmap(Heightmap.WORLD_SURFACE_WG)
                 .useExpansionHack();
         generator.jigsawStructure("patrick", "village_ship", Generator.Range.from(STRUCTURE))
-                .generatesIn(_ -> "#timo:ocean")
+                .generatesIn(_ -> "#minecraft:ocean")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.NONE)
                 .startPool(_ -> "patrick:village_ship")
@@ -82,7 +82,7 @@ public class Structures {
                 .useExpansionHack()
                 .projectStartToHeightmap(Heightmap.WORLD_SURFACE_WG);
         generator.jigsawStructure("patrick", "dungeons/shulker", Generator.Range.from(STRUCTURE))
-                .generatesIn(_ -> "#timo:end")
+                .generatesIn(_ -> "#minecraft:end")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
                 .startPool(_ -> "patrick:dungeons/shulker")
@@ -93,7 +93,7 @@ public class Structures {
                 ))
                 .maxDistanceFromCenter(116);
         generator.jigsawStructure("patrick", "dungeons/wither_skeleton", Generator.Range.from(STRUCTURE))
-                .generatesIn(_ -> "#timo:nether")
+                .generatesIn(_ -> "#minecraft:nether")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.ENCAPSULATE)
                 .startPool(_ -> "patrick:dungeons/wither_skeleton")
@@ -114,7 +114,7 @@ public class Structures {
                 .projectStartToHeightmap(Heightmap.WORLD_SURFACE_WG)
                 .useExpansionHack();
         generator.jigsawStructure("patrick", "camps/crimson", Generator.Range.from(CAMPS))
-                .generatesIn(_ -> "timo:crimson_forest")
+                .generatesIn(_ -> "minecraft:crimson_forest")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
                 .startPool(_ -> "patrick:camps/crimson")
@@ -125,7 +125,7 @@ public class Structures {
                 ))
                 .maxDistanceFromCenter(116);
         generator.jigsawStructure("patrick", "camps/warped", Generator.Range.from(CAMPS))
-                .generatesIn(_ -> "timo:warped_forest")
+                .generatesIn(_ -> "minecraft:warped_forest")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
                 .startPool(_ -> "patrick:camps/warped")
@@ -136,7 +136,7 @@ public class Structures {
                 ))
                 .maxDistanceFromCenter(116);
         generator.jigsawStructure("patrick", "camps/soul_sand_valley", Generator.Range.from(CAMPS))
-                .generatesIn(_ -> "timo:soul_sand_valley")
+                .generatesIn(_ -> "minecraft:soul_sand_valley")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
                 .startPool(_ -> "patrick:camps/soul")
@@ -147,7 +147,7 @@ public class Structures {
                 ))
                 .maxDistanceFromCenter(116);
         generator.jigsawStructure("patrick", "camps/end", Generator.Range.from(CAMPS))
-                .generatesIn(_ -> "timo:end_highlands")
+                .generatesIn(_ -> "minecraft:end_highlands")
                 .step(DecorationStep.SURFACE_STRUCTURES)
                 .terrainAdaption(JigsawStructureGenerator.TerrainAdaption.BEARD_THIN)
                 .startPool(_ -> "patrick:camps/end")

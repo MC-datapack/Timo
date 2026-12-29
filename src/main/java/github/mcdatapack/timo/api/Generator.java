@@ -497,14 +497,14 @@ public class Generator implements OverlayAccess {
             if (overlay.index() == 2 || string.contains(":"))
                 return string;
             else
-                return  "timo:" + string;
+                return  "minecraft:" + string;
         }
 
         protected final String identifier(Items.VersionId id, Overlay version) {
             if (id.id(version.index()).contains(":"))
                 return id.id(version.index());
             else
-                return "timo:" + id.id(version.index());
+                return "minecraft:" + id.id(version.index());
         }
     }
 }
