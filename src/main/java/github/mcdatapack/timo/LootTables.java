@@ -6625,7 +6625,7 @@ public class LootTables {
                         ),
                         new LootTableGenerator.ItemLootEntry(
                                 CROSSBOW, OptionalInt.of(4), OptionalInt.empty(),
-                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(30, 48)))),
+                                Optional.of(List.of(new LootTableGenerator.EnchantWithLevels(new UniformNumber<>(30, 48)))),
                                 Optional.empty()
                         ),
                         new LootTableGenerator.ItemLootEntry(
@@ -7954,7 +7954,7 @@ public class LootTables {
                         ),
                         new LootTableGenerator.ItemLootEntry(
                                 BOW, OptionalInt.of(1), OptionalInt.empty(),
-                                Optional.of(List.of(new LootTableGenerator.SetCount(new UniformNumber<>(8, 24)))),
+                                Optional.of(List.of(new LootTableGenerator.EnchantWithLevels(new UniformNumber<>(8, 24)))),
                                 Optional.empty()
                         )
                 ))
